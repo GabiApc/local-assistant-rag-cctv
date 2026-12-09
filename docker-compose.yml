@@ -1,0 +1,130 @@
+# Asistent RAG local pentru documentație CCTV și securitate
+# Pornire: docker compose up -d --build
+services:
+
+  # Baza de date: PostgreSQL + extensia pgvector (vectori + text + metadate)
+  db:
+    image: pgvector/pgvector:pg17
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro   # rulează doar la prima pornire
+    ports:
+      - "5432:5432"            # expus pentru scripturi / DBeaver de pe Windows
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  # LLM + embeddings, rulate local pe GPU
+  ollama:
+    image: ollama/ollama:latest
+    restart: unless-stopped
+    environment:
+      OLLAMA_KEEP_ALIVE: 30m   # modelul rămâne încărcat în VRAM între întrebări
+    volumes:
+      - ollama:/root/.ollama
+    ports:
+      - "11435:11434"          # 11435 pe Windows, ca să nu se bată cu Ollama nativ (11434)
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+
+  # Serviciu care rulează o singură dată: descarcă modelele în volumul ollama
+  ollama-pull:
+    image: ollama/ollama:latest
+    environment:
+      OLLAMA_HOST: ollama:11434
+    entrypoint: ["sh", "-c", "ollama pull ${LLM_MODEL} && ollama pull ${EMBED_MODEL}"]
+    depends_on:
+      ollama:
+        condition: service_healthy
+    restart: "no"
+
+  # Serviciu care rulează o singură dată: descarcă modelul de reordonare (bge-reranker-v2-m3, GGUF Q8_0, 636 MB)
+  # în models/reranker, dacă nu e deja acolo
+  reranker-pull:
+    image: ghcr.io/ggml-org/llama.cpp:server-cuda
+    entrypoint: ["sh", "-c", "test -s /models/bge-reranker-v2-m3-Q8_0.gguf || (curl -fL -o /models/bge-reranker-v2-m3-Q8_0.gguf.part https://huggingface.co/gpustack/bge-reranker-v2-m3-GGUF/resolve/main/bge-reranker-v2-m3-Q8_0.gguf && mv /models/bge-reranker-v2-m3-Q8_0.gguf.part /models/bge-reranker-v2-m3-Q8_0.gguf)"]
+    volumes:
+      - ./models/reranker:/models
+    restart: "no"
+
+  # Reordonarea candidaților (reranker): cross-encoder-ul bge-reranker-v2-m3, servit de llama.cpp pe GPU
+  # (Ollama nu are endpoint de rerank). POST /v1/rerank {query, documents} -> un scor pentru fiecare document.
+  # -ub 2048: o pereche întrebare + bucată trebuie să încapă într-un singur lot; --parallel 8: cererile din
+  # aceeași căutare sunt procesate împreună (~0,4 s pentru 20 de bucăți)
+  reranker:
+    image: ghcr.io/ggml-org/llama.cpp:server-cuda
+    restart: unless-stopped
+    command: ["-m", "/models/bge-reranker-v2-m3-Q8_0.gguf", "--reranking", "--host", "0.0.0.0", "--port", "8080",
+              "-ngl", "99", "-c", "16384", "-b", "2048", "-ub", "2048", "--parallel", "8"]
+    volumes:
+      - ./models/reranker:/models:ro
+    ports:
+      - "8090:8080"            # expus pentru scripturile de evaluare de pe Windows
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    depends_on:
+      reranker-pull:
+        condition: service_completed_successfully
+
+  # API-ul aplicației (FastAPI): ingestie, căutare, chat, rezultate evaluare
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+      OLLAMA_URL: http://ollama:11434
+      RERANK_URL: http://reranker:8080   # dacă rerankerul nu răspunde, căutarea rămâne la ordinea RRF
+      LLM_MODEL: ${LLM_MODEL}
+      EMBED_MODEL: ${EMBED_MODEL}
+      LLM_TEMPERATURE: ${LLM_TEMPERATURE}
+      LLM_NUM_CTX: ${LLM_NUM_CTX}
+      LLM_THINK: ${LLM_THINK}
+      WATCHFILES_FORCE_POLLING: "true"   # --reload pe fișiere montate din Windows
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]
+    volumes:
+      - ./backend/app:/app/app     # cod montat: modificările se văd fără rebuild
+      - ./data:/data
+      - ./reports:/reports
+      - ./models:/models
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+      ollama:
+        condition: service_healthy
+
+  # Interfața web (React), servită de nginx: http://localhost:8080
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+
+volumes:
+  pgdata:
+  ollama:

@@ -1,0 +1,403 @@
+{
+ "generat": "2026-12-07T22:11:28",
+ "semnal_ales": "vecin",
+ "cuantila": 0.01,
+ "praguri": {
+  "probabilitate": 0.7933208698034286,
+  "centru": 0.7449999189376831,
+  "vecin": 0.776998501420021
+ },
+ "auc": {
+  "probabilitate": 0.905940594059406,
+  "centru": 0.9061881188118811,
+  "vecin": 0.9836633663366336
+ },
+ "fise_cunoscute": 202,
+ "rezumat": [
+  {
+   "grup": "fișă din corpus (familie nevăzută)",
+   "documente": 202,
+   "probabilitate": 0.9851485148514851,
+   "centru": 0.9851485148514851,
+   "vecin": 0.9851485148514851
+  },
+  {
+   "grup": "fișă, categorie cunoscută",
+   "documente": 8,
+   "probabilitate": 0.875,
+   "centru": 1.0,
+   "vecin": 1.0
+  },
+  {
+   "grup": "fișă Dahua, altă categorie",
+   "documente": 14,
+   "probabilitate": 0.6428571428571429,
+   "centru": 0.7857142857142857,
+   "vecin": 0.6428571428571429
+  },
+  {
+   "grup": "pagină fără legătură",
+   "documente": 6,
+   "probabilitate": 0.8333333333333334,
+   "centru": 0.0,
+   "vecin": 0.0
+  },
+  {
+   "grup": "înrudit, alt tip de document",
+   "documente": 1,
+   "probabilitate": 1.0,
+   "centru": 0.0,
+   "vecin": 0.0
+  }
+ ],
+ "documente": [
+  {
+   "id": "n01",
+   "grup": "fișă, categorie cunoscută",
+   "asteptat": "recunoscut",
+   "categorie": "camere",
+   "titlu": "HAC-HFW1500TLM-IL-A",
+   "probabilitate": 0.9933,
+   "centru": 0.7599,
+   "vecin": 0.9329,
+   "categorie prezisă": "camere",
+   "bucăți": 12
+  },
+  {
+   "id": "n02",
+   "grup": "fișă, categorie cunoscută",
+   "asteptat": "recunoscut",
+   "categorie": "camere",
+   "titlu": "HAC-B2A21",
+   "probabilitate": 0.7904,
+   "centru": 0.7843,
+   "vecin": 0.8386,
+   "categorie prezisă": "camere",
+   "bucăți": 8
+  },
+  {
+   "id": "n03",
+   "grup": "fișă, categorie cunoscută",
+   "asteptat": "recunoscut",
+   "categorie": "camere",
+   "titlu": "HAC-HFW1809TLM-A-LED",
+   "probabilitate": 0.9906,
+   "centru": 0.7947,
+   "vecin": 0.875,
+   "categorie prezisă": "camere",
+   "bucăți": 9
+  },
+  {
+   "id": "n04",
+   "grup": "fișă, categorie cunoscută",
+   "asteptat": "recunoscut",
+   "categorie": "camere",
+   "titlu": "HAC-HDW1500TRQ-A",
+   "probabilitate": 0.9669,
+   "centru": 0.7862,
+   "vecin": 0.8901,
+   "categorie prezisă": "camere",
+   "bucăți": 10
+  },
+  {
+   "id": "n05",
+   "grup": "fișă, categorie cunoscută",
+   "asteptat": "recunoscut",
+   "categorie": "camere",
+   "titlu": "HAC-HDW1239T-A-LED",
+   "probabilitate": 0.9833,
+   "centru": 0.8155,
+   "vecin": 0.9122,
+   "categorie prezisă": "camere",
+   "bucăți": 8
+  },
+  {
+   "id": "n06",
+   "grup": "fișă, categorie cunoscută",
+   "asteptat": "recunoscut",
+   "categorie": "camere",
+   "titlu": "SD3A400-GN-A-PV",
+   "probabilitate": 0.9814,
+   "centru": 0.8077,
+   "vecin": 0.8863,
+   "categorie prezisă": "camere",
+   "bucăți": 8
+  },
+  {
+   "id": "n07",
+   "grup": "fișă, categorie cunoscută",
+   "asteptat": "recunoscut",
+   "categorie": "camere",
+   "titlu": "SD5A825GB-HNR",
+   "probabilitate": 0.9784,
+   "centru": 0.7917,
+   "vecin": 0.8936,
+   "categorie prezisă": "camere",
+   "bucăți": 12
+  },
+  {
+   "id": "n08",
+   "grup": "fișă, categorie cunoscută",
+   "asteptat": "recunoscut",
+   "categorie": "camere",
+   "titlu": "SD22404DB-GNY",
+   "probabilitate": 0.9757,
+   "centru": 0.7829,
+   "vecin": 0.8892,
+   "categorie prezisă": "camere",
+   "bucăți": 10
+  },
+  {
+   "id": "n09",
+   "grup": "fișă Dahua, altă categorie",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "ARD2231-W2",
+   "probabilitate": 0.8072,
+   "centru": 0.7925,
+   "vecin": 0.7849,
+   "categorie prezisă": "interfoane",
+   "bucăți": 4
+  },
+  {
+   "id": "n10",
+   "grup": "fișă Dahua, altă categorie",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "ARD333-W2(868S)",
+   "probabilitate": 0.6067,
+   "centru": 0.7546,
+   "vecin": 0.7667,
+   "categorie prezisă": "interfoane",
+   "bucăți": 4
+  },
+  {
+   "id": "n11",
+   "grup": "fișă Dahua, altă categorie",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "ARK30T-W2(868)",
+   "probabilitate": 0.7792,
+   "centru": 0.7411,
+   "vecin": 0.7699,
+   "categorie prezisă": "interfoane",
+   "bucăți": 3
+  },
+  {
+   "id": "n12",
+   "grup": "fișă Dahua, altă categorie",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "ART-ARC3800H-03-FW2",
+   "probabilitate": 0.8238,
+   "centru": 0.7748,
+   "vecin": 0.7656,
+   "categorie prezisă": "interfoane",
+   "bucăți": 8
+  },
+  {
+   "id": "n13",
+   "grup": "fișă Dahua, altă categorie",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "ASR2101A-ME",
+   "probabilitate": 0.817,
+   "centru": 0.7786,
+   "vecin": 0.7793,
+   "categorie prezisă": "interfoane",
+   "bucăți": 4
+  },
+  {
+   "id": "n14",
+   "grup": "fișă Dahua, altă categorie",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "ASI1201E-V1",
+   "probabilitate": 0.901,
+   "centru": 0.7772,
+   "vecin": 0.7768,
+   "categorie prezisă": "interfoane",
+   "bucăți": 4
+  },
+  {
+   "id": "n15",
+   "grup": "fișă Dahua, altă categorie",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "ASC3202B",
+   "probabilitate": 0.9581,
+   "centru": 0.8294,
+   "vecin": 0.8425,
+   "categorie prezisă": "interfoane",
+   "bucăți": 4
+  },
+  {
+   "id": "n16",
+   "grup": "fișă Dahua, altă categorie",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "ASI6214S-PW",
+   "probabilitate": 0.8686,
+   "centru": 0.8097,
+   "vecin": 0.8236,
+   "categorie prezisă": "interfoane",
+   "bucăți": 5
+  },
+  {
+   "id": "n17",
+   "grup": "fișă Dahua, altă categorie",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "LM27-B221B",
+   "probabilitate": 0.4158,
+   "centru": 0.7527,
+   "vecin": 0.791,
+   "categorie prezisă": "interfoane",
+   "bucăți": 4
+  },
+  {
+   "id": "n18",
+   "grup": "fișă Dahua, altă categorie",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "LM43-F200",
+   "probabilitate": 0.5558,
+   "centru": 0.7541,
+   "vecin": 0.7909,
+   "categorie prezisă": "nvr",
+   "bucăți": 3
+  },
+  {
+   "id": "n19",
+   "grup": "fișă Dahua, altă categorie",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "LM24-B200S",
+   "probabilitate": 0.7818,
+   "centru": 0.8033,
+   "vecin": 0.8452,
+   "categorie prezisă": "interfoane",
+   "bucăți": 2
+  },
+  {
+   "id": "n20",
+   "grup": "fișă Dahua, altă categorie",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "PFM3350-600",
+   "probabilitate": 0.799,
+   "centru": 0.7034,
+   "vecin": 0.7069,
+   "categorie prezisă": "camere",
+   "bucăți": 2
+  },
+  {
+   "id": "n21",
+   "grup": "fișă Dahua, altă categorie",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "PFA130-E",
+   "probabilitate": 0.9481,
+   "centru": 0.7413,
+   "vecin": 0.8335,
+   "categorie prezisă": "camere",
+   "bucăți": 1
+  },
+  {
+   "id": "n22",
+   "grup": "fișă Dahua, altă categorie",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "PFB2204W",
+   "probabilitate": 0.9877,
+   "centru": 0.7462,
+   "vecin": 0.83,
+   "categorie prezisă": "camere",
+   "bucăți": 3
+  },
+  {
+   "id": "n23",
+   "grup": "pagină fără legătură",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "example.com",
+   "probabilitate": 0.9879,
+   "centru": 0.5502,
+   "vecin": 0.5313,
+   "categorie prezisă": "camere",
+   "bucăți": 1
+  },
+  {
+   "id": "n24",
+   "grup": "pagină fără legătură",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "Fotosinteză (dexonline)",
+   "probabilitate": 0.9994,
+   "centru": 0.4845,
+   "vecin": 0.4739,
+   "categorie prezisă": "camere",
+   "bucăți": 3
+  },
+  {
+   "id": "n25",
+   "grup": "pagină fără legătură",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "Istoria BNR",
+   "probabilitate": 0.9726,
+   "centru": 0.5096,
+   "vecin": 0.5077,
+   "categorie prezisă": "camere",
+   "bucăți": 4
+  },
+  {
+   "id": "n26",
+   "grup": "pagină fără legătură",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "Tutorial Python (docs.python.org)",
+   "probabilitate": 0.6708,
+   "centru": 0.5002,
+   "vecin": 0.5005,
+   "categorie prezisă": "camere",
+   "bucăți": 19
+  },
+  {
+   "id": "n27",
+   "grup": "pagină fără legătură",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "Attention Is All You Need (arXiv, PDF)",
+   "probabilitate": 0.8265,
+   "centru": 0.5573,
+   "vecin": 0.5405,
+   "categorie prezisă": "camere",
+   "bucăți": 43
+  },
+  {
+   "id": "n28",
+   "grup": "pagină fără legătură",
+   "asteptat": "necunoscut",
+   "categorie": "",
+   "titlu": "Alice's Adventures in Wonderland (Gutenberg)",
+   "probabilitate": 0.9363,
+   "centru": 0.4121,
+   "vecin": 0.4222,
+   "categorie prezisă": "camere",
+   "bucăți": 145
+  },
+  {
+   "id": "n29",
+   "grup": "înrudit, alt tip de document",
+   "asteptat": "-",
+   "categorie": "",
+   "titlu": "Dicționar de termeni CCTV (KMW)",
+   "probabilitate": 0.8993,
+   "centru": 0.6018,
+   "vecin": 0.6234,
+   "categorie prezisă": "camere",
+   "bucăți": 95
+  }
+ ]
+}

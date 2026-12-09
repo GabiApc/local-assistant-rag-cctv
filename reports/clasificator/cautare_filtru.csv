@@ -1,0 +1,427 @@
+id,tip,variantă,filtru,loc,Hit@1,Hit@5,MRR@10
+q001,rand,fără filtru,-,1.0,True,True,1.0
+q002,rand,fără filtru,-,,False,False,0.0
+q003,rand,fără filtru,-,4.0,False,True,0.25
+q004,rand,fără filtru,-,1.0,True,True,1.0
+q005,rand,fără filtru,-,1.0,True,True,1.0
+q006,rand,fără filtru,-,2.0,False,True,0.5
+q007,rand,fără filtru,-,6.0,False,False,0.16666666666666666
+q008,rand,fără filtru,-,1.0,True,True,1.0
+q009,rand,fără filtru,-,9.0,False,False,0.1111111111111111
+q010,rand,fără filtru,-,4.0,False,True,0.25
+q011,rand,fără filtru,-,1.0,True,True,1.0
+q012,rand,fără filtru,-,1.0,True,True,1.0
+q013,rand,fără filtru,-,2.0,False,True,0.5
+q014,rand,fără filtru,-,1.0,True,True,1.0
+q015,rand,fără filtru,-,1.0,True,True,1.0
+q016,rand,fără filtru,-,1.0,True,True,1.0
+q017,rand,fără filtru,-,1.0,True,True,1.0
+q018,rand,fără filtru,-,2.0,False,True,0.5
+q019,rand,fără filtru,-,2.0,False,True,0.5
+q020,rand,fără filtru,-,1.0,True,True,1.0
+q021,rand,fără filtru,-,2.0,False,True,0.5
+q022,rand,fără filtru,-,1.0,True,True,1.0
+q023,rand,fără filtru,-,1.0,True,True,1.0
+q024,rand,fără filtru,-,1.0,True,True,1.0
+q025,rand,fără filtru,-,1.0,True,True,1.0
+q026,rand,fără filtru,-,1.0,True,True,1.0
+q027,rand,fără filtru,-,3.0,False,True,0.3333333333333333
+q028,rand,fără filtru,-,2.0,False,True,0.5
+q029,rand,fără filtru,-,2.0,False,True,0.5
+q030,rand,fără filtru,-,1.0,True,True,1.0
+q031,rand,fără filtru,-,1.0,True,True,1.0
+q032,rand,fără filtru,-,3.0,False,True,0.3333333333333333
+q033,rand,fără filtru,-,2.0,False,True,0.5
+q034,rand,fără filtru,-,1.0,True,True,1.0
+q035,rand,fără filtru,-,3.0,False,True,0.3333333333333333
+q036,rand,fără filtru,-,3.0,False,True,0.3333333333333333
+q037,rand,fără filtru,-,2.0,False,True,0.5
+q038,rand,fără filtru,-,1.0,True,True,1.0
+q039,rand,fără filtru,-,1.0,True,True,1.0
+q040,rand,fără filtru,-,1.0,True,True,1.0
+q041,rand,fără filtru,-,1.0,True,True,1.0
+q042,rand,fără filtru,-,1.0,True,True,1.0
+q043,rand,fără filtru,-,1.0,True,True,1.0
+q044,rand,fără filtru,-,5.0,False,True,0.2
+q045,grupa,fără filtru,-,3.0,False,True,0.3333333333333333
+q046,grupa,fără filtru,-,3.0,False,True,0.3333333333333333
+q047,grupa,fără filtru,-,1.0,True,True,1.0
+q048,grupa,fără filtru,-,,False,False,0.0
+q049,grupa,fără filtru,-,2.0,False,True,0.5
+q050,grupa,fără filtru,-,1.0,True,True,1.0
+q051,grupa,fără filtru,-,2.0,False,True,0.5
+q052,grupa,fără filtru,-,1.0,True,True,1.0
+q053,grupa,fără filtru,-,2.0,False,True,0.5
+q054,grupa,fără filtru,-,1.0,True,True,1.0
+q055,grupa,fără filtru,-,3.0,False,True,0.3333333333333333
+q056,grupa,fără filtru,-,2.0,False,True,0.5
+q057,tehnologie,fără filtru,-,1.0,True,True,1.0
+q058,tehnologie,fără filtru,-,10.0,False,False,0.1
+q059,tehnologie,fără filtru,-,1.0,True,True,1.0
+q060,tehnologie,fără filtru,-,8.0,False,False,0.125
+q061,tehnologie,fără filtru,-,9.0,False,False,0.1111111111111111
+q062,tehnologie,fără filtru,-,1.0,True,True,1.0
+q063,tehnologie,fără filtru,-,1.0,True,True,1.0
+q064,tehnologie,fără filtru,-,5.0,False,True,0.2
+q083,procedura,fără filtru,-,2.0,False,True,0.5
+q084,procedura,fără filtru,-,1.0,True,True,1.0
+q085,procedura,fără filtru,-,2.0,False,True,0.5
+q086,procedura,fără filtru,-,2.0,False,True,0.5
+q087,procedura,fără filtru,-,4.0,False,True,0.25
+q088,procedura,fără filtru,-,,False,False,0.0
+q089,procedura,fără filtru,-,2.0,False,True,0.5
+q001,rand,categoria adevărată,camere,1.0,True,True,1.0
+q002,rand,categoria adevărată,camere,,False,False,0.0
+q003,rand,categoria adevărată,camere,4.0,False,True,0.25
+q004,rand,categoria adevărată,camere,1.0,True,True,1.0
+q005,rand,categoria adevărată,camere,1.0,True,True,1.0
+q006,rand,categoria adevărată,camere,2.0,False,True,0.5
+q007,rand,categoria adevărată,camere,6.0,False,False,0.16666666666666666
+q008,rand,categoria adevărată,camere,1.0,True,True,1.0
+q009,rand,categoria adevărată,camere,10.0,False,False,0.1
+q010,rand,categoria adevărată,camere,4.0,False,True,0.25
+q011,rand,categoria adevărată,camere,1.0,True,True,1.0
+q012,rand,categoria adevărată,camere,1.0,True,True,1.0
+q013,rand,categoria adevărată,camere,2.0,False,True,0.5
+q014,rand,categoria adevărată,camere,1.0,True,True,1.0
+q015,rand,categoria adevărată,camere,1.0,True,True,1.0
+q016,rand,categoria adevărată,camere,1.0,True,True,1.0
+q017,rand,categoria adevărată,nvr,1.0,True,True,1.0
+q018,rand,categoria adevărată,nvr,2.0,False,True,0.5
+q019,rand,categoria adevărată,nvr,2.0,False,True,0.5
+q020,rand,categoria adevărată,nvr,1.0,True,True,1.0
+q021,rand,categoria adevărată,nvr,2.0,False,True,0.5
+q022,rand,categoria adevărată,nvr,1.0,True,True,1.0
+q023,rand,categoria adevărată,nvr,1.0,True,True,1.0
+q024,rand,categoria adevărată,nvr,1.0,True,True,1.0
+q025,rand,categoria adevărată,nvr,1.0,True,True,1.0
+q026,rand,categoria adevărată,nvr,1.0,True,True,1.0
+q027,rand,categoria adevărată,nvr,3.0,False,True,0.3333333333333333
+q028,rand,categoria adevărată,switch,2.0,False,True,0.5
+q029,rand,categoria adevărată,switch,2.0,False,True,0.5
+q030,rand,categoria adevărată,switch,1.0,True,True,1.0
+q031,rand,categoria adevărată,switch,1.0,True,True,1.0
+q032,rand,categoria adevărată,switch,3.0,False,True,0.3333333333333333
+q033,rand,categoria adevărată,switch,2.0,False,True,0.5
+q034,rand,categoria adevărată,switch,1.0,True,True,1.0
+q035,rand,categoria adevărată,switch,3.0,False,True,0.3333333333333333
+q036,rand,categoria adevărată,switch,3.0,False,True,0.3333333333333333
+q037,rand,categoria adevărată,interfoane,2.0,False,True,0.5
+q038,rand,categoria adevărată,interfoane,1.0,True,True,1.0
+q039,rand,categoria adevărată,interfoane,1.0,True,True,1.0
+q040,rand,categoria adevărată,interfoane,1.0,True,True,1.0
+q041,rand,categoria adevărată,interfoane,1.0,True,True,1.0
+q042,rand,categoria adevărată,interfoane,1.0,True,True,1.0
+q043,rand,categoria adevărată,interfoane,1.0,True,True,1.0
+q044,rand,categoria adevărată,interfoane,5.0,False,True,0.2
+q045,grupa,categoria adevărată,camere,3.0,False,True,0.3333333333333333
+q046,grupa,categoria adevărată,camere,3.0,False,True,0.3333333333333333
+q047,grupa,categoria adevărată,camere,1.0,True,True,1.0
+q048,grupa,categoria adevărată,camere,,False,False,0.0
+q049,grupa,categoria adevărată,nvr,2.0,False,True,0.5
+q050,grupa,categoria adevărată,nvr,1.0,True,True,1.0
+q051,grupa,categoria adevărată,nvr,2.0,False,True,0.5
+q052,grupa,categoria adevărată,switch,1.0,True,True,1.0
+q053,grupa,categoria adevărată,switch,2.0,False,True,0.5
+q054,grupa,categoria adevărată,switch,1.0,True,True,1.0
+q055,grupa,categoria adevărată,interfoane,3.0,False,True,0.3333333333333333
+q056,grupa,categoria adevărată,interfoane,2.0,False,True,0.5
+q057,tehnologie,categoria adevărată,-,1.0,True,True,1.0
+q058,tehnologie,categoria adevărată,-,10.0,False,False,0.1
+q059,tehnologie,categoria adevărată,-,1.0,True,True,1.0
+q060,tehnologie,categoria adevărată,-,8.0,False,False,0.125
+q061,tehnologie,categoria adevărată,-,9.0,False,False,0.1111111111111111
+q062,tehnologie,categoria adevărată,-,1.0,True,True,1.0
+q063,tehnologie,categoria adevărată,-,1.0,True,True,1.0
+q064,tehnologie,categoria adevărată,-,5.0,False,True,0.2
+q083,procedura,categoria adevărată,switch,2.0,False,True,0.5
+q084,procedura,categoria adevărată,switch,1.0,True,True,1.0
+q085,procedura,categoria adevărată,nvr,2.0,False,True,0.5
+q086,procedura,categoria adevărată,nvr,2.0,False,True,0.5
+q087,procedura,categoria adevărată,camere,4.0,False,True,0.25
+q088,procedura,categoria adevărată,camere,,False,False,0.0
+q089,procedura,categoria adevărată,interfoane,2.0,False,True,0.5
+q001,rand,"prezisă, mereu",camere,1.0,True,True,1.0
+q002,rand,"prezisă, mereu",nvr,,False,False,0.0
+q003,rand,"prezisă, mereu",camere,4.0,False,True,0.25
+q004,rand,"prezisă, mereu",camere,1.0,True,True,1.0
+q005,rand,"prezisă, mereu",camere,1.0,True,True,1.0
+q006,rand,"prezisă, mereu",camere,2.0,False,True,0.5
+q007,rand,"prezisă, mereu",camere,6.0,False,False,0.16666666666666666
+q008,rand,"prezisă, mereu",camere,1.0,True,True,1.0
+q009,rand,"prezisă, mereu",camere,10.0,False,False,0.1
+q010,rand,"prezisă, mereu",camere,4.0,False,True,0.25
+q011,rand,"prezisă, mereu",camere,1.0,True,True,1.0
+q012,rand,"prezisă, mereu",camere,1.0,True,True,1.0
+q013,rand,"prezisă, mereu",camere,2.0,False,True,0.5
+q014,rand,"prezisă, mereu",camere,1.0,True,True,1.0
+q015,rand,"prezisă, mereu",camere,1.0,True,True,1.0
+q016,rand,"prezisă, mereu",nvr,,False,False,0.0
+q017,rand,"prezisă, mereu",camere,,False,False,0.0
+q018,rand,"prezisă, mereu",nvr,2.0,False,True,0.5
+q019,rand,"prezisă, mereu",nvr,2.0,False,True,0.5
+q020,rand,"prezisă, mereu",nvr,1.0,True,True,1.0
+q021,rand,"prezisă, mereu",nvr,2.0,False,True,0.5
+q022,rand,"prezisă, mereu",nvr,1.0,True,True,1.0
+q023,rand,"prezisă, mereu",nvr,1.0,True,True,1.0
+q024,rand,"prezisă, mereu",nvr,1.0,True,True,1.0
+q025,rand,"prezisă, mereu",nvr,1.0,True,True,1.0
+q026,rand,"prezisă, mereu",nvr,1.0,True,True,1.0
+q027,rand,"prezisă, mereu",nvr,3.0,False,True,0.3333333333333333
+q028,rand,"prezisă, mereu",camere,,False,False,0.0
+q029,rand,"prezisă, mereu",switch,2.0,False,True,0.5
+q030,rand,"prezisă, mereu",switch,1.0,True,True,1.0
+q031,rand,"prezisă, mereu",switch,1.0,True,True,1.0
+q032,rand,"prezisă, mereu",switch,3.0,False,True,0.3333333333333333
+q033,rand,"prezisă, mereu",switch,2.0,False,True,0.5
+q034,rand,"prezisă, mereu",switch,1.0,True,True,1.0
+q035,rand,"prezisă, mereu",switch,3.0,False,True,0.3333333333333333
+q036,rand,"prezisă, mereu",switch,3.0,False,True,0.3333333333333333
+q037,rand,"prezisă, mereu",interfoane,2.0,False,True,0.5
+q038,rand,"prezisă, mereu",interfoane,1.0,True,True,1.0
+q039,rand,"prezisă, mereu",interfoane,1.0,True,True,1.0
+q040,rand,"prezisă, mereu",interfoane,1.0,True,True,1.0
+q041,rand,"prezisă, mereu",interfoane,1.0,True,True,1.0
+q042,rand,"prezisă, mereu",interfoane,1.0,True,True,1.0
+q043,rand,"prezisă, mereu",camere,,False,False,0.0
+q044,rand,"prezisă, mereu",interfoane,5.0,False,True,0.2
+q045,grupa,"prezisă, mereu",camere,3.0,False,True,0.3333333333333333
+q046,grupa,"prezisă, mereu",camere,3.0,False,True,0.3333333333333333
+q047,grupa,"prezisă, mereu",camere,1.0,True,True,1.0
+q048,grupa,"prezisă, mereu",camere,,False,False,0.0
+q049,grupa,"prezisă, mereu",nvr,2.0,False,True,0.5
+q050,grupa,"prezisă, mereu",nvr,1.0,True,True,1.0
+q051,grupa,"prezisă, mereu",nvr,2.0,False,True,0.5
+q052,grupa,"prezisă, mereu",switch,1.0,True,True,1.0
+q053,grupa,"prezisă, mereu",switch,2.0,False,True,0.5
+q054,grupa,"prezisă, mereu",switch,1.0,True,True,1.0
+q055,grupa,"prezisă, mereu",interfoane,3.0,False,True,0.3333333333333333
+q056,grupa,"prezisă, mereu",interfoane,2.0,False,True,0.5
+q057,tehnologie,"prezisă, mereu",camere,1.0,True,True,1.0
+q058,tehnologie,"prezisă, mereu",camere,1.0,True,True,1.0
+q059,tehnologie,"prezisă, mereu",camere,1.0,True,True,1.0
+q060,tehnologie,"prezisă, mereu",camere,1.0,True,True,1.0
+q061,tehnologie,"prezisă, mereu",switch,9.0,False,False,0.1111111111111111
+q062,tehnologie,"prezisă, mereu",camere,,False,False,0.0
+q063,tehnologie,"prezisă, mereu",nvr,1.0,True,True,1.0
+q064,tehnologie,"prezisă, mereu",switch,5.0,False,True,0.2
+q083,procedura,"prezisă, mereu",camere,,False,False,0.0
+q084,procedura,"prezisă, mereu",camere,,False,False,0.0
+q085,procedura,"prezisă, mereu",nvr,2.0,False,True,0.5
+q086,procedura,"prezisă, mereu",nvr,2.0,False,True,0.5
+q087,procedura,"prezisă, mereu",camere,4.0,False,True,0.25
+q088,procedura,"prezisă, mereu",camere,,False,False,0.0
+q089,procedura,"prezisă, mereu",interfoane,2.0,False,True,0.5
+q001,rand,"prezisă, încredere ≥ 0.7",-,1.0,True,True,1.0
+q002,rand,"prezisă, încredere ≥ 0.7",-,,False,False,0.0
+q003,rand,"prezisă, încredere ≥ 0.7",camere,4.0,False,True,0.25
+q004,rand,"prezisă, încredere ≥ 0.7",camere,1.0,True,True,1.0
+q005,rand,"prezisă, încredere ≥ 0.7",camere,1.0,True,True,1.0
+q006,rand,"prezisă, încredere ≥ 0.7",camere,2.0,False,True,0.5
+q007,rand,"prezisă, încredere ≥ 0.7",camere,6.0,False,False,0.16666666666666666
+q008,rand,"prezisă, încredere ≥ 0.7",camere,1.0,True,True,1.0
+q009,rand,"prezisă, încredere ≥ 0.7",camere,10.0,False,False,0.1
+q010,rand,"prezisă, încredere ≥ 0.7",-,4.0,False,True,0.25
+q011,rand,"prezisă, încredere ≥ 0.7",camere,1.0,True,True,1.0
+q012,rand,"prezisă, încredere ≥ 0.7",camere,1.0,True,True,1.0
+q013,rand,"prezisă, încredere ≥ 0.7",camere,2.0,False,True,0.5
+q014,rand,"prezisă, încredere ≥ 0.7",camere,1.0,True,True,1.0
+q015,rand,"prezisă, încredere ≥ 0.7",camere,1.0,True,True,1.0
+q016,rand,"prezisă, încredere ≥ 0.7",-,1.0,True,True,1.0
+q017,rand,"prezisă, încredere ≥ 0.7",-,1.0,True,True,1.0
+q018,rand,"prezisă, încredere ≥ 0.7",nvr,2.0,False,True,0.5
+q019,rand,"prezisă, încredere ≥ 0.7",nvr,2.0,False,True,0.5
+q020,rand,"prezisă, încredere ≥ 0.7",nvr,1.0,True,True,1.0
+q021,rand,"prezisă, încredere ≥ 0.7",nvr,2.0,False,True,0.5
+q022,rand,"prezisă, încredere ≥ 0.7",nvr,1.0,True,True,1.0
+q023,rand,"prezisă, încredere ≥ 0.7",nvr,1.0,True,True,1.0
+q024,rand,"prezisă, încredere ≥ 0.7",nvr,1.0,True,True,1.0
+q025,rand,"prezisă, încredere ≥ 0.7",nvr,1.0,True,True,1.0
+q026,rand,"prezisă, încredere ≥ 0.7",nvr,1.0,True,True,1.0
+q027,rand,"prezisă, încredere ≥ 0.7",nvr,3.0,False,True,0.3333333333333333
+q028,rand,"prezisă, încredere ≥ 0.7",-,2.0,False,True,0.5
+q029,rand,"prezisă, încredere ≥ 0.7",switch,2.0,False,True,0.5
+q030,rand,"prezisă, încredere ≥ 0.7",switch,1.0,True,True,1.0
+q031,rand,"prezisă, încredere ≥ 0.7",switch,1.0,True,True,1.0
+q032,rand,"prezisă, încredere ≥ 0.7",switch,3.0,False,True,0.3333333333333333
+q033,rand,"prezisă, încredere ≥ 0.7",switch,2.0,False,True,0.5
+q034,rand,"prezisă, încredere ≥ 0.7",switch,1.0,True,True,1.0
+q035,rand,"prezisă, încredere ≥ 0.7",switch,3.0,False,True,0.3333333333333333
+q036,rand,"prezisă, încredere ≥ 0.7",switch,3.0,False,True,0.3333333333333333
+q037,rand,"prezisă, încredere ≥ 0.7",interfoane,2.0,False,True,0.5
+q038,rand,"prezisă, încredere ≥ 0.7",interfoane,1.0,True,True,1.0
+q039,rand,"prezisă, încredere ≥ 0.7",interfoane,1.0,True,True,1.0
+q040,rand,"prezisă, încredere ≥ 0.7",-,1.0,True,True,1.0
+q041,rand,"prezisă, încredere ≥ 0.7",interfoane,1.0,True,True,1.0
+q042,rand,"prezisă, încredere ≥ 0.7",interfoane,1.0,True,True,1.0
+q043,rand,"prezisă, încredere ≥ 0.7",camere,,False,False,0.0
+q044,rand,"prezisă, încredere ≥ 0.7",-,5.0,False,True,0.2
+q045,grupa,"prezisă, încredere ≥ 0.7",camere,3.0,False,True,0.3333333333333333
+q046,grupa,"prezisă, încredere ≥ 0.7",camere,3.0,False,True,0.3333333333333333
+q047,grupa,"prezisă, încredere ≥ 0.7",camere,1.0,True,True,1.0
+q048,grupa,"prezisă, încredere ≥ 0.7",camere,,False,False,0.0
+q049,grupa,"prezisă, încredere ≥ 0.7",nvr,2.0,False,True,0.5
+q050,grupa,"prezisă, încredere ≥ 0.7",nvr,1.0,True,True,1.0
+q051,grupa,"prezisă, încredere ≥ 0.7",nvr,2.0,False,True,0.5
+q052,grupa,"prezisă, încredere ≥ 0.7",switch,1.0,True,True,1.0
+q053,grupa,"prezisă, încredere ≥ 0.7",switch,2.0,False,True,0.5
+q054,grupa,"prezisă, încredere ≥ 0.7",switch,1.0,True,True,1.0
+q055,grupa,"prezisă, încredere ≥ 0.7",interfoane,3.0,False,True,0.3333333333333333
+q056,grupa,"prezisă, încredere ≥ 0.7",interfoane,2.0,False,True,0.5
+q057,tehnologie,"prezisă, încredere ≥ 0.7",camere,1.0,True,True,1.0
+q058,tehnologie,"prezisă, încredere ≥ 0.7",camere,1.0,True,True,1.0
+q059,tehnologie,"prezisă, încredere ≥ 0.7",camere,1.0,True,True,1.0
+q060,tehnologie,"prezisă, încredere ≥ 0.7",camere,1.0,True,True,1.0
+q061,tehnologie,"prezisă, încredere ≥ 0.7",-,9.0,False,False,0.1111111111111111
+q062,tehnologie,"prezisă, încredere ≥ 0.7",camere,,False,False,0.0
+q063,tehnologie,"prezisă, încredere ≥ 0.7",-,1.0,True,True,1.0
+q064,tehnologie,"prezisă, încredere ≥ 0.7",switch,5.0,False,True,0.2
+q083,procedura,"prezisă, încredere ≥ 0.7",-,2.0,False,True,0.5
+q084,procedura,"prezisă, încredere ≥ 0.7",camere,,False,False,0.0
+q085,procedura,"prezisă, încredere ≥ 0.7",nvr,2.0,False,True,0.5
+q086,procedura,"prezisă, încredere ≥ 0.7",nvr,2.0,False,True,0.5
+q087,procedura,"prezisă, încredere ≥ 0.7",camere,4.0,False,True,0.25
+q088,procedura,"prezisă, încredere ≥ 0.7",camere,,False,False,0.0
+q089,procedura,"prezisă, încredere ≥ 0.7",interfoane,2.0,False,True,0.5
+q001,rand,"prezisă, încredere ≥ 0.9",-,1.0,True,True,1.0
+q002,rand,"prezisă, încredere ≥ 0.9",-,,False,False,0.0
+q003,rand,"prezisă, încredere ≥ 0.9",camere,4.0,False,True,0.25
+q004,rand,"prezisă, încredere ≥ 0.9",camere,1.0,True,True,1.0
+q005,rand,"prezisă, încredere ≥ 0.9",-,1.0,True,True,1.0
+q006,rand,"prezisă, încredere ≥ 0.9",-,2.0,False,True,0.5
+q007,rand,"prezisă, încredere ≥ 0.9",camere,6.0,False,False,0.16666666666666666
+q008,rand,"prezisă, încredere ≥ 0.9",camere,1.0,True,True,1.0
+q009,rand,"prezisă, încredere ≥ 0.9",camere,10.0,False,False,0.1
+q010,rand,"prezisă, încredere ≥ 0.9",-,4.0,False,True,0.25
+q011,rand,"prezisă, încredere ≥ 0.9",camere,1.0,True,True,1.0
+q012,rand,"prezisă, încredere ≥ 0.9",camere,1.0,True,True,1.0
+q013,rand,"prezisă, încredere ≥ 0.9",camere,2.0,False,True,0.5
+q014,rand,"prezisă, încredere ≥ 0.9",camere,1.0,True,True,1.0
+q015,rand,"prezisă, încredere ≥ 0.9",-,1.0,True,True,1.0
+q016,rand,"prezisă, încredere ≥ 0.9",-,1.0,True,True,1.0
+q017,rand,"prezisă, încredere ≥ 0.9",-,1.0,True,True,1.0
+q018,rand,"prezisă, încredere ≥ 0.9",nvr,2.0,False,True,0.5
+q019,rand,"prezisă, încredere ≥ 0.9",nvr,2.0,False,True,0.5
+q020,rand,"prezisă, încredere ≥ 0.9",nvr,1.0,True,True,1.0
+q021,rand,"prezisă, încredere ≥ 0.9",nvr,2.0,False,True,0.5
+q022,rand,"prezisă, încredere ≥ 0.9",nvr,1.0,True,True,1.0
+q023,rand,"prezisă, încredere ≥ 0.9",-,1.0,True,True,1.0
+q024,rand,"prezisă, încredere ≥ 0.9",nvr,1.0,True,True,1.0
+q025,rand,"prezisă, încredere ≥ 0.9",nvr,1.0,True,True,1.0
+q026,rand,"prezisă, încredere ≥ 0.9",nvr,1.0,True,True,1.0
+q027,rand,"prezisă, încredere ≥ 0.9",nvr,3.0,False,True,0.3333333333333333
+q028,rand,"prezisă, încredere ≥ 0.9",-,2.0,False,True,0.5
+q029,rand,"prezisă, încredere ≥ 0.9",-,2.0,False,True,0.5
+q030,rand,"prezisă, încredere ≥ 0.9",-,1.0,True,True,1.0
+q031,rand,"prezisă, încredere ≥ 0.9",switch,1.0,True,True,1.0
+q032,rand,"prezisă, încredere ≥ 0.9",switch,3.0,False,True,0.3333333333333333
+q033,rand,"prezisă, încredere ≥ 0.9",-,2.0,False,True,0.5
+q034,rand,"prezisă, încredere ≥ 0.9",switch,1.0,True,True,1.0
+q035,rand,"prezisă, încredere ≥ 0.9",switch,3.0,False,True,0.3333333333333333
+q036,rand,"prezisă, încredere ≥ 0.9",-,3.0,False,True,0.3333333333333333
+q037,rand,"prezisă, încredere ≥ 0.9",interfoane,2.0,False,True,0.5
+q038,rand,"prezisă, încredere ≥ 0.9",-,1.0,True,True,1.0
+q039,rand,"prezisă, încredere ≥ 0.9",interfoane,1.0,True,True,1.0
+q040,rand,"prezisă, încredere ≥ 0.9",-,1.0,True,True,1.0
+q041,rand,"prezisă, încredere ≥ 0.9",interfoane,1.0,True,True,1.0
+q042,rand,"prezisă, încredere ≥ 0.9",-,1.0,True,True,1.0
+q043,rand,"prezisă, încredere ≥ 0.9",camere,,False,False,0.0
+q044,rand,"prezisă, încredere ≥ 0.9",-,5.0,False,True,0.2
+q045,grupa,"prezisă, încredere ≥ 0.9",camere,3.0,False,True,0.3333333333333333
+q046,grupa,"prezisă, încredere ≥ 0.9",camere,3.0,False,True,0.3333333333333333
+q047,grupa,"prezisă, încredere ≥ 0.9",camere,1.0,True,True,1.0
+q048,grupa,"prezisă, încredere ≥ 0.9",camere,,False,False,0.0
+q049,grupa,"prezisă, încredere ≥ 0.9",nvr,2.0,False,True,0.5
+q050,grupa,"prezisă, încredere ≥ 0.9",nvr,1.0,True,True,1.0
+q051,grupa,"prezisă, încredere ≥ 0.9",-,2.0,False,True,0.5
+q052,grupa,"prezisă, încredere ≥ 0.9",-,1.0,True,True,1.0
+q053,grupa,"prezisă, încredere ≥ 0.9",-,2.0,False,True,0.5
+q054,grupa,"prezisă, încredere ≥ 0.9",-,1.0,True,True,1.0
+q055,grupa,"prezisă, încredere ≥ 0.9",interfoane,3.0,False,True,0.3333333333333333
+q056,grupa,"prezisă, încredere ≥ 0.9",interfoane,2.0,False,True,0.5
+q057,tehnologie,"prezisă, încredere ≥ 0.9",camere,1.0,True,True,1.0
+q058,tehnologie,"prezisă, încredere ≥ 0.9",camere,1.0,True,True,1.0
+q059,tehnologie,"prezisă, încredere ≥ 0.9",camere,1.0,True,True,1.0
+q060,tehnologie,"prezisă, încredere ≥ 0.9",-,8.0,False,False,0.125
+q061,tehnologie,"prezisă, încredere ≥ 0.9",-,9.0,False,False,0.1111111111111111
+q062,tehnologie,"prezisă, încredere ≥ 0.9",-,1.0,True,True,1.0
+q063,tehnologie,"prezisă, încredere ≥ 0.9",-,1.0,True,True,1.0
+q064,tehnologie,"prezisă, încredere ≥ 0.9",-,5.0,False,True,0.2
+q083,procedura,"prezisă, încredere ≥ 0.9",-,2.0,False,True,0.5
+q084,procedura,"prezisă, încredere ≥ 0.9",camere,,False,False,0.0
+q085,procedura,"prezisă, încredere ≥ 0.9",nvr,2.0,False,True,0.5
+q086,procedura,"prezisă, încredere ≥ 0.9",nvr,2.0,False,True,0.5
+q087,procedura,"prezisă, încredere ≥ 0.9",camere,4.0,False,True,0.25
+q088,procedura,"prezisă, încredere ≥ 0.9",camere,,False,False,0.0
+q089,procedura,"prezisă, încredere ≥ 0.9",interfoane,2.0,False,True,0.5
+q001,rand,"regula, altfel bge-m3",camere,1.0,True,True,1.0
+q002,rand,"regula, altfel bge-m3",camere,,False,False,0.0
+q003,rand,"regula, altfel bge-m3",camere,4.0,False,True,0.25
+q004,rand,"regula, altfel bge-m3",camere,1.0,True,True,1.0
+q005,rand,"regula, altfel bge-m3",camere,1.0,True,True,1.0
+q006,rand,"regula, altfel bge-m3",camere,2.0,False,True,0.5
+q007,rand,"regula, altfel bge-m3",camere,6.0,False,False,0.16666666666666666
+q008,rand,"regula, altfel bge-m3",camere,1.0,True,True,1.0
+q009,rand,"regula, altfel bge-m3",camere,10.0,False,False,0.1
+q010,rand,"regula, altfel bge-m3",camere,4.0,False,True,0.25
+q011,rand,"regula, altfel bge-m3",camere,1.0,True,True,1.0
+q012,rand,"regula, altfel bge-m3",camere,1.0,True,True,1.0
+q013,rand,"regula, altfel bge-m3",camere,2.0,False,True,0.5
+q014,rand,"regula, altfel bge-m3",camere,1.0,True,True,1.0
+q015,rand,"regula, altfel bge-m3",camere,1.0,True,True,1.0
+q016,rand,"regula, altfel bge-m3",camere,1.0,True,True,1.0
+q017,rand,"regula, altfel bge-m3",nvr,1.0,True,True,1.0
+q018,rand,"regula, altfel bge-m3",nvr,2.0,False,True,0.5
+q019,rand,"regula, altfel bge-m3",nvr,2.0,False,True,0.5
+q020,rand,"regula, altfel bge-m3",nvr,1.0,True,True,1.0
+q021,rand,"regula, altfel bge-m3",nvr,2.0,False,True,0.5
+q022,rand,"regula, altfel bge-m3",nvr,1.0,True,True,1.0
+q023,rand,"regula, altfel bge-m3",nvr,1.0,True,True,1.0
+q024,rand,"regula, altfel bge-m3",nvr,1.0,True,True,1.0
+q025,rand,"regula, altfel bge-m3",nvr,1.0,True,True,1.0
+q026,rand,"regula, altfel bge-m3",nvr,1.0,True,True,1.0
+q027,rand,"regula, altfel bge-m3",nvr,3.0,False,True,0.3333333333333333
+q028,rand,"regula, altfel bge-m3",switch,2.0,False,True,0.5
+q029,rand,"regula, altfel bge-m3",switch,2.0,False,True,0.5
+q030,rand,"regula, altfel bge-m3",switch,1.0,True,True,1.0
+q031,rand,"regula, altfel bge-m3",switch,1.0,True,True,1.0
+q032,rand,"regula, altfel bge-m3",switch,3.0,False,True,0.3333333333333333
+q033,rand,"regula, altfel bge-m3",switch,2.0,False,True,0.5
+q034,rand,"regula, altfel bge-m3",switch,1.0,True,True,1.0
+q035,rand,"regula, altfel bge-m3",switch,3.0,False,True,0.3333333333333333
+q036,rand,"regula, altfel bge-m3",switch,3.0,False,True,0.3333333333333333
+q037,rand,"regula, altfel bge-m3",interfoane,2.0,False,True,0.5
+q038,rand,"regula, altfel bge-m3",interfoane,1.0,True,True,1.0
+q039,rand,"regula, altfel bge-m3",interfoane,1.0,True,True,1.0
+q040,rand,"regula, altfel bge-m3",interfoane,1.0,True,True,1.0
+q041,rand,"regula, altfel bge-m3",interfoane,1.0,True,True,1.0
+q042,rand,"regula, altfel bge-m3",interfoane,1.0,True,True,1.0
+q043,rand,"regula, altfel bge-m3",camere,,False,False,0.0
+q044,rand,"regula, altfel bge-m3",interfoane,5.0,False,True,0.2
+q045,grupa,"regula, altfel bge-m3",camere,3.0,False,True,0.3333333333333333
+q046,grupa,"regula, altfel bge-m3",camere,3.0,False,True,0.3333333333333333
+q047,grupa,"regula, altfel bge-m3",camere,1.0,True,True,1.0
+q048,grupa,"regula, altfel bge-m3",camere,,False,False,0.0
+q049,grupa,"regula, altfel bge-m3",nvr,2.0,False,True,0.5
+q050,grupa,"regula, altfel bge-m3",nvr,1.0,True,True,1.0
+q051,grupa,"regula, altfel bge-m3",nvr,2.0,False,True,0.5
+q052,grupa,"regula, altfel bge-m3",switch,1.0,True,True,1.0
+q053,grupa,"regula, altfel bge-m3",switch,2.0,False,True,0.5
+q054,grupa,"regula, altfel bge-m3",switch,1.0,True,True,1.0
+q055,grupa,"regula, altfel bge-m3",interfoane,3.0,False,True,0.3333333333333333
+q056,grupa,"regula, altfel bge-m3",interfoane,2.0,False,True,0.5
+q057,tehnologie,"regula, altfel bge-m3",camere,1.0,True,True,1.0
+q058,tehnologie,"regula, altfel bge-m3",camere,1.0,True,True,1.0
+q059,tehnologie,"regula, altfel bge-m3",camere,1.0,True,True,1.0
+q060,tehnologie,"regula, altfel bge-m3",camere,1.0,True,True,1.0
+q061,tehnologie,"regula, altfel bge-m3",switch,9.0,False,False,0.1111111111111111
+q062,tehnologie,"regula, altfel bge-m3",camere,,False,False,0.0
+q063,tehnologie,"regula, altfel bge-m3",nvr,1.0,True,True,1.0
+q064,tehnologie,"regula, altfel bge-m3",switch,5.0,False,True,0.2
+q083,procedura,"regula, altfel bge-m3",switch,2.0,False,True,0.5
+q084,procedura,"regula, altfel bge-m3",switch,1.0,True,True,1.0
+q085,procedura,"regula, altfel bge-m3",nvr,2.0,False,True,0.5
+q086,procedura,"regula, altfel bge-m3",nvr,2.0,False,True,0.5
+q087,procedura,"regula, altfel bge-m3",camere,4.0,False,True,0.25
+q088,procedura,"regula, altfel bge-m3",camere,,False,False,0.0
+q089,procedura,"regula, altfel bge-m3",interfoane,2.0,False,True,0.5

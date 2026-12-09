@@ -1,0 +1,95 @@
+id,tip,motiv,intrebare,fara_raspuns,cod_absent,cos_max
+q001,rand,,Ce port de rețea are camera IPC-HF5541E-E?,False,False,0.6717565655708313
+q002,rand,,Ce opțiuni de stocare are camera IPC-PDW3849-A180-E2-AS-PV-BLACK?,False,False,0.729293942451477
+q003,rand,,Ce tip de obiectiv are camera IPC-HFW2649TL-S-LED-PRO?,False,False,0.6834679841995239
+q004,rand,,Ce rază de iluminare IR are camera IPC-HFW2849S-S-IL?,False,False,0.7220033407211304
+q005,rand,,Din ce material e carcasa camerei IPC-HFW1639TC-A-IL?,False,False,0.6735241413116455
+q006,rand,,În ce interval de temperatură funcționează camera IPC-PDW2849-A180-E2-S-PV?,False,False,0.7057196497917175
+q007,rand,,Ce WDR are camera IPC-HDBW3649E-AS-IL-black?,False,False,0.7286566495895386
+q008,rand,,Ce distanță focală are obiectivul camerei IPC-HUM4231S-L4?,False,False,0.7114775776863098
+q009,rand,,Ce grad de protecție are camera IPC-HFW5541T-ASE?,False,False,0.7601639032363892
+q010,rand,,Cât cântărește camera IPC-HFW3849T1-AS-PV-PRO?,False,False,0.7142536640167236
+q011,rand,,La ce iluminare minimă poate filma camera IPC-HDW3849QM-S-IL?,False,False,0.760884165763855
+q012,rand,,Ce senzor de imagine folosește camera IPC-PFW83242-A180-S2?,False,False,0.7125300168991089
+q013,rand,,Ce unghi de vizualizare are camera IPC-HFW2449TL-S-LED-PRO?,False,False,0.70317542552948
+q014,rand,,Camera IPC-T1E40-A are microfon încorporat?,False,False,0.6399393677711487
+q015,rand,,Care este rezoluția maximă a camerei IPC-HDW1439V-A-IL?,False,False,0.7508752346038818
+q016,rand,,Cât consumă camera IPC-HUM8441-L3?,False,False,0.6490054130554199
+q017,rand,,Cum se alimentează NVR-ul NVR4108HS-4KS3?,False,False,0.6680448055267334
+q018,rand,,Ce capacitate de decodare are NVR-ul NVR5208-EI2?,False,False,0.7095082998275757
+q019,rand,,Ce lățime de bandă are NVR-ul NVR5464-EI?,False,False,0.6724282503128052
+q020,rand,,Câte camere pot fi conectate la NVR-ul NVR4216-16P-4KS3?,False,False,0.7203754782676697
+q021,rand,,Ce rezoluții de cameră acceptă NVR-ul NVR4108/4116HS-8P-4KS2?,False,False,0.724240779876709
+q022,rand,,Ce dimensiuni are NVR-ul NVR5464-EI2?,False,False,0.7046321034431458
+q023,rand,,Ce ieșiri video are NVR-ul NVR2104HS-P-4KS3?,False,False,0.7550156116485596
+q024,rand,,Câte hard diskuri suportă NVR-ul NVR2104-S3?,False,False,0.6570771336555481
+q025,rand,,Cât consumă NVR-ul NVR5864-EI?,False,False,0.7340012788772583
+q026,rand,,Câte porturi USB are NVR-ul NVR1104HS-W-S2-CE?,False,False,0.7013787031173706
+q027,rand,,Câte intrări de alarmă are NVR-ul NVR5232-EI?,False,False,0.722237229347229
+q028,rand,,Ce putere PoE oferă switch-ul PFS3005-4GT-36?,False,False,0.741179347038269
+q029,rand,,Ce standarde PoE suportă switch-ul CS4218-16ET-240?,False,False,0.7287830114364624
+q030,rand,,Switch-ul CS4010-8GT-110 este de nivel 2 sau de nivel 3?,False,False,0.5767118334770203
+q031,rand,,Ce rată de transfer a pachetelor are switch-ul S3226-24ET-240?,False,False,0.7171010971069336
+q032,rand,,Cât consumă switch-ul LR2110-8ET-120?,False,False,0.6627250909805298
+q033,rand,,Câte adrese MAC poate memora switch-ul CHS4110-8ET-90-F?,False,False,0.6074193120002747
+q034,rand,,La ce temperaturi funcționează switch-ul HS4412-8ET-120?,False,False,0.6865249872207642
+q035,rand,,Ce capacitate de comutare are switch-ul PFS4210-8GT-DP?,False,False,0.6595741510391235
+q036,rand,,Ce alimentare folosește switch-ul PFS3010-8GT-65?,False,False,0.6552899479866028
+q037,rand,,VTH5113H-W are Wi-Fi?,False,False,0.6605050563812256
+q038,rand,,Ce card de memorie acceptă VDKP01-WG?,False,False,0.6749016046524048
+q039,rand,,Ce port de rețea are VTO2101E-P?,False,False,0.6687673330307007
+q040,rand,,Cât consumă VTH5321GB-W?,False,False,0.6693949699401855
+q041,rand,,La ce temperaturi funcționează VTO2003F?,False,False,0.6313655376434326
+q042,rand,,Ce ecran are KTA02M?,False,False,0.6152371168136597
+q043,rand,,Ce grad de protecție are KTX03?,False,False,0.6027383804321289
+q044,rand,,Ce cameră are interfonul KTP03?,False,False,0.6110973358154297
+q045,grupa,,Ce porturi are camera IPC-HFW3441T-AS-P?,False,False,0.6927530765533447
+q046,grupa,,Ce funcții inteligente are camera IPC-HFW3649T1-AS-PV-PRO?,False,False,0.7051980495452881
+q047,grupa,,În ce condiții de mediu poate fi folosită camera IPC-HFW2549S-S-IL?,False,False,0.6711775660514832
+q048,grupa,,Ce caracteristici are obiectivul camerei IPC-HFW3849T1-AS-PV?,False,False,0.720989465713501
+q049,grupa,,Ce porturi are NVR-ul NVR2116HS-S3?,False,False,0.718032717704773
+q050,grupa,,Ce funcții AI are NVR-ul NVR4208-EI?,False,False,0.7171093225479126
+q051,grupa,,Ce tipuri de alarme are NVR-ul NVR5224-24P-4KS2?,False,False,0.6736284494400024
+q052,grupa,,Ce porturi și ce alimentare are switch-ul AS5500-24GT4XF?,False,False,0.6953548192977905
+q053,grupa,,Ce performanțe de comutare are switch-ul PFS4218-16GT2GF-240?,False,False,0.700774073600769
+q054,grupa,,Ce dimensiuni și ce greutate are switch-ul S3218-16ET-135?,False,False,0.6835814118385315
+q055,grupa,,Ce porturi are VTO6521H?,False,False,0.6349588632583618
+q056,grupa,,"Ce date generale (alimentare, mediu) are VTH2621G-WP?",False,False,0.6521844863891602
+q057,tehnologie,,Ce face tehnologia Smart Dual Light la camerele Dahua?,False,False,0.7060657739639282
+q058,tehnologie,,Ce este SMD Plus?,False,False,0.5953571796417236
+q059,tehnologie,,Ce face funcția AI SSA la camerele Dahua?,False,False,0.6970940232276917
+q060,tehnologie,,Cum funcționează protecția perimetrală (Perimeter Protection) la Dahua?,False,False,0.6664136052131653
+q061,tehnologie,,Ce face funcția PoE Watchdog a switch-urilor Dahua?,False,False,0.6973913908004761
+q062,tehnologie,,Ce este Quick Pick la Dahua?,False,False,0.6470948457717896
+q063,tehnologie,,La ce folosește AcuPick?,False,False,0.600788414478302
+q064,tehnologie,,Ce înseamnă Hi-PoE la switch-urile Dahua?,False,False,0.7254003286361694
+q065,fara_raspuns,model absent,Ce rază IR are camera Dahua DH-SD49425XB-HNR?,True,True,0.6395530700683594
+q066,fara_raspuns,model absent,Ce senzor are camera IPC-HFW1839TC-A-IL?,True,True,0.6974297165870667
+q067,fara_raspuns,model absent,Câte canale are NVR-ul DHI-NVR4416-16P-EI?,True,True,0.7019020318984985
+q068,fara_raspuns,model absent,Câte porturi PoE are switch-ul DH-PFS3009-8ET1GT-96?,True,True,0.7615326046943665
+q069,fara_raspuns,model absent,Ce ecran are monitorul VTH5422HW-W?,True,True,0.5920901298522949
+q070,fara_raspuns,model absent,Ce distanță focală are camera IPC-HDBW3441R-ZS-S2?,True,True,0.6608772277832031
+q071,fara_raspuns,lipsește din fișă,Cât costă camera IPC-HFW2549S-S-IL?,True,False,0.6901447176933289
+q072,fara_raspuns,lipsește din fișă,Ce garanție are NVR-ul NVR4208-EI?,True,False,0.6985177397727966
+q073,fara_raspuns,lipsește din fișă,În ce țară este fabricat switch-ul CS4220-16GT-240?,True,False,0.5795660018920898
+q074,fara_raspuns,lipsește din fișă,Când a fost lansată camera IPC-HFW3849T1-ZAS-PV-S5?,True,False,0.6918545961380005
+q075,fara_raspuns,lipsește din fișă,Care este cea mai nouă versiune de firmware pentru NVR5216-EI?,True,False,0.6506823301315308
+q076,fara_raspuns,lipsește din fișă,Cât costă kitul de interfon DHI-KTD04?,True,False,0.5837670564651489
+q077,fara_raspuns,alt producător,Ce rezoluție are camera Hikvision DS-2CD2143G2-I?,True,True,0.636255145072937
+q078,fara_raspuns,alt producător,Câte canale are NVR-ul Uniview NVR302-16S?,True,True,0.6405698657035828
+q079,fara_raspuns,alt producător,Ce rază IR are camera Axis P3245-V?,True,True,0.5360682010650635
+q080,fara_raspuns,alt domeniu,Ce spune GDPR despre camerele de supraveghere de pe scara blocului?,True,False,0.5138437747955322
+q081,fara_raspuns,alt domeniu,Cum configurez rețeaua Wi-Fi pe un router TP-Link?,True,False,0.5240251421928406
+q082,fara_raspuns,alt domeniu,Cât costă instalarea unui sistem CCTV cu 4 camere?,True,False,0.5422348976135254
+q083,procedura,,Cum mă conectez prima dată la interfața switch-ului PFS4018-16P-250?,False,False,0.6123608350753784
+q084,procedura,,Am uitat parola la switch-ul PFS4228-24P-370. Cum o pot reseta?,False,False,0.5673126578330994
+q085,procedura,,Cum pot vedea pe telefon camerele conectate la NVR-ul NVR4104-P-XXI?,False,False,0.6314643025398254
+q086,procedura,,Cum pot adăuga în NVR-ul NVR5208-XI camere de la alți producători?,False,False,0.6297236680984497
+q087,procedura,,Cum se poate monta camera IPC-EBW5641-AS?,False,False,0.645319938659668
+q088,procedura,,Cum resetez camera ITC413-PW4D-IZ1?,False,False,0.5878417491912842
+q089,procedura,,Cum se deschide ușa cu kitul de interfon DHI-KTD04?,False,False,0.6000475883483887
+q090,fara_raspuns,procedură,Am uitat parola la NVR / XVR / HCVR. Ce pot face?,True,False,0.5754176378250122
+q091,fara_raspuns,procedură,Cum resetez parola de administrator la NVR-ul NVR4208-EI?,True,False,0.5827536582946777
+q092,fara_raspuns,procedură,Ce fac dacă NVR-ul NVR5216-EI nu mai pornește?,True,False,0.6596376895904541
+q093,fara_raspuns,procedură,De ce camera IPC-HDW3842EM-S nu mai apare în rețea?,True,False,0.6051141023635864
+q094,fara_raspuns,procedură,Cum schimb parola camerei IPC-HFW2449TL-S-LED-PRO?,True,False,0.6087833046913147

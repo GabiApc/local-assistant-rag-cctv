@@ -1,0 +1,10 @@
+{
+ "descriere": "documente necunoscute (scripts/documente_necunoscute.py): scorul = mediana pe bucăți a semnalului „vecin”; sub prag, documentul nu seamănă cu fișele de antrenare",
+ "semnal": "vecin",
+ "prag": 0.777,
+ "cuantila": 0.01,
+ "auc": 0.9837,
+ "embedding_model": "bge-m3",
+ "referinte": "clasificator_referinte.npy",
+ "bucati": 1750
+}
