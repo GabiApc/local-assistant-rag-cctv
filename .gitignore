@@ -1,0 +1,33 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Secrete / setări locale
+.env
+
+# Documentele descărcate nu se urcă în git (drepturi de autor);
+# lista lor publică e în data/manifest.csv
+data/raw/**
+!data/raw/pdfs/.gitkeep
+
+# Frontend
+node_modules/
+dist/
+
+# Text extras din documente (generat de app.ingestion.preview și de notebook-ul 01)
+data/extracted/
+
+# Cache-uri care se refac singure (text extras din PDF-uri, vectori). Rămân în proiect
+# data/cache/llm, rerank și clasificator: fără ele, refacerea evaluărilor durează zeci de minute.
+data/cache/extract/
+data/cache/embed/
+data/cache/sugestii/
+
+# Modelul de reordonare (636 MB): îl descarcă serviciul reranker-pull din docker compose
+models/reranker/*.gguf
+models/reranker/*.part
+
+# Setări de editor
+.vscode/

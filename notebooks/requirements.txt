@@ -1,0 +1,9 @@
+# Dependențele notebook-urilor (rulate local, din venv). Notebook-urile importă codul aplicației
+# din backend/app, deci au nevoie și de bibliotecile backend-ului.
+-r ../backend/requirements.txt
+jupyter
+pandas
+scikit-learn        # clasificatorul de categorie (notebook-ul 05, scripts/clasificator.py)
+matplotlib
+tokenizers          # tokenizatorul bge-m3 (numărarea tokenilor), descărcat de pe Hugging Face la prima rulare
+huggingface_hub

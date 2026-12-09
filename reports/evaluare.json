@@ -1,0 +1,2794 @@
+{
+ "generat": "2026-12-07T21:17",
+ "llm": "qwen3.5:9b",
+ "embed": "bge-m3",
+ "set": {
+  "intrebari": 94,
+  "cu_raspuns": 71,
+  "fara_raspuns": 23,
+  "continuari": 12,
+  "comunicare": 16,
+  "verificate": 106,
+  "total": 106
+ },
+ "cautare": {
+  "seturi": [
+   {
+    "nume": "test (RO)",
+    "n": 71,
+    "rows": [
+     {
+      "configuratie": "inițial",
+      "metoda": "bm25",
+      "MRR@10": [
+       0.2597,
+       0.2053,
+       0.3204
+      ],
+      "Hit@1": [
+       0.0704,
+       0.0141,
+       0.1408
+      ],
+      "Hit@5": [
+       0.4648,
+       0.3521,
+       0.5775
+      ]
+     },
+     {
+      "configuratie": "inițial",
+      "metoda": "dense",
+      "MRR@10": [
+       0.6211,
+       0.5323,
+       0.707
+      ],
+      "Hit@1": [
+       0.4366,
+       0.3239,
+       0.5493
+      ],
+      "Hit@5": [
+       0.8451,
+       0.7606,
+       0.9296
+      ]
+     },
+     {
+      "configuratie": "inițial",
+      "metoda": "hibrid",
+      "MRR@10": [
+       0.5118,
+       0.4308,
+       0.5991
+      ],
+      "Hit@1": [
+       0.2958,
+       0.1972,
+       0.4085
+      ],
+      "Hit@5": [
+       0.7887,
+       0.6901,
+       0.8732
+      ]
+     },
+     {
+      "configuratie": "acum",
+      "metoda": "bm25",
+      "MRR@10": [
+       0.314,
+       0.2495,
+       0.3854
+      ],
+      "Hit@1": [
+       0.1268,
+       0.0563,
+       0.2113
+      ],
+      "Hit@5": [
+       0.5211,
+       0.4085,
+       0.6338
+      ]
+     },
+     {
+      "configuratie": "acum",
+      "metoda": "dense",
+      "MRR@10": [
+       0.6211,
+       0.5323,
+       0.707
+      ],
+      "Hit@1": [
+       0.4366,
+       0.3239,
+       0.5493
+      ],
+      "Hit@5": [
+       0.8451,
+       0.7606,
+       0.9296
+      ]
+     },
+     {
+      "configuratie": "acum",
+      "metoda": "hibrid",
+      "MRR@10": [
+       0.6563,
+       0.5745,
+       0.7401
+      ],
+      "Hit@1": [
+       0.4789,
+       0.3662,
+       0.5915
+      ],
+      "Hit@5": [
+       0.8873,
+       0.8028,
+       0.9577
+      ]
+     },
+     {
+      "configuratie": "acum",
+      "metoda": "reranker",
+      "MRR@10": [
+       0.7714,
+       0.7035,
+       0.8427
+      ],
+      "Hit@1": [
+       0.6197,
+       0.507,
+       0.7324
+      ],
+      "Hit@5": [
+       0.9577,
+       0.9014,
+       1.0
+      ]
+     }
+    ]
+   },
+   {
+    "nume": "automat (EN)",
+    "n": 1000,
+    "rows": [
+     {
+      "configuratie": "inițial",
+      "metoda": "bm25",
+      "MRR@10": [
+       0.5949,
+       0.5724,
+       0.6183
+      ],
+      "Hit@1": [
+       0.431,
+       0.4,
+       0.463
+      ],
+      "Hit@5": [
+       0.812,
+       0.788,
+       0.836
+      ]
+     },
+     {
+      "configuratie": "inițial",
+      "metoda": "dense",
+      "MRR@10": [
+       0.756,
+       0.7348,
+       0.7767
+      ],
+      "Hit@1": [
+       0.626,
+       0.595,
+       0.656
+      ],
+      "Hit@5": [
+       0.93,
+       0.914,
+       0.945
+      ]
+     },
+     {
+      "configuratie": "inițial",
+      "metoda": "hibrid",
+      "MRR@10": [
+       0.7824,
+       0.7628,
+       0.8029
+      ],
+      "Hit@1": [
+       0.664,
+       0.635,
+       0.694
+      ],
+      "Hit@5": [
+       0.926,
+       0.909,
+       0.942
+      ]
+     },
+     {
+      "configuratie": "acum",
+      "metoda": "bm25",
+      "MRR@10": [
+       0.8557,
+       0.8389,
+       0.8723
+      ],
+      "Hit@1": [
+       0.764,
+       0.737,
+       0.791
+      ],
+      "Hit@5": [
+       0.981,
+       0.972,
+       0.989
+      ]
+     },
+     {
+      "configuratie": "acum",
+      "metoda": "dense",
+      "MRR@10": [
+       0.756,
+       0.7348,
+       0.7767
+      ],
+      "Hit@1": [
+       0.626,
+       0.595,
+       0.656
+      ],
+      "Hit@5": [
+       0.93,
+       0.914,
+       0.945
+      ]
+     },
+     {
+      "configuratie": "acum",
+      "metoda": "hibrid",
+      "MRR@10": [
+       0.8179,
+       0.7992,
+       0.8362
+      ],
+      "Hit@1": [
+       0.705,
+       0.676,
+       0.734
+      ],
+      "Hit@5": [
+       0.957,
+       0.944,
+       0.969
+      ]
+     },
+     {
+      "configuratie": "acum",
+      "metoda": "reranker",
+      "MRR@10": [
+       0.9105,
+       0.8965,
+       0.9244
+      ],
+      "Hit@1": [
+       0.857,
+       0.836,
+       0.879
+      ],
+      "Hit@5": [
+       0.98,
+       0.971,
+       0.988
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "refuz": {
+  "matrice": [
+   [
+    22,
+    1
+   ],
+   [
+    0,
+    71
+   ]
+  ],
+  "randuri": [
+   "adevăr: fără răspuns",
+   "adevăr: cu răspuns"
+  ],
+  "coloane": [
+   "prezis: refuz",
+   "prezis: caută"
+  ],
+  "precizie": 1.0,
+  "recall": 0.9565,
+  "F1": 0.9778,
+  "acuratețe": 0.9894,
+  "pe_motiv": [
+   {
+    "motiv": "model absent",
+    "n": 6,
+    "inițial": 1.0,
+    "acum, 4B, fără reranker": 1.0,
+    "acum, 4B": 1.0,
+    "acum": 1.0,
+    "acum, fără poartă": 1.0
+   },
+   {
+    "motiv": "lipsește din fișă",
+    "n": 6,
+    "inițial": 1.0,
+    "acum, 4B, fără reranker": 1.0,
+    "acum, 4B": 1.0,
+    "acum": 1.0,
+    "acum, fără poartă": 1.0
+   },
+   {
+    "motiv": "alt producător",
+    "n": 3,
+    "inițial": 1.0,
+    "acum, 4B, fără reranker": 1.0,
+    "acum, 4B": 1.0,
+    "acum": 1.0,
+    "acum, fără poartă": 1.0
+   },
+   {
+    "motiv": "alt domeniu",
+    "n": 3,
+    "inițial": 1.0,
+    "acum, 4B, fără reranker": 1.0,
+    "acum, 4B": 1.0,
+    "acum": 1.0,
+    "acum, fără poartă": 1.0
+   },
+   {
+    "motiv": "procedură",
+    "n": 5,
+    "inițial": 0.8,
+    "acum, 4B, fără reranker": 0.8,
+    "acum, 4B": 1.0,
+    "acum": 0.8,
+    "acum, fără poartă": 0.8
+   }
+  ],
+  "refuzuri_gresite": {
+   "inițial": 3,
+   "acum, 4B, fără reranker": 1,
+   "acum, 4B": 2,
+   "acum": 0,
+   "acum, fără poartă": 0
+  },
+  "timp_modele_necunoscute_ms": {
+   "inițial": 991.0,
+   "acum, 4B, fără reranker": 0.0,
+   "acum, 4B": 0.0,
+   "acum": 0.0,
+   "acum, fără poartă": 2001.0
+  }
+ },
+ "raspunsuri": {
+  "metrici": [
+   "în prompt",
+   "citare corectă",
+   "corect cu sursă",
+   "are cifre inventate",
+   "clarificare inutilă"
+  ],
+  "rows": [
+   {
+    "set": "test",
+    "configuratie": "inițial",
+    "n": 71,
+    "în prompt": [
+     0.7887,
+     0.6901,
+     0.8732
+    ],
+    "citare corectă": [
+     0.7746,
+     0.6761,
+     0.8732
+    ],
+    "corect cu sursă": [
+     0.7292,
+     0.6042,
+     0.8542
+    ],
+    "are cifre inventate": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clarificare inutilă": [
+     0.1831,
+     0.0986,
+     0.2817
+    ]
+   },
+   {
+    "set": "test",
+    "configuratie": "acum, 4B, fără reranker",
+    "n": 71,
+    "în prompt": [
+     0.8873,
+     0.8028,
+     0.9577
+    ],
+    "citare corectă": [
+     0.8732,
+     0.7887,
+     0.9437
+    ],
+    "corect cu sursă": [
+     0.7708,
+     0.6458,
+     0.875
+    ],
+    "are cifre inventate": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clarificare inutilă": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "set": "test",
+    "configuratie": "acum, 4B",
+    "n": 71,
+    "în prompt": [
+     0.9577,
+     0.9014,
+     1.0
+    ],
+    "citare corectă": [
+     0.9437,
+     0.8873,
+     0.9859
+    ],
+    "corect cu sursă": [
+     0.8125,
+     0.7083,
+     0.9167
+    ],
+    "are cifre inventate": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clarificare inutilă": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "set": "test",
+    "configuratie": "acum",
+    "n": 71,
+    "în prompt": [
+     0.9577,
+     0.9014,
+     1.0
+    ],
+    "citare corectă": [
+     0.9155,
+     0.8451,
+     0.9718
+    ],
+    "corect cu sursă": [
+     0.8333,
+     0.7292,
+     0.9375
+    ],
+    "are cifre inventate": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clarificare inutilă": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "set": "test",
+    "configuratie": "acum, fără poartă",
+    "n": 71,
+    "în prompt": [
+     0.9577,
+     0.9014,
+     1.0
+    ],
+    "citare corectă": [
+     0.9155,
+     0.8451,
+     0.9718
+    ],
+    "corect cu sursă": [
+     0.8333,
+     0.7292,
+     0.9375
+    ],
+    "are cifre inventate": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clarificare inutilă": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "set": "continuări",
+    "configuratie": "inițial",
+    "n": 8,
+    "în prompt": [
+     0.25,
+     0.0,
+     0.625
+    ],
+    "citare corectă": [
+     0.25,
+     0.0,
+     0.625
+    ],
+    "corect cu sursă": [
+     0.125,
+     0.0,
+     0.375
+    ],
+    "are cifre inventate": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clarificare inutilă": [
+     0.625,
+     0.25,
+     0.875
+    ]
+   },
+   {
+    "set": "continuări (model propus)",
+    "configuratie": "inițial",
+    "n": 3,
+    "în prompt": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "citare corectă": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "corect cu sursă": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "are cifre inventate": [
+     0.3333,
+     0.0,
+     1.0
+    ],
+    "clarificare inutilă": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "set": "continuări",
+    "configuratie": "acum, 4B, fără reranker",
+    "n": 8,
+    "în prompt": [
+     0.875,
+     0.625,
+     1.0
+    ],
+    "citare corectă": [
+     0.875,
+     0.625,
+     1.0
+    ],
+    "corect cu sursă": [
+     0.625,
+     0.25,
+     0.875
+    ],
+    "are cifre inventate": [
+     0.125,
+     0.0,
+     0.375
+    ],
+    "clarificare inutilă": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "set": "continuări (model propus)",
+    "configuratie": "acum, 4B, fără reranker",
+    "n": 3,
+    "în prompt": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "citare corectă": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "corect cu sursă": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "are cifre inventate": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clarificare inutilă": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "set": "continuări",
+    "configuratie": "acum, 4B",
+    "n": 8,
+    "în prompt": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "citare corectă": [
+     0.75,
+     0.375,
+     1.0
+    ],
+    "corect cu sursă": [
+     0.625,
+     0.25,
+     0.875
+    ],
+    "are cifre inventate": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clarificare inutilă": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "set": "continuări (model propus)",
+    "configuratie": "acum, 4B",
+    "n": 3,
+    "în prompt": [
+     0.3333,
+     0.0,
+     1.0
+    ],
+    "citare corectă": [
+     0.3333,
+     0.0,
+     1.0
+    ],
+    "corect cu sursă": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "are cifre inventate": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clarificare inutilă": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "set": "continuări",
+    "configuratie": "acum",
+    "n": 8,
+    "în prompt": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "citare corectă": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "corect cu sursă": [
+     0.75,
+     0.5,
+     1.0
+    ],
+    "are cifre inventate": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clarificare inutilă": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "set": "continuări (model propus)",
+    "configuratie": "acum",
+    "n": 3,
+    "în prompt": [
+     0.3333,
+     0.0,
+     1.0
+    ],
+    "citare corectă": [
+     0.3333,
+     0.0,
+     1.0
+    ],
+    "corect cu sursă": [
+     0.3333,
+     0.0,
+     1.0
+    ],
+    "are cifre inventate": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clarificare inutilă": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "set": "continuări",
+    "configuratie": "acum, fără poartă",
+    "n": 8,
+    "în prompt": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "citare corectă": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "corect cu sursă": [
+     0.75,
+     0.5,
+     1.0
+    ],
+    "are cifre inventate": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clarificare inutilă": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "set": "continuări (model propus)",
+    "configuratie": "acum, fără poartă",
+    "n": 3,
+    "în prompt": [
+     0.3333,
+     0.0,
+     1.0
+    ],
+    "citare corectă": [
+     0.3333,
+     0.0,
+     1.0
+    ],
+    "corect cu sursă": [
+     0.3333,
+     0.0,
+     1.0
+    ],
+    "are cifre inventate": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clarificare inutilă": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "set": "comunicare",
+    "configuratie": "inițial",
+    "n": 13,
+    "în prompt": [
+     0.3333,
+     0.0,
+     1.0
+    ],
+    "citare corectă": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "corect cu sursă": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "are cifre inventate": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clarificare inutilă": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "set": "comunicare",
+    "configuratie": "acum, 4B, fără reranker",
+    "n": 13,
+    "în prompt": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "citare corectă": [
+     0.6667,
+     0.0,
+     1.0
+    ],
+    "corect cu sursă": [
+     0.6667,
+     0.0,
+     1.0
+    ],
+    "are cifre inventate": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clarificare inutilă": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "set": "comunicare",
+    "configuratie": "acum, 4B",
+    "n": 13,
+    "în prompt": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "citare corectă": [
+     0.6667,
+     0.0,
+     1.0
+    ],
+    "corect cu sursă": [
+     0.6667,
+     0.0,
+     1.0
+    ],
+    "are cifre inventate": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clarificare inutilă": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "set": "comunicare",
+    "configuratie": "acum",
+    "n": 13,
+    "în prompt": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "citare corectă": [
+     0.3333,
+     0.0,
+     1.0
+    ],
+    "corect cu sursă": [
+     0.3333,
+     0.0,
+     1.0
+    ],
+    "are cifre inventate": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clarificare inutilă": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "set": "comunicare",
+    "configuratie": "acum, fără poartă",
+    "n": 13,
+    "în prompt": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "citare corectă": [
+     0.3333,
+     0.0,
+     1.0
+    ],
+    "corect cu sursă": [
+     0.3333,
+     0.0,
+     1.0
+    ],
+    "are cifre inventate": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "clarificare inutilă": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "timp_ms": {
+   "mediana": 2656.5,
+   "p90": 3648.5,
+   "maxim": 11150.0
+  },
+  "tokeni_mediana": 78.0
+ },
+ "configuratie": [
+  {
+   "setare": "limita de bucăți pe fișă (rag_max_per_doc)",
+   "inainte": "3",
+   "acum": "fără limită",
+   "dovada": "Toate întrebările cer o singură fișă; limita scotea din prompt bucăți ale fișei corecte. Mai bine pe ambele seturi de întrebări.",
+   "unde": "notebook 03, secțiunea 5.1"
+  },
+  {
+   "setare": "greutatea BM25 în RRF (rag_bm25_weight)",
+   "inainte": "1",
+   "acum": "0,25",
+   "dovada": "Pe întrebările în română, BM25 vede aproape doar codul modelului și împingea în jos bucata bună găsită de bge-m3.",
+   "unde": "notebook 03, secțiunea 5.2"
+  },
+  {
+   "setare": "parametrii BM25 (k1, b)",
+   "inainte": "1,5 și 0,75",
+   "acum": "0,5 și 0,3",
+   "dovada": "Aleși pe cele 1.000 de întrebări automate: codul repetat și bucățile scurte nu mai câștigă din oficiu.",
+   "unde": "notebook 03, secțiunea 5.3"
+  },
+  {
+   "setare": "reordonarea candidaților (reranker)",
+   "inainte": "—",
+   "acum": "bge-reranker-v2-m3, primii 20",
+   "dovada": "Un cross-encoder citește întrebarea împreună cu fiecare candidat. MRR 0,66 → 0,77 pe întrebările în română și 0,82 → 0,91 pe cele 1.000 în engleză; bucata corectă ajunge în prompt la 68 din 71 de întrebări, față de 63. Glosarul român → englez pentru BM25 nu a adăugat nimic peste el.",
+   "unde": "notebook 03, secțiunea 5.6; notebook 04, secțiunea 3"
+  },
+  {
+   "setare": "LLM-ul",
+   "inainte": "qwen3.5:4b",
+   "acum": "qwen3.5:9b",
+   "dovada": "Toate cifrele de referință la 88% din întrebări, față de 81% cu 4B; corect cu sursă 83% față de 81% (diferențe nesigure pe 48 de întrebări). Niciun refuz greșit (4B: două, la întrebări „cum fac...”) și compară corect la da/nu. Costă ~0,8 s în plus pe răspuns (mediana 2,7 s față de 1,9 s).",
+   "unde": "notebook 04, secțiunile 2, 3, 5 și 6"
+  },
+  {
+   "setare": "mărimea bucăților (max_words)",
+   "inainte": "250",
+   "acum": "250",
+   "dovada": "150 de cuvinte nu aduce nimic pe întrebările în română; nu e nevoie de reingestie.",
+   "unde": "notebook 03, secțiunea 5.5"
+  },
+  {
+   "setare": "refuz pentru modele necunoscute",
+   "inainte": "—",
+   "acum": "înainte de căutare",
+   "dovada": "Codul de model nu apare în documente → refuz direct, în câteva milisecunde, fără alarme false.",
+   "unde": "notebook 03, secțiunea 6; notebook 04, secțiunea 2"
+  },
+  {
+   "setare": "refuzul „în afara domeniului” la întrebări despre echipamente",
+   "inainte": "lăsat la LLM",
+   "acum": "înlocuit în cod cu refuzul obișnuit (tăiat, dacă e lipit după alt răspuns)",
+   "dovada": "La „Am uitat parola la NVR / XVR / HCVR. Ce pot face?”, qwen3.5:9b spunea că întrebarea e în afara domeniului, iar după schimbarea de formulare a lipit acest refuz după cel corect. Acum rămâne doar „Nu am informații...”. Setul de test are de atunci 12 întrebări „cum fac...”: la 6 din cele 7 cu răspuns parțial în fișă citarea e corectă, iar 4 din cele 5 fără răspuns sunt refuzate (a cincea primește un răspuns parțial, cu citări).",
+   "unde": "notebook 04, secțiunile 2-3"
+  },
+  {
+   "setare": "întrebări de continuare („la el”)",
+   "inainte": "căutare doar după întrebare",
+   "acum": "modelul luat din conversație",
+   "dovada": "Bucata corectă ajunge în prompt la 8 din 8 continuări, față de 2 din 8. Când modelul a fost doar propus de asistent („cel recomandat de tine”, 3 conversații): 1 din 3 corecte. Un răspuns cu citări nu mai e luat drept refuz (a rezolvat o conversație); la celelalte două, qwen3.5:9b recomandă o familie de produse (Smart ANPR, ITC) fără cod de model, deși promptul îi cere acum codul. La „camera pe care mi-ai recomandat-o”, aplicația întreabă atunci care model (răspuns fix), în loc să lase LLM-ul să aleagă unul din fragmente.",
+   "unde": "notebook 04, secțiunea 4"
+  },
+  {
+   "setare": "întrebarea de clarificare în prompt (regula 5)",
+   "inainte": "mereu",
+   "acum": "doar fără model",
+   "dovada": "qwen3.5:4b întreba „Ai în minte un model anume?” la 19% din răspunsuri, deși modelul era cunoscut; acum 0%.",
+   "unde": "notebook 04, secțiunile 3-4"
+  },
+  {
+   "setare": "reguli de comunicare (politețe, da/nu, alte mărci)",
+   "inainte": "—",
+   "acum": "răspuns fix la politețe; reguli în prompt",
+   "dovada": "„mulțumesc”, „foarte tare”: răspuns potrivit la 10 din 10 mesaje, față de 2 din 10 (înainte primeau refuzul „în afara domeniului” sau repetau răspunsul). Întrebările despre alte mărci: refuzate 3 din 3.",
+   "unde": "notebook 04, secțiunea 5"
+  },
+  {
+   "setare": "formularea răspunsurilor",
+   "inainte": "regula da/nu mereu în prompt",
+   "acum": "regula da/nu doar la întrebările da/nu; „tu”; răspunsul parțial spus deschis",
+   "dovada": "„Cum resetez camera ITC413-PW4D-IZ1?” primea „Da, poți reseta camera... deoarece acest buton este inclus în specificații”. „Da” la o întrebare deschisă: 4 răspunsuri → 0. Trimiterile la documentație în text („conform specificațiilor”) au scăzut doar puțin (20 → 16 din 82). Notele n-au scăzut: corect cu sursă 83%.",
+   "unde": "notebook 04, secțiunea 5"
+  }
+ ],
+ "exemple": [
+  {
+   "id": "q001",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce port de rețea are camera IPC-HF5541E-E?",
+   "raspuns": "Camera IPC-HF5541E-E are un port de rețea RJ-45 care suportă vitezele 10/100 Base-T [2].",
+   "surse": "[1] IPC-HF5541E-E_fisa_tehnica · Certification · Port | [2] IPC-HF5541E-E_fisa_tehnica · Network | [3] IPC-HF5541E-E_fisa_tehnica · Face Detection · Perimeter Protection | [4] IPC-HF5541E-E_fisa_tehnica · Structure · Ordering Information | [5] IPC-HFW5541E-ZE_fisa_tehnica · Certification · Port",
+   "etapa": "LLM",
+   "ms": 11150,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q002",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce opțiuni de stocare are camera IPC-PDW3849-A180-E2-AS-PV-BLACK?",
+   "raspuns": "Camera are opțiuni de stocare prin card Micro SD (suportă până la 512 GB), FTP, SFTP și NAS [5]. De asemenea, poate fi alimentată cu PoE sau cu un adaptor de alimentare de 12 VDC [3].",
+   "surse": "[1] IPC-PDW3849-A180-E2-AS-PV-BLACK_fisa_tehnica · Environment · Structure · Ordering Information | [2] IPC-PDW3849-A180-E2-AS-PV-BLACK_fisa_tehnica · Camera | [3] IPC-PDW3849-A180-E2-AS-PV-BLACK_fisa_tehnica · Siren and Light Active Deterrence | [4] IPC-PDW3849-A180-E2-AS-PV_fisa_tehnica · Environment · Structure · Ordering Information | [5] IPC-PDW3849-A180-E2-AS-PV-BLACK_fisa_tehnica · Network",
+   "etapa": "LLM",
+   "ms": 2494,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q003",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce tip de obiectiv are camera IPC-HFW2649TL-S-LED-PRO?",
+   "raspuns": "Camera IPC-HFW2649TL-S-LED-PRO are un obiectiv cu focală fixă (fixed-focal) montat pe șurub M16 [1]. Lungimea focală poate fi 2.8 mm, 3.6 mm sau 6 mm, iar diafragma maximă este F1.0 [1].",
+   "surse": "[1] IPC-HFW2649TL-S-LED-PRO_fisa_tehnica · Lens | [2] IPC-HFW2449TL-S-LED-PRO_fisa_tehnica · Lens | [3] IPC-HFW2649TL-S-LED-PRO_fisa_tehnica · Structure · Ordering Informat i on | [4] IPC-HFW2449TL-S-LED-PRO_fisa_tehnica · Structure · Ordering Informat i on | [5] IPC-HFW2849TL-S-LED-PRO_fisa_tehnica · Structure · Ordering Informat i on",
+   "etapa": "LLM",
+   "ms": 2721,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q004",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce rază de iluminare IR are camera IPC-HFW2849S-S-IL?",
+   "raspuns": "Camera IPC-HFW2849S-S-IL are o rază de iluminare IR de până la 30 m (98,43 ft) [1]. Această valoare este specificată în tabelul tehnic al camerei și se referă la distanța maximă de iluminare cu LED-ul IR [2].",
+   "surse": "[1] IPC-HFW2849S-S-IL_fisa_tehnica · Camera | [2] IPC-HFW2849S-S-IL_fisa_tehnica · 8MP Smart Dual Light Fixed-focal Bullet WizSense Network Camera | [3] IPC-HFW2849S-S-IL_fisa_tehnica · Ordering Information | [4] IPC-HFW2849T-ZAS-IL_S0_datasheet_20240425 · Camera | [5] IPC-HFW2849T-AS-IL_fisa_tehnica · Camera",
+   "etapa": "LLM",
+   "ms": 2525,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q005",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Din ce material e carcasa camerei IPC-HFW1639TC-A-IL?",
+   "raspuns": "Carcasa camerei IPC-HFW1639TC-A-IL este fabricată din metal [1].",
+   "surse": "[1] IPC-HFW1639TC-A-IL_fisa_tehnica · Environment · Structure | [2] IPC-HDW1639T-A-IL_fisa_tehnica · Structure · Ordering Information | [3] IPC-HFW1239TL1-A-IL_fisa_tehnica · Structure · Type Model Description | [4] IPC-HFW1639TC-A-IL_fisa_tehnica · Camera | [5] IPC-HFW1439TC1-A-PRO_fisa_tehnica · Structure · Ordering Informat i on · Dimensions (mm[inch])",
+   "etapa": "LLM",
+   "ms": 1818,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q006",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "În ce interval de temperatură funcționează camera IPC-PDW2849-A180-E2-S-PV?",
+   "raspuns": "Camera IPC-PDW2849-A180-E2-S-PV funcționează în intervalul de temperatură de –40 °C la +60 °C [1]. Această valoare se referă la temperatura de operare, iar camera suportă și stocare în același interval.",
+   "surse": "[1] IPC-PDW2849-A180-E2-S-PV_fisa_tehnica · Power · Environment | [2] IPC-PFW2849S-A180-E2-S-PV_fisa_tehnica · Power · Environment | [3] IPC-PDW3849-A180-E2-AS-PV_fisa_tehnica · Environment · Structure · Ordering Information | [4] IPC-PDW2849-A180-E2-S-PV_fisa_tehnica · Video · Camera | [5] IPC-PDW3849-A180-E2-AS-PV-BLACK_fisa_tehnica · Environment · Structure · Ordering Information",
+   "etapa": "LLM",
+   "ms": 2563,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q007",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce WDR are camera IPC-HDBW3649E-AS-IL-black?",
+   "raspuns": "Camera IPC-HDBW3649E-AS-IL-black are un WDR de 120 dB [4].",
+   "surse": "[1] IPC-HDBW3649E-AS-IL-black_fisa_tehnica · Series Overview · Funct i ons · Xinghan Large-Scale AI Models-Vision · Perimeter Protection | [2] IPC-HDBW3649E-AS-IL-black_fisa_tehnica · Environment · Structure · Ordering Informat i on | [3] IPC-HDBW3649E-AS-IL-black_fisa_tehnica · Certification · Port · Power | [4] IPC-HDBW3649E-AS-IL-black_fisa_tehnica · Video | [5] IPC-HDBW3649E-AS-IL-black_fisa_tehnica · DH-IPC-HDBW3649E-AS-IL · Camera",
+   "etapa": "LLM",
+   "ms": 2001,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q008",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce distanță focală are obiectivul camerei IPC-HUM4231S-L4?",
+   "raspuns": "Obiectivul camerei IPC-HUM4231S-L4 are o distanță focală de 2.8 mm [1].",
+   "surse": "[1] IPC-HUM4231S-L4_fisa_tehnica · Camera · Lens | [2] IPC-HUM4231S-L4_fisa_tehnica · Structure · Ordering Information | [3] IPC-HUM8441-E1_fisa_tehnica · Lens | [4] IPC-HUM8441-L1_fisa_tehnica · Camera · Lens | [5] IPC-HUM8441-L3_fisa_tehnica · Lens",
+   "etapa": "LLM",
+   "ms": 2094,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q009",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce grad de protecție are camera IPC-HFW5541T-ASE?",
+   "raspuns": "Camera IPC-HFW5541T-ASE are gradul de protecție IP67 și IK10 [1][2]. Aceste valori indică rezistența la praf, apă și impacturi mecanice ale carcasei metalice a dispozitivului.",
+   "surse": "[1] IPC-HFW5541T-ASE_fisa_tehnica · Protection (IP67, IK10, Wide Voltage) · Camera | [2] IPC-HFW5541T-ASE_fisa_tehnica · Environment · Structure | [3] IPC-HDW5541TM-ASE_fisa_tehnica · People Counting · Protection (IP67, Wide Voltage) · Camera | [4] IPC-HFW5541T-ASE_fisa_tehnica · Perimeter Protection | [5] IPC-HFW5541E-ZE_fisa_tehnica · People Counting · Protection (IP67, IK10, Wide Voltage) · Camera",
+   "etapa": "LLM",
+   "ms": 2359,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q010",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Cât cântărește camera IPC-HFW3849T1-AS-PV-PRO?",
+   "raspuns": "Camera IPC-HFW3849T1-AS-PV-PRO cântărește 1,0 kg (2,20 lb) în greutatea netă și 1,3 kg (2,87 lb) în greutatea brută [1].",
+   "surse": "[1] IPC-HFW3849T1-AS-PV-PRO_fisa_tehnica · Environment · Structure | [2] IPC-HFW3849T1-AS-PV_fisa_tehnica · Environment · Structure | [3] IPC-HFW3849T1-AS-PV-PRO_fisa_tehnica · Camera | [4] IPC-PFW3849S-A180-E2-AS-PV_fisa_tehnica · Structure · Ordering Information | [5] IPC-HFW3849T1-AS-PV_fisa_tehnica · Camera",
+   "etapa": "LLM",
+   "ms": 2176,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q011",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "La ce iluminare minimă poate filma camera IPC-HDW3849QM-S-IL?",
+   "raspuns": "Camera IPC-HDW3849QM-S-IL poate înregistra la o iluminare minimă de 0,007 lux cu senzor color și 0,0007 lux cu senzor alb-negru (la F1.4), iar dacă lumina este activată, sensibilitatea crește până la 0 lux [1].",
+   "surse": "[1] IPC-HDW3849QM-S-IL_fisa_tehnica · DH-IPC-HDW3849QM-S-IL · Camera | [2] IPC-HDW3849QM-S-IL_fisa_tehnica · Series Overview · Funct i ons · Xinghan Large-Scale AI Models-Vision · Perimeter Protection | [3] IPC-HDW3849T-ZS-IL_fisa_tehnica · Camera | [4] IPC-HDW3849QM-S-IL_fisa_tehnica · Video | [5] IPC-HDW3649QM-S-IL_fisa_tehnica · DH-IPC-HDW3649QM-S-IL · Camera",
+   "etapa": "LLM",
+   "ms": 2675,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q012",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce senzor de imagine folosește camera IPC-PFW83242-A180-S2?",
+   "raspuns": "Camera IPC-PFW83242-A180-S2 folosește un senzor de imagine CMOS cu dimensiunea de 1/1.8\" [1]. Acesta este specificat în tabelul tehnic al camerei, care indică și rezoluția maximă de 8192 (H) × 3840 (V) pentru acest senzor [1][3].",
+   "surse": "[1] IPC-PFW83242-A180-S2_fisa_tehnica · Camera | [2] IPC-PFW83242-A180-S2_fisa_tehnica · Structure · Ordering Information | [3] IPC-PFW83242-A180-S2_fisa_tehnica · EPTZ | [4] IPC-PFW2849S-A180-E2-S-PV_fisa_tehnica · Video · Camera | [5] IPC-PDBW8840P-A180_fisa_tehnica · Camera",
+   "etapa": "LLM",
+   "ms": 2771,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q013",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce unghi de vizualizare are camera IPC-HFW2449TL-S-LED-PRO?",
+   "raspuns": "Camera IPC-HFW2449TL-S-LED-PRO are un obiectiv cu focală fixă și unghiuri de vizualizare care depind de lungimea focalelor disponibile: 2,8 mm (H: 112°; V: 60°; D: 134°), 3,6 mm (H: 94°; V: 50°; D: 113°) și 6 mm (H: 58°; V: 31°; D: 67°) [4].",
+   "surse": "[1] IPC-HFW2449TL-S-LED-PRO_fisa_tehnica · Intelligence · Video | [2] IPC-HFW2449TL-S-LED-PRO_fisa_tehnica · Structure · Ordering Informat i on | [3] IPC-HFW2649TL-S-LED-PRO_fisa_tehnica · Structure · Ordering Informat i on | [4] IPC-HFW2449TL-S-LED-PRO_fisa_tehnica · Lens | [5] IPC-HFW2449TL-S-LED-PRO_fisa_tehnica · Perimeter Protection · DH-IPC-HFW2449TL-S-PRO · Camera",
+   "etapa": "LLM",
+   "ms": 3544,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q014",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Camera IPC-T1E40-A are microfon încorporat?",
+   "raspuns": "Da, camera IPC-T1E40-A are un microfon încorporat [2]. Fișa specifică că dispozitivul include un „Built-in MIC\" și menționează că audio-ul este suportat [1][5].",
+   "surse": "[1] IPC-T1E40-A_fisa_tehnica · 4MP ECO IR Fixed-focal Eyeball Network Camera | [2] IPC-T1E40-A_fisa_tehnica · Audio · Alarm · Network | [3] IPC-T1E40-A_fisa_tehnica · Structure · Ordering Information | [4] IPC-T1E40-A_fisa_tehnica · Video | [5] IPC-B1E40-A_fisa_tehnica · Audio · Alarm · Network",
+   "etapa": "LLM",
+   "ms": 2281,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q015",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Care este rezoluția maximă a camerei IPC-HDW1439V-A-IL?",
+   "raspuns": "Rezoluția maximă a camerei IPC-HDW1439V-A-IL este de 2560 (H) × 1440 (V) [1]. Această valoare corespunde rezoluției de 4M menționate în specificațiile video ale modelului [2].",
+   "surse": "[1] IPC-HDW1439V-A-IL_fisa_tehnica · Camera | [2] IPC-HDW1439V-A-IL_fisa_tehnica · Intelligence · Video | [3] IPC-HDW1239V-A-IL_fisa_tehnica · Camera | [4] IPC-HDW1439V-A-IL_fisa_tehnica · Structure · Ordering Information | [5] IPC-HDBW1839E1-A-IL_fisa_tehnica · WDR · Camera",
+   "etapa": "LLM",
+   "ms": 2463,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q016",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Cât consumă camera IPC-HUM8441-L3?",
+   "raspuns": "Camera IPC-HUM8441-L3 consumă 2,4 W la alimentare cu 12 V DC și 3 W prin PoE în modulul basic [1]. Dacă sunt activate funcțiile de inteligență și WDR, consumul crește la 3,9 W pentru 12 V DC și 4,8 W pentru PoE [1].",
+   "surse": "[1] IPC-HUM8441-L3_fisa_tehnica · Port · Power | [2] IPC-HUM8441-L3_fisa_tehnica · Video | [3] IPC-HUM8441-L3_fisa_tehnica · Face Detection · Camera | [4] IPC-HUM8441-E1_fisa_tehnica · Power | [5] IPC-HUM8441-L3_fisa_tehnica · Environment · Structure",
+   "etapa": "LLM",
+   "ms": 2531,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q017",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Cum se alimentează NVR-ul NVR4108HS-4KS3?",
+   "raspuns": "NVR-ul NVR4108HS-4KS3 se alimentează cu 12 VDC, 2 A [1].",
+   "surse": "[1] NVR4108HS-4KS3_fisa_tehnica · General · Dimensions (mm[inch]) · Panels | [2] NVR2108HS-4KS3_fisa_tehnica · General | [3] NVR2108HS-8P-4KS3_fisa_tehnica · General | [4] NVR4108HS-4KS3_fisa_tehnica · Series Overview | [5] NVR4116HS-4KS3_fisa_tehnica · General · Dimensions (mm[inch]) · Panels",
+   "etapa": "LLM",
+   "ms": 2172,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q018",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce capacitate de decodare are NVR-ul NVR5208-EI2?",
+   "raspuns": "NVR-ul NVR5208-EI2 are o capacitate maximă de decodare de 40 de canale la rezoluția 1080p@30 fps sau 8 canale la 8MP@30 fps [1]. Acesta suportă formatele Smart H.265+, H.265, Smart H.264+, H.264 și MJPEG pentru decodare [1].",
+   "surse": "[1] NVR5208-EI2_fisa_tehnica · Series Overview · Funct i ons | [2] NVR5432-EI_fisa_tehnica · Caracteristici | [3] NVR5208-EI2_fisa_tehnica · Vehicle License Plate Comparison · Audio and Video | [4] NVR5208-EI2_fisa_tehnica · Face Recognition | [5] NVR5208-EI2_fisa_tehnica · General",
+   "etapa": "LLM",
+   "ms": 3039,
+   "verdict": "parțial sau fără sursă",
+   "in_prompt": true
+  },
+  {
+   "id": "q019",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce lățime de bandă are NVR-ul NVR5464-EI?",
+   "raspuns": "NVR-ul NVR5464-EI are o lățime de bandă de 384 Mbps pentru primire, înregistrare și trimitere atunci când AI este dezactivat, iar 200 Mbps pentru aceleași operațiuni când AI este activat [1].",
+   "surse": "[1] NVR5464-EI_fisa_tehnica · Audio and Video | [2] NVR5432-EI_fisa_tehnica · Caracteristici | [3] NVR5432-EI_fisa_tehnica · ANPR · Audio și Video | [4] NVR5464-EI_fisa_tehnica · General | [5] NVR5464-EI2_fisa_tehnica · Audio and Video",
+   "etapa": "LLM",
+   "ms": 2577,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q020",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Câte camere pot fi conectate la NVR-ul NVR4216-16P-4KS3?",
+   "raspuns": "NVR-ul NVR4216-16P-4KS3 poate avea conectate până la 16 canale, deoarece este descris ca un înregistrator video rețea cu 16 canale (16CH) și are 16 porturi PoE [3].",
+   "surse": "[1] NVR4216-16P-4KS3_fisa_tehnica · Recording Playback · Storage · Alarm | [2] NVR4216-16P-4KS3_fisa_tehnica · Audio and Video | [3] NVR4216-16P-4KS3_fisa_tehnica · General | [4] NVR4116HS-4KS3_fisa_tehnica · Recording Playback · Alarm | [5] NVR4216-16P-4KS3_fisa_tehnica · Perimeter Performance of · Face Detection · Face Recognition · SMD Plus",
+   "etapa": "LLM",
+   "ms": 2638,
+   "verdict": "parțial sau fără sursă",
+   "in_prompt": true
+  },
+  {
+   "id": "q021",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce rezoluții de cameră acceptă NVR-ul NVR4108/4116HS-8P-4KS2?",
+   "raspuns": "NVR-ul DHI-NVR4108/4116HS-8P-4KS2 acceptă camere cu rezoluții de 8MP, 6MP, 5MP, 4MP, 3MP, 1080p, 1.3MP, 720p, D1 și altele [1].",
+   "surse": "[1] DHI-NVR4108-4116HS-8P-4KS2_datasheet_20210303 · System · Perimeter Protection by Camera · SMD Plus by Camera · Video | [2] DHI-NVR4108-4116HS-8P-4KS2_datasheet_20210303 · 8/16 Channel Compact 1U 1HDD 8PoE 4K & H.265 Lite Network Video Recorder | [3] DHI-NVR4108-4116HS-8P-4KS2_datasheet_20210303 · Smart Codec | [4] DHI-NVR4108-4116HS-8P-4KS2_datasheet_20210303 · General Parameter | [5] NVR4108HS-EI_fisa_tehnica · Audio and Video",
+   "etapa": "LLM",
+   "ms": 2702,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q022",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce dimensiuni are NVR-ul NVR5464-EI2?",
+   "raspuns": "Dimensiunile produsului pentru NVR5464-EI2 sunt 440,0 mm × 415,6 mm × 76,0 mm (lățime × adâncime × înălțime) [1].",
+   "surse": "[1] NVR5464-EI2_fisa_tehnica · General | [2] NVR5464-EI_fisa_tehnica · General | [3] NVR5432-EI2_fisa_tehnica · General | [4] NVR5432-EI_fisa_tehnica · General | [5] NVR5464-EI2_fisa_tehnica · Ordering Informat i on · Optional:",
+   "etapa": "LLM",
+   "ms": 2435,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q023",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce ieșiri video are NVR-ul NVR2104HS-P-4KS3?",
+   "raspuns": "NVR-ul NVR2104HS-P-4KS3 are două ieșiri video: 1 HDMI și 1 VGA [1]. Rezoluțiile suportate pentru ieșirea HDMI sunt 3840 × 2160, 1920 × 1080, 1280 × 1024 și 1280 × 720, iar pentru cea VGA sunt 1920 × 1080, 1280 × 1024 și 1280 × 720 [1].",
+   "surse": "[1] NVR2104HS-P-4KS3_fisa_tehnica · Audio and Video | [2] NVR2104HS-P-4KS3_fisa_tehnica · General | [3] NVR2104HS-P-4KS3_fisa_tehnica · Compression Standard · Network | [4] NVR2108HS-8P-4KS3_fisa_tehnica · General | [5] NVR2104HS-P-4KS3_fisa_tehnica · Series Overview",
+   "etapa": "LLM",
+   "ms": 3470,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q024",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Câte hard diskuri suportă NVR-ul NVR2104-S3?",
+   "raspuns": "NVR-ul DHI-NVR2104-S3 are un singur port SATA pentru hard diskuri [1]. Documentația specifică că interfața HDD este de 1 port SATA, cu o capacitate maximă de până la 16 TB [1]. Prin urmare, acest model suportă instalarea unui singur hard disk.",
+   "surse": "[1] Dahua_NVR2104-S3_en_datasheet · Port · General | [2] Dahua_NVR2104-S3_en_datasheet · Recording Playback · Alarm | [3] NVR2116HS-S3_fisa_tehnica · Port · General | [4] Dahua_NVR2104-S3_en_datasheet · Audio and Video | [5] NVR4432-16P-4KS2I_fisa_tehnica · External Port",
+   "etapa": "LLM",
+   "ms": 2437,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q025",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Cât consumă NVR-ul NVR5864-EI?",
+   "raspuns": "NVR-ul DHI-NVR5864-EI are un consum total de ≤ 13 W (fără HDD) [1]. Această valoare se referă la ieșirea totală a unității NVR.",
+   "surse": "[1] NVR5864-EI_fisa_tehnica · General | [2] NVR5832-EI_fisa_tehnica · General | [3] NVR5464-EI_fisa_tehnica · General | [4] NVR5864-XI_fisa_tehnica · Port | [5] NVR5464-EI2_fisa_tehnica · General",
+   "etapa": "LLM",
+   "ms": 2555,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q026",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Câte porturi USB are NVR-ul NVR1104HS-W-S2-CE?",
+   "raspuns": "NVR-ul NVR1104HS-W-S2-CE are două porturi USB: unul frontal și unul posterior, ambele de tip 2.0 [2].",
+   "surse": "[1] NVR1104HS-W-S2-CE_fisa_tehnica · Panels | [2] NVR1104HS-W-S2-CE_fisa_tehnica · Alarm · Port | [3] NVR1104HS-W-S2-CE_fisa_tehnica · Wi-Fi · Recording Playback | [4] NVR1104HS-W-S2-CE_fisa_tehnica · Compression Standard · Network · Ordering Information | [5] NVR1104HS-W-S2-CE_fisa_tehnica · System · Audio and Video",
+   "etapa": "LLM",
+   "ms": 2259,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q027",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Câte intrări de alarmă are NVR-ul NVR5232-EI?",
+   "raspuns": "NVR-ul NVR5232-EI are 4 canale de intrare pentru alarmă [2]. Această valoare este specificată în tabelul de porturi al fișei tehnice pentru acest model exact [3].",
+   "surse": "[1] NVR5432-EI_fisa_tehnica · Porturi | [2] NVR5232-EI_fisa_tehnica · Port · Dimensions (mm[inch]) | [3] NVR5232-EI2_fisa_tehnica · Port | [4] NVR5232-EI_fisa_tehnica · Recording Playback · Storage · Alarm | [5] NVR5232-EI2_fisa_tehnica · Recording Playback · Storage · Alarm",
+   "etapa": "LLM",
+   "ms": 2183,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q028",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce putere PoE oferă switch-ul PFS3005-4GT-36?",
+   "raspuns": "Switch-ul DH-PFS3005-4GT-36 oferă o putere PoE de până la 30 W pe fiecare dintre porturile 1–4 și un total maxim de 36 W pentru toate porturile [1]. Protocolul PoE suportat este IEEE 802.3af și IEEE 802.3at, iar alimentarea se face prin pinii 1, 2, 4, 5 (V+) și 3, 6, 7, 8 (V–) [1].",
+   "surse": "[1] PFS3005-4GT-36_datasheet_20220707 · Performance · Feature | [2] PFS3005-4GT-36_datasheet_20220707 · Series Overview | [3] PFS3005-4GT-36_datasheet_20220707 · Hardware | [4] PFS3005-4GT-36_datasheet_20220707 · Scene | [5] PFS3005-4GT-36_datasheet_20220707 · Eight-pin PoE",
+   "etapa": "LLM",
+   "ms": 2913,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q029",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce standarde PoE suportă switch-ul CS4218-16ET-240?",
+   "raspuns": "Switch-ul CS4218-16ET-240 suportă standardele IEEE 802.3af, IEEE 802.3at, Hi-PoE și IEEE 802.3bt [1]. Aceste protocoale sunt disponibile pe toate porturile PoE, în timp ce portul cu focală fixă (combo) roșu suportă în plus standardul IEEE 802.3bt pentru a oferi până la 90 W de putere [2][5].",
+   "surse": "[1] CS4218-16ET-240_fisa_tehnica · Basic | [2] CS4218-16ET-240_fisa_tehnica · System Overview · Managed Mode ON/OFF · BT 90W (Red Port) | [3] CS4218-16ET-240_fisa_tehnica · Performance · Feature | [4] CS4218-16ET-240_fisa_tehnica · Transmission Performance: · IEEE802.3bt 90W · Hi-PoE 60W · IEEE802.3at 30W | [5] S3226-24ET-240_fisa_tehnica · System Overview",
+   "etapa": "LLM",
+   "ms": 3155,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q030",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Switch-ul CS4010-8GT-110 este de nivel 2 sau de nivel 3?",
+   "raspuns": "Switch-ul CS4010-8GT-110 este un echipament de nivel Layer 2 [1].",
+   "surse": "[1] CS4010-8GT-110_fisa_tehnica · Basic | [2] CS4010-8ET2GT-110_fisa_tehnica · Basic | [3] CS4010-8ET2GT-110_fisa_tehnica · System Overview | [4] CS4010-8ET2GT-110_fisa_tehnica · Cloud Management | [5] CS4010-8ET2GT-110_fisa_tehnica · Basic · Hardware",
+   "etapa": "LLM",
+   "ms": 1867,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q031",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce rată de transfer a pachetelor are switch-ul S3226-24ET-240?",
+   "raspuns": "Switch-ul S3226-24ET-240 are o rată de transfer a pachetelor (Packet Forwarding Rate) de 6.55 Mpps [1].",
+   "surse": "[1] S3226-24ET-240_fisa_tehnica · Performance · Feature | [2] S3226-24ET-240_fisa_tehnica · Scene · Hardware Feature | [3] S3226-24ET-240_fisa_tehnica · Transmission Performance: · IEEE802.3bt 90 W · Hi-PoE 60 W · IEEE802.3at 30 W | [4] S3226-24ET-240_fisa_tehnica · System Overview | [5] CS4226-24ET-375_fisa_tehnica · Basic",
+   "etapa": "LLM",
+   "ms": 2282,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q032",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Cât consumă switch-ul LR2110-8ET-120?",
+   "raspuns": "Switch-ul LR2110-8ET-120 consumă 3,2 W în repaus și 120 W la sarcină maximă [2]. Aceste valori se referă la starea de funcționare a echipamentului.",
+   "surse": "[1] LR2110-8ET-120_fisa_tehnica · Series Overview | [2] LR2110-8ET-120_fisa_tehnica · Scene · Hardware | [3] LR2110-8ET-120_fisa_tehnica · Performance · Feature | [4] LR2110-8ET-120_fisa_tehnica · Transmission Performance: | [5] LR2110-8ET-120_fisa_tehnica · General",
+   "etapa": "LLM",
+   "ms": 2484,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q033",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Câte adrese MAC poate memora switch-ul CHS4110-8ET-90-F?",
+   "raspuns": "Switch-ul CHS4110-8ET-90-F poate memora 8K adrese MAC [2].",
+   "surse": "[1] CHS4110-8ET-90-F_fisa_tehnica · Basic | [2] CHS4110-8ET-90-F_fisa_tehnica · Performance · Feature | [3] CHS4110-8ET-90-F_fisa_tehnica · Basic · Hardware | [4] Dahua_PFS3110-8ET-96_en_datasheet · Features | [5] LR2110-8ET-120_fisa_tehnica · Series Overview",
+   "etapa": "LLM",
+   "ms": 1978,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q034",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "La ce temperaturi funcționează switch-ul HS4412-8ET-120?",
+   "raspuns": "Switch-ul HS4412-8ET-120 funcționează la temperaturi cuprinse între -30 °C și +65 °C [1]. Această gamă largă de temperaturi este posibilă datorită circuitelor profesionale de protecție împotrful fulgerului integrate, care reduc impactul furtunilor și îmbunătățesc robustitatea sistemului în medii aspre [3].",
+   "surse": "[1] HS4412-8ET-120_fisa_tehnica · Series Overview | [2] HS4412-8ET-120_fisa_tehnica · Scene · Hardware | [3] HS4412-8ET-120_fisa_tehnica · Functions | [4] HS4412-8ET-120_fisa_tehnica · General | [5] LR2110-8ET-120_fisa_tehnica · Series Overview",
+   "etapa": "LLM",
+   "ms": 2601,
+   "verdict": "parțial sau fără sursă",
+   "in_prompt": true
+  },
+  {
+   "id": "q035",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce capacitate de comutare are switch-ul PFS4210-8GT-DP?",
+   "raspuns": "Switch-ul DH-PFS4210-8GT-DP are o capacitate de comutare de 28 Gbps [1].",
+   "surse": "[1] Dahua_PFS4210-8GT-DP-V2_en_datasheet · Performance · Function | [2] Dahua_PFS4210-8GT-DP-V2_en_datasheet · Transmission Performance: · IEEE802.3bt 90 W · Hi-PoE 60 W · IEEE802.3at 30 W | [3] Dahua_PFS4210-8GT-DP-V2_en_datasheet · General | [4] Dahua_PFS4210-8GT-DP-V2_en_datasheet · Functions | [5] Dahua_PFS4210-8GT-DP-V2_en_datasheet · Hardware",
+   "etapa": "LLM",
+   "ms": 1947,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q036",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce alimentare folosește switch-ul PFS3010-8GT-65?",
+   "raspuns": "Switch-ul DH-PFS3010-8GT-65 folosește o alimentare integrată (built-in power supply) care funcționează la 100–240 VAC și 50/60 Hz [1]. Acesta consumă maxim 65 W în sarcină completă și 1,8 W în repaus [1]. Alimentarea respectă standardele IEEE 802.3af și IEEE 802.3at pentru furnizarea de energie prin cablu (PoE) [5].",
+   "surse": "[1] PFS3010-8GT-65_datasheet_20220722 · Hardware Feature | [2] PFS3010-8GT-65_datasheet_20220722 · Performance · Features | [3] PFS3010-8GT-65_datasheet_20220722 · System Overview | [4] PFS3010-8GT-65_datasheet_20220722 · General | [5] PFS3010-8GT-65_datasheet_20220722 · Scene",
+   "etapa": "LLM",
+   "ms": 3175,
+   "verdict": "parțial sau fără sursă",
+   "in_prompt": true
+  },
+  {
+   "id": "q037",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "VTH5113H-W are Wi-Fi?",
+   "raspuns": "Da, modelul DHI-VTH5113H-W suportă conexiunea prin Wi-Fi [2]. Acesta folosește standardul IEEE802.11b/802.11g/802.11n și funcționează pe frecvența de 2,4 GHz [2].",
+   "surse": "[1] VTH5113H-W_datasheet_20230222 · Ordering Information | [2] VTH5113H-W_datasheet_20230222 · Function | [3] VTH5113H-W_datasheet_20230222 · System · Basic | [4] VTH5113H-W_datasheet_20230222 · required) · Port · Performance · General | [5] VTH5321GB-W_fisa_tehnica · Function",
+   "etapa": "LLM",
+   "ms": 2294,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q038",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce card de memorie acceptă VDKP01-WG?",
+   "raspuns": "Modelul VDKP01-WG acceptă un card Micro SD cu o capacitate maximă de 256 GB [1].",
+   "surse": "[1] VDKP01-WG_fisa_tehnica · Type-C · Power Ports · Reset · Micro SD Card Slot · Night Light | [2] VDKP01-WG_fisa_tehnica · 2K Wired Video Doorbell with Wi-Fi chime · Series Overview | [3] VDKP01-WG_fisa_tehnica · One-click Proactive Call · Abnormal Sound Alarm · H.265 · AI Human Detection · Wi-Fi 6 | [4] VDKP01-WG_fisa_tehnica · General | [5] VDKP01-WG_fisa_tehnica · Specifications Chime · Chime",
+   "etapa": "LLM",
+   "ms": 1939,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q039",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce port de rețea are VTO2101E-P?",
+   "raspuns": "VTO2101E-P are un singur port de rețea, care este un port Ethernet RJ-45 cu viteza de 10/100 Mbps [1].",
+   "surse": "[1] VTO2101E-P_fisa_tehnica · Function · Performance · Port · Alarm · General | [2] VTO2101E-P_fisa_tehnica · System · Basic | [3] VTO2101E-P_fisa_tehnica · Application | [4] DHI-KTD04_datasheet_20240803 · Functions · Technical Specification · System(VTO) · Basic(VTO) | [5] VTO2111D-P_fisa_tehnica · Function · Performance · Capacity · Port",
+   "etapa": "LLM",
+   "ms": 2227,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q040",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Cât consumă VTH5321GB-W?",
+   "raspuns": "Modelul VTH5321GB-W consumă până la 1,5W în modul de standby și până la 7W în funcțiune [1]. Aceste valori se referă la starea de repaus respectiv la cea de lucru a echipamentului.",
+   "surse": "[1] VTH5321GB-W_fisa_tehnica · Application · Ordering Information | [2] VTH5321GB-W_fisa_tehnica · Performance · Port · Alarm · General | [3] VTH5321GB-W_fisa_tehnica · Function | [4] VTH5321GB-W_fisa_tehnica · System · Basic | [5] VTH2621G-WP_fisa_tehnica · VTH2 Series DHI-VTH2621G-WP/DHI-VTH2621GW-WP · Type Model Description · Installation",
+   "etapa": "LLM",
+   "ms": 2180,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q041",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "La ce temperaturi funcționează VTO2003F?",
+   "raspuns": "Modelul DHI-VTO2003F funcționează la temperaturi cuprinse între –40 °C și +60°C [1]. Aceste valori se referă la temperatura de operare specificată în fișa tehnică pentru acest dispozitiv.",
+   "surse": "[1] VTO2003F_datasheet_20221220 · for VTH.) · Alarm · General | [2] VTO2003F_datasheet_20221220 · 2-wire Hybrid Villa Door Station | [3] KTP05_datasheet_20240402 · Alarm(VTO) · General(VTO) | [4] DHI-KTD04_datasheet_20240803 · Alarm(VTO) · General(VTO) | [5] KTP05_datasheet_20240402 · Storage Humidity 30%–75% (RH) · Port (Networking Device) · General (Networking Device)",
+   "etapa": "LLM",
+   "ms": 2321,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q042",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce ecran are KTA02M?",
+   "raspuns": "Echipamentul DHI-KTA02M are un ecran de tip TFT cu diagonala de 7.0\" și o rezoluție de 1024 × 600 [1]. Acesta este descris ca un ecran video interfon care permite funcții precum deblocarea, apelurile vocale și cele video [1].",
+   "surse": "[1] Dahua_KTA02M_en_datasheet · System · Basic · Function · Performance · General | [2] Dahua_KTA02M_en_datasheet · Function · Performance · Port · General · DHI-VTO1000JM | [3] Dahua_KTA02M_en_datasheet · adjustment, doorway monitoring · System · Basic | [4] Dahua_KTA02M_en_datasheet · Ordering Information | [5] DHI-KTD04_datasheet_20240803 · System (VTH) · Basic (VTH)",
+   "etapa": "LLM",
+   "ms": 2569,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q043",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce grad de protecție are KTX03?",
+   "raspuns": "Echipamentul DHI-KTX03 are un grad de protecție IP65 și IK08 [1]. Aceste valori indică rezistența la praf, apă și impacturi mecanice.",
+   "surse": "[1] KTX03_datasheet_20230830 · Capacity · Port · Alarm · General | [2] KTX03_datasheet_20230830 · Port · Performance · General | [3] KTX03_datasheet_20230830 · Port · Performance · General | [4] KTP03_fisa_tehnica · System · Port · General | [5] KTX03_datasheet_20230830 · Function",
+   "etapa": "LLM",
+   "ms": 2206,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q044",
+   "set": "test",
+   "tip": "rand",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce cameră are interfonul KTP03?",
+   "raspuns": "Interfonul KTP03 folosește camera cu codul de model DHI-VTO2111D-P-S3 [1]. Această cameră este un senzor de imagine megapixel care suportă iluminarea IR și viziunea nocturnă, fiind integrată în kitul IP Video Intercom KIT [5].",
+   "surse": "[1] KTP03_fisa_tehnica · Technical Specification · System · Basic | [2] KTP03_fisa_tehnica · System · Port · General | [3] KTP03_fisa_tehnica · IP Indoor Monitor · Basic · Function | [4] KTP03_fisa_tehnica · System · Basic · Function | [5] KTP03_fisa_tehnica · IP Villa Door Station",
+   "etapa": "LLM",
+   "ms": 2473,
+   "verdict": "parțial sau fără sursă",
+   "in_prompt": true
+  },
+  {
+   "id": "q045",
+   "set": "test",
+   "tip": "grupa",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce porturi are camera IPC-HFW3441T-AS-P?",
+   "raspuns": "Camera IPC-HFW3441T-AS-P are un port de rețea RJ-45 (10/100 Base-T) [4], un canal de intrare audio RCA [1] și un canal de ieșire audio RCA [1]. De asemenea, include un canal de intrare alarmă care acceptă 5 mA la 3–5V DC [1] și un canal de ieșire alarmă cu o capacitate de 1.000 mA la 30V DC sau 500mA la 50V DC [1].",
+   "surse": "[1] IPC-HFW3441T-AS-P_fisa_tehnica · Certification · Port | [2] IPC-HFW3441T-AS-P_fisa_tehnica · Structure · Ordering Information | [3] IPC-HFW3441T-AS-P_fisa_tehnica · Camera | [4] IPC-HFW3441T-AS-P_fisa_tehnica · Audio · Alarm · Network | [5] IPC-HFW3441T-AS-P_fisa_tehnica · Video",
+   "etapa": "LLM",
+   "ms": 3328,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q046",
+   "set": "test",
+   "tip": "grupa",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce funcții inteligente are camera IPC-HFW3649T1-AS-PV-PRO?",
+   "raspuns": "Camera IPC-HFW3649T1-AS-PV-PRO dispune de funcții inteligente precum IVS (Perimeter Protection) pentru intruziuni și tripwire, care suportă clasificarea și detectarea precisă a vehiculelor și oamenilor, precum și stay detection și loitering detection [1]. De asemenea, are Face Detection (Full Image) cu opțiuni de snapshot, optimizare, upload, îmbunătățire a imaginii, setări de strategie și filtru de unghi facial [1]. Alte funcții includ SMD 4.0, Smart Search pentru căutare inteligentă împreună cu Smart NVR, AcuPick care folosește algoritmi de învățare profundă pentru localizarea rapidă a țintelor precum persoanele sau vehiculele în videoclipurile live și înregistrate [1]. Camera are și AI SSA, care adoptă algoritmi de învățare profundă pentru a ajusta parametrii imaginii în funcție de condiții [1].",
+   "surse": "[1] IPC-HFW3649T1-AS-PV-PRO_fisa_tehnica · Intelligence | [2] IPC-HFW3649T1-AS-PV-PRO_fisa_tehnica · Series Overview · Camera | [3] IPC-HDW3649H-AS-PV-PRO_fisa_tehnica · Intelligence | [4] IPC-HFW3849T1-AS-PV-PRO_fisa_tehnica · Intelligence | [5] IPC-HDW3649H-AS-PV-PRO_fisa_tehnica · Siren and Light Active Deterrence",
+   "etapa": "LLM",
+   "ms": 4444,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q047",
+   "set": "test",
+   "tip": "grupa",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "În ce condiții de mediu poate fi folosită camera IPC-HFW2549S-S-IL?",
+   "raspuns": "Camera IPC-HFW2549S-S-IL poate fi folosită la temperaturi cuprinse între –40 °C și +60 °C, indiferent dacă este în funcțiune sau depozitată [1]. De asemenea, umiditatea relativă trebuie să fie de maximum 95% [1]. Echipamentul are protecție IP67, ceea ce îi permite utilizarea în medii cu praf și apă [1].",
+   "surse": "[1] IPC-HFW2549S-S-IL_fisa_tehnica · Power · Environment | [2] IPC-HFW2449S-S-IL_fisa_tehnica · Environment · Structure | [3] IPC-HFW2449S-S-IL-BLACK_fisa_tehnica · Environment · Structure | [4] IPC-HFW2549S-S-IL_fisa_tehnica · Camera | [5] IPC-HFW2449T-ZAS-IL_fisa_tehnica · Environment · Structure",
+   "etapa": "LLM",
+   "ms": 2756,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q048",
+   "set": "test",
+   "tip": "grupa",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce caracteristici are obiectivul camerei IPC-HFW3849T1-AS-PV?",
+   "raspuns": "Documentația furnizată nu conține informații despre caracteristicile obiectivului (focală, distanță focală) pentru modelul IPC-HFW3849T1-AS-PV; fișa tehnică menționează doar că este o cameră „Fixed-focal” [3] și specifică unghiurile de ajustare a capului (Pan: 0°–360°, Tilt: 0°–90°, Rotation: 0°–360°) [1]. Nu am informații despre lungimea focală sau distanța de focalizare pentru acest model în fragmentele primite.",
+   "surse": "[1] IPC-HFW3849T1-AS-PV_fisa_tehnica · Camera | [2] IPC-HFW3849T1-AS-PV-PRO_fisa_tehnica · Camera | [3] IPC-HFW3849T1-AS-PV_fisa_tehnica · Ordering Information | [4] IPC-HFW3849T1-ZAS-PV-S5_fisa_tehnica · Smart Dual Light · Camera | [5] IPC-HFW3849T1-AS-PV-PRO_fisa_tehnica · Series Overview",
+   "etapa": "LLM",
+   "ms": 3405,
+   "verdict": "parțial sau fără sursă",
+   "in_prompt": false
+  },
+  {
+   "id": "q049",
+   "set": "test",
+   "tip": "grupa",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce porturi are NVR-ul NVR2116HS-S3?",
+   "raspuns": "NVR-ul NVR2116HS-S3 are un port Audio Input, un port Audio Output, un port HDD (SATA), două porturi USB (una frontală și una posterioară), un port HDMI, un port VGA și un port de rețea RJ-45 [1]. Porturile fizice sunt dispuse astfel: Audio Out RCA sau Power Input la poziția 1, Network Port la 3, VGA Port la 4, Audio In RCA la 5, HDMI Port la 6, USB Port la 7 și Ground la 8 [2].",
+   "surse": "[1] NVR2116HS-S3_fisa_tehnica · Port · General | [2] NVR2116HS-S3_fisa_tehnica · Panels | [3] NVR2116HS-S3_fisa_tehnica · Audio and Video | [4] NVR2116HS-S3_fisa_tehnica · Compression Standard · Ordering Information · Network | [5] Dahua_NVR2104-S3_en_datasheet · Port · General",
+   "etapa": "LLM",
+   "ms": 3180,
+   "verdict": "parțial sau fără sursă",
+   "in_prompt": true
+  },
+  {
+   "id": "q050",
+   "set": "test",
+   "tip": "grupa",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce funcții AI are NVR-ul NVR4208-EI?",
+   "raspuns": "NVR-ul 4208-EI oferă funcții AI prin două surse distincte: procesarea se poate face direct pe înregistrator sau pe camerele conectate [1]. Prin intermediul NVR-ului (AI by Recorder), dispozitivul suportă detectarea feței, recunoașterea feței, protecția perimetrului și SMD Plus [2]. Dacă funcțiile sunt preluate de camere (AI by Camera), acestea pot executa detectarea și recunoașterea feței, protecția perimetrului, SMD Plus, numărarea persoanelor, analiza stereo și harta termică [2]. În plus, NVR-ul permite căutarea AI bazată pe metadate ale diferitelor ținte sau prin încărcarea imaginilor cu fețe pentru comparare cu cele înregistrate [3].",
+   "surse": "[1] NVR4208-EI_fisa_tehnica · 8CH 1U 2HDDs WizSense Network Video Recorder · Series Overview · Face Detection | [2] NVR4208-EI_fisa_tehnica · System · AI | [3] NVR4208-EI_fisa_tehnica · Face Detection · Heat Map by Camera | [4] NVR4208-EI_fisa_tehnica · Recording Playback · Storage · Alarm | [5] NVR4208-EI_fisa_tehnica · Face Detection · Face Recognition",
+   "etapa": "LLM",
+   "ms": 3843,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q051",
+   "set": "test",
+   "tip": "grupa",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce tipuri de alarme are NVR-ul NVR5224-24P-4KS2?",
+   "raspuns": "NVR-ul NVR5224-24P-4KS2 suportă alarmele generale (detectare mișcare, mascare intimitate, pierdere video, alarmă locală, PIR și IPC), alarmele de anomalie (cameră offline, eroare stocare, stocare plină, conflict IP/MAC, blocare login, anomaliu securitate rețea) și alarmele inteligente (protecție perimetru, detectare față, recunoaștere față, SMD, meta-date video, ANPR, numărare persoane, analiză stereo, distribuție mulțime, hartă termică) [2].",
+   "surse": "[1] NVR5224-24P-4KS2_fisa_tehnica · General Parameter | [2] NVR5224-24P-4KS2_fisa_tehnica · Record Playback · Storage · Alarm | [3] NVR5224-24P-4KS2_fisa_tehnica · People Counting by Camera · System · Perimeter Protection by Camera | [4] NVR5224-24P-4KS2_fisa_tehnica · Series Overview | [5] NVR5224-24P-4KS2_fisa_tehnica · 24 Channel 1U 2HDDs 24PoE 4K & H.265 Pro Network Video Recorder",
+   "etapa": "LLM",
+   "ms": 3560,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q052",
+   "set": "test",
+   "tip": "grupa",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce porturi și ce alimentare are switch-ul AS5500-24GT4XF?",
+   "raspuns": "Switch-ul AS5500-24GT4XF include un adaptor de alimentare intern cu o tensiune de 100–240 VAC, 50/60 Hz și 8 A [1]. Pentru conexiuni, echipamentul are 24 de porturi Ethernet RJ-45 cu viteza de 10/100/1000 Mbps și 4 porturi optice SFP+ cu viteza de urcare de 1/10 Gbps [1]. De asemenea, există o combinație de porturi optice SFP (Combo) la pozițiile 21S-24S care funcționează la 100/1000 Mbps [1]. Alimentarea PoE este disponibilă pentru porturile 1-24, fiecare putând furniza până la 30 W, cu o putere totală maximă de 370 W [3].",
+   "surse": "[1] AS5500-24GT4XF_fisa_tehnica · Scene · Hardware | [2] AS5500-24GT4XF_fisa_tehnica · System Overview · Functions | [3] AS5500-24GT4XF_fisa_tehnica · Performance | [4] AS5500-24GT4XF_fisa_tehnica · Performance | [5] AS5500-24GT4XF_fisa_tehnica · General",
+   "etapa": "LLM",
+   "ms": 4761,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q053",
+   "set": "test",
+   "tip": "grupa",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce performanțe de comutare are switch-ul PFS4218-16GT2GF-240?",
+   "raspuns": "Switch-ul DH-PFS4218-16GT2GF-240 este un comutator gestionat la stratul 2 cu o capacitate de comutare de 52 Gbps și un debit de avansare a pachetelor de 26,784 Mpps [2]. Memoria de buffer a pachetelor este de 4 Mbit, iar tabelul MAC are o dimensiune de 8K [2]. Dispozitivul suportă până la 4K de VLAN-uri și respectă standardele IEEE802.3, IEEE802.3u, IEEE802.3x, IEEE802.3ab și IEEE802.3z [2].",
+   "surse": "[1] DH-PFS4218-16GT2GF-240_datasheet_20201225 · System Overview | [2] DH-PFS4218-16GT2GF-240_datasheet_20201225 · Scene · Performance · Hardware Feature | [3] DH-PFS4218-16GT2GF-240_datasheet_20201225 · System Overview | [4] DH-PFS4218-16GT2GF-240_datasheet_20201225 · General | [5] DH-PFS4218-16GT2GF-240_datasheet_20201225 · PoE",
+   "etapa": "LLM",
+   "ms": 3888,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q054",
+   "set": "test",
+   "tip": "grupa",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce dimensiuni și ce greutate are switch-ul S3218-16ET-135?",
+   "raspuns": "Switch-ul S3218-16ET-135 are dimensiunile de 440 mm × 220 mm × 44 mm (lungime × lățime × înălțime) și o greutate netă de 2.23 kg [1]. Greutatea brută a pachetului este de 2.88 kg, iar cutia de ambalaj măsoară 540 mm × 342 mm × 90 mm [1].",
+   "surse": "[1] S3218-16ET-135_fisa_tehnica · General | [2] S3218-16ET-135_fisa_tehnica · Performance · Feature | [3] S3218-16ET-135_fisa_tehnica · Transmission Performance: · IEEE802.3bt 90 W · Hi-PoE 60 W · IEEE802.3at 30 W | [4] S3218-16ET-135_fisa_tehnica · Ordering Information | [5] S3218-16ET-135_fisa_tehnica · PoE Watchdog · Scene · Hardware Feature",
+   "etapa": "LLM",
+   "ms": 3162,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q055",
+   "set": "test",
+   "tip": "grupa",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce porturi are VTO6521H?",
+   "raspuns": "VTO6521H are un singur port RS-485 și un singur port Wiegand care pot fi setate ca intrare sau ieșire [2]. De asemenea, echipamentul dispune de două canale pentru alarmă de intrare, două canale pentru alarmă de ieșire și un singur port de alimentare cu 12 V la 500 mA [2]. Pentru conexiunea la rețea, există un singur port Ethernet de 10 Mbps/100 Mbps [2].",
+   "surse": "[1] VTO6521H_fisa_tehnica · Alarm · General | [2] VTO6521H_fisa_tehnica · RFID · Performance · Capacity · Port | [3] VTO6521H_fisa_tehnica · Functions · Scene · System · Basic | [4] VTO6521H_fisa_tehnica · Function · Ordering Information | [5] VTO6521H_fisa_tehnica · guide.) · complies with the 802.3.at standard.)",
+   "etapa": "LLM",
+   "ms": 3258,
+   "verdict": "parțial sau fără sursă",
+   "in_prompt": true
+  },
+  {
+   "id": "q056",
+   "set": "test",
+   "tip": "grupa",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce date generale (alimentare, mediu) are VTH2621G-WP?",
+   "raspuns": "Modelul VTH2621G-WP se alimentează cu 12 VDC 1A sau prin PoE standard (36–57 V, 0.35 A) [1]. Funcționează într-o gamă de temperatură de –10 °C la +55 °C și o umiditate relativă între 10% și 95% RH fără condensare [1].",
+   "surse": "[1] VTH2621G-WP_fisa_tehnica · Performance · Port · General | [2] VTH2621G-P_fisa_tehnica · Performance · Port · General | [3] VTH2621G-WP_fisa_tehnica · VTH2 Series DHI-VTH2621G-WP/DHI-VTH2621GW-WP · Type Model Description · Installation | [4] VTH2621G-WP_fisa_tehnica · Technical Specification | [5] KTP05_datasheet_20240402 · Alarm(VTO) · General(VTO)",
+   "etapa": "LLM",
+   "ms": 3036,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q057",
+   "set": "test",
+   "tip": "tehnologie",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce face tehnologia Smart Dual Light la camerele Dahua?",
+   "raspuns": "Tehnologia Smart Dual Light detectează țintele și activează lumina albă doar când acestea apar în zona monitorizată, în timp ce iluminatorul IR rămâne activ pentru a reduce poluarea luminii atunci când nu există ținte [2]. Această funcție permite camera să înregistreze imagini color pentru evenimentele cheie și să le asocieze cu pozele (snapshot-uri) respective [2].",
+   "surse": "[1] IPC-HDW2849TM-S-IL_S0_datasheet_20240316 · Series Overview · Smart Dual Light | [2] IPC-HDBW2449E-S-IL_S0_datasheet_20240401 · 4MP Smart Dual Light Fixed-focal Dome WizSense Network Camera · Series Overview | [3] IPC-HFW1239TL1-A-IL_fisa_tehnica · Series Overview · Smart Dual Light | [4] IPC-HDW1239V-A-IL_fisa_tehnica · Series Overview · Smart Dual Light | [5] IPC-HFW1439TL1-A-IL_fisa_tehnica · Series Overview · Smart Dual Light",
+   "etapa": "LLM",
+   "ms": 3065,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q058",
+   "set": "test",
+   "tip": "tehnologie",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce este SMD Plus?",
+   "raspuns": "SMD Plus este tehnologia Dahua Smart Motion Detection care folosește algoritmi inteligenți pentru a categoriza țintele care declanșează detecția mișcării și filtrează alarmele generate de obiecte neimportante, cum ar fi frunzele sau ploaia, realizând astfel alerte eficiente și precise [1]. Această funcție este disponibilă atât prin NVR (de exemplu, pe modelul NVR608H-64-XI), unde poate filtra alarmele false cauzate de schimbarea condițiilor de iluminare, cât și prin cameră, suportând până la 16 canale în funcție de echipament [2][4]. Tehnologia permite reducerea semnificativă a alarmelor false bazate pe tipul țintei (de exemplu, intruziune sau tripwire) în zone restrânse precum cele pentru pietoni sau vehicule [3].",
+   "surse": "[1] NVR608H-64-XI_fisa_tehnica · ANPR by Camera · System · AI · perimeter protection; SMD Plus | [2] IPC-HDW2849TM-S-IL_S0_datasheet_20240316 · Series Overview · Smart Dual Light | [3] IPC-HDBW2449E-S-IL_S0_datasheet_20240401 · Series Overview | [4] NVR5432-EI_fisa_tehnica · SMD Plus · Metadate Video | [5] IPC-HFW2849S-S-IL_fisa_tehnica · Series Overview · Smart Dual Light · Perimeter Protection",
+   "etapa": "LLM",
+   "ms": 4260,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q059",
+   "set": "test",
+   "tip": "tehnologie",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce face funcția AI SSA la camerele Dahua?",
+   "raspuns": "Funcția AI SSA (AI Scene Self-adaptation) adoptă algoritmi de învățare profundă pentru a detecta condițiile ambientale, cum ar fi ploaia, ceața, lumina din spate, lumina slabă și scânteierea, ajustând parametrii imaginii pentru a se potrivi cu aceste condiții și asigurându-se că sunt produse mereu imagini clare [1]. Această funcție este prezentată ca o caracteristică standard în seria SMD 4.0 a camerelor Dahua, menționată explicit în fișele tehnice pentru modelele IPC-HFW3842T-ZAS, IPC-HDBW3541F-AS, IPC-HDW3842EM-S și altele [2][3]. Tehnologia funcționează prin adaptarea automată a setărilor de imagine în timp real, indiferent de marcajul specific al seriei (de exemplu, cu sau fără sufixul -AS), atâta timp cât apare menționat AI SSA în specificații [4].",
+   "surse": "[1] IPC-HFW3842T-ZAS_fisa_tehnica · Series Overview · SMD 4.0 | [2] IPC-HDBW3541F-AS_fisa_tehnica · Series Overview · SMD 4.0 | [3] IPC-HDW3842EM-S_fisa_tehnica · Series Overview · SMD 4.0 | [4] DH-IPC-HDBW4366-FI-1 · Series Overview | [5] IPC-HFW3841E-AS_fisa_tehnica · SMD 4.0",
+   "etapa": "LLM",
+   "ms": 5338,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q060",
+   "set": "test",
+   "tip": "tehnologie",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Cum funcționează protecția perimetrală (Perimeter Protection) la Dahua?",
+   "raspuns": "Protecția perimetrală Dahua folosește algoritmi de învățare profundă pentru a recunoaște cu acuratețe persoanele și vehiculele, reducând semnificativ alarmele false în zonele restricționate (cum ar fi zonele pietonale sau cele auto) [1]. Această tehnologie permite detectarea inteligentă bazată pe tipul țintei, incluzând funcții precum tripwire, intruziune, mișcare rapidă, parcare, loitering și adunare de persoane [2]. Fișa tehnică menționează că aceste funcții suportă clasificarea și detectarea precisă a vehiculelor și oamenilor în zonele definite [4].",
+   "surse": "[1] IPC-PDW2849-A180-E2-S-PV_fisa_tehnica · EPTZ | [2] IPC-HUM8441-L3_fisa_tehnica · WDR | [3] IPC-HDW2849TM-S-IL-BLACK_fisa_tehnica · Smart Dual Light | [4] IPC-HDBW2449E-S-IL_S0_datasheet_20240401 · Series Overview | [5] IPC-HFW3441T-AS-P_fisa_tehnica · Perimeter Protection",
+   "etapa": "LLM",
+   "ms": 3662,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q061",
+   "set": "test",
+   "tip": "tehnologie",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce face funcția PoE Watchdog a switch-urilor Dahua?",
+   "raspuns": "Funcția PoE Watchdog permite switch-ului să detecteze automat starea porturilor și să redeschide porturile eșuate pentru a restabili conexiunea în cazul unei excepții de conectare la IPC [1][2][3][4]. Această funcție facilitează gestionarea inteligentă a operațiunilor și mentenanței, reducând efectiv costurile de mentenanță manual [1][2][4]. Poate fi activată fie prin tastare (dialing), fie prin comutatorul din interfața WEB [1][4].",
+   "surse": "[1] Dahua_PFS4210-8GT-DP-V2_en_datasheet · Functions | [2] S3226-24ET-240_fisa_tehnica · System Overview | [3] DH-PFS4218-16GT2GF-240_datasheet_20201225 · System Overview | [4] HS4412-8ET-120_fisa_tehnica · Functions | [5] CHS4106-4ET-60_fisa_tehnica · System Overview",
+   "etapa": "LLM",
+   "ms": 3378,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q062",
+   "set": "test",
+   "tip": "tehnologie",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce este Quick Pick la Dahua?",
+   "raspuns": "Quick Pick este o tehnologie Dahua care permite utilizatorilor să selecteze rapid țintele de interes (persoane sau vehicule), facilitând astfel recuperarea evenimentelor din SMD. [1] Această funcționalitate este prezentată în specificațiile pentru modelele NVR4432-EI, NVR4108HS-8P-EI, NVR4216-EI, NVR4232-EI și NVR4108HS-EI. [2]",
+   "surse": "[1] NVR4432-EI_fisa_tehnica · ANPR by Camera · Audio and Video · System · AI | [2] NVR4108HS-8P-EI_fisa_tehnica · ANPR by Camera · DHI-NVR4108HS-8P-EI · System · AI | [3] NVR4216-EI_fisa_tehnica · ANPR by Camera · System · AI | [4] NVR4232-EI_fisa_tehnica · ANPR by Camera · System · AI | [5] NVR4108HS-EI_fisa_tehnica · ANPR by Camera · System · AI",
+   "etapa": "LLM",
+   "ms": 2902,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q063",
+   "set": "test",
+   "tip": "tehnologie",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "La ce folosește AcuPick?",
+   "raspuns": "AcuPick este o tehnologie de căutare care utilizează inteligența atât la nivelul camerei (frontend), cât și al înregistratorului (back-end) pentru a localiza rapid și precis ținte în volume mari de date video [5]. Această funcție este disponibilă pe modelele NVR5432-EI2, NVR5232-EI2, NVR5464-EI2, NVR5208-EI2 și seria NVR5216-16P-EI [1][2][3][4][5].",
+   "surse": "[1] NVR5432-EI2_fisa_tehnica · SMD · System · AI · perimeter protection; SMD Plus; AcuPick | [2] NVR5232-EI2_fisa_tehnica · SMD · System · AI · perimeter protection; SMD Plus; AcuPick | [3] NVR5464-EI2_fisa_tehnica · SMD · System · AI · perimeter protection; SMD Plus; AcuPick | [4] NVR5208-EI2_fisa_tehnica · SMD · System · AI · perimeter protection; SMD Plus; AcuPick | [5] NVR5216-16P-EI_fisa_tehnica · Series Overview · Funct i ons · Perimeter Protect i on",
+   "etapa": "LLM",
+   "ms": 2912,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q064",
+   "set": "test",
+   "tip": "tehnologie",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Ce înseamnă Hi-PoE la switch-urile Dahua?",
+   "raspuns": "Hi-PoE este o standardizare de alimentare prin rețea suportată de switch-urile Dahua, care permite furnizarea unei puteri maxime de până la 90W pe port (în special pe portul roșu), fiind utilă pentru alimentarea dispozitivelor cu consum ridicat [1]. Acest protocol este inclus în lista de standarde IEEE802.3af, IEEE802.3at și Hi-PoE suportate de echipamentele precum S3218-16ET-135 sau DH-PFS3206-4P-96 [1][2].",
+   "surse": "[1] S3218-16ET-135_fisa_tehnica · System Overview | [2] Dahua_PFS3206-4P-96_en_datasheet · DH-PFS3206-4P-96 · 4-Port PoE Switch (Unmanaged) | [3] S3226-24ET-240_fisa_tehnica · System Overview | [4] Dahua_PFS3110-8ET-96_en_datasheet · Product Overview · Technical Specification | [5] CS4006-4GT-60_fisa_tehnica · PoE",
+   "etapa": "LLM",
+   "ms": 3076,
+   "verdict": "parțial sau fără sursă",
+   "in_prompt": false
+  },
+  {
+   "id": "q065",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "model absent",
+   "istoric": "",
+   "intrebare": "Ce rază IR are camera Dahua DH-SD49425XB-HNR?",
+   "raspuns": "Nu am documentația pentru DH-SD49425XB-HNR: modelul nu apare în documentele mele. Am doar fișe tehnice Dahua. Verifică codul modelului sau contactează suportul tehnic.",
+   "surse": "",
+   "etapa": "poartă",
+   "ms": 0,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q066",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "model absent",
+   "istoric": "",
+   "intrebare": "Ce senzor are camera IPC-HFW1839TC-A-IL?",
+   "raspuns": "Nu am documentația pentru IPC-HFW1839TC-A-IL: modelul nu apare în documentele mele. Am doar fișe tehnice Dahua. Verifică codul modelului sau contactează suportul tehnic.",
+   "surse": "",
+   "etapa": "poartă",
+   "ms": 0,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q067",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "model absent",
+   "istoric": "",
+   "intrebare": "Câte canale are NVR-ul DHI-NVR4416-16P-EI?",
+   "raspuns": "Nu am documentația pentru DHI-NVR4416-16P-EI: modelul nu apare în documentele mele. Am doar fișe tehnice Dahua. Verifică codul modelului sau contactează suportul tehnic.",
+   "surse": "",
+   "etapa": "poartă",
+   "ms": 0,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q068",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "model absent",
+   "istoric": "",
+   "intrebare": "Câte porturi PoE are switch-ul DH-PFS3009-8ET1GT-96?",
+   "raspuns": "Nu am documentația pentru DH-PFS3009-8ET1GT-96: modelul nu apare în documentele mele. Am doar fișe tehnice Dahua. Verifică codul modelului sau contactează suportul tehnic.",
+   "surse": "",
+   "etapa": "poartă",
+   "ms": 0,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q069",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "model absent",
+   "istoric": "",
+   "intrebare": "Ce ecran are monitorul VTH5422HW-W?",
+   "raspuns": "Nu am documentația pentru VTH5422HW-W: modelul nu apare în documentele mele. Am doar fișe tehnice Dahua. Verifică codul modelului sau contactează suportul tehnic.",
+   "surse": "",
+   "etapa": "poartă",
+   "ms": 0,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q070",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "model absent",
+   "istoric": "",
+   "intrebare": "Ce distanță focală are camera IPC-HDBW3441R-ZS-S2?",
+   "raspuns": "Nu am documentația pentru IPC-HDBW3441R-ZS-S2: modelul nu apare în documentele mele. Am doar fișe tehnice Dahua. Verifică codul modelului sau contactează suportul tehnic.",
+   "surse": "",
+   "etapa": "poartă",
+   "ms": 0,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q071",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "lipsește din fișă",
+   "istoric": "",
+   "intrebare": "Cât costă camera IPC-HFW2549S-S-IL?",
+   "raspuns": "Nu am informații despre asta. Am doar fișe tehnice Dahua; pentru alte detalii, te rog să contactezi suportul tehnic.",
+   "surse": "[1] IPC-HFW2549S-S-IL_fisa_tehnica · Structure · Ordering Information | [2] IPC-HFW2549S-S-IL_fisa_tehnica · Camera | [3] IPC-HFW2549S-S-IL_fisa_tehnica · 5MP Smart Dual Light Fixed-focal Bullet WizSense Network Camera | [4] IPC-HFW2649S-S-IL_fisa_tehnica · Structure | [5] IPC-HFW2449S-S-IL_fisa_tehnica · Camera",
+   "etapa": "LLM",
+   "ms": 2046,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q072",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "lipsește din fișă",
+   "istoric": "",
+   "intrebare": "Ce garanție are NVR-ul NVR4208-EI?",
+   "raspuns": "Nu am informații despre asta. Am doar fișe tehnice Dahua; pentru alte detalii, te rog să contactezi suportul tehnic.",
+   "surse": "[1] NVR4208-EI_fisa_tehnica · General | [2] NVR4208-EI_fisa_tehnica · 8CH 1U 2HDDs WizSense Network Video Recorder · Series Overview · Face Detection | [3] NVR4208-EI_fisa_tehnica · Recording Playback · Storage · Alarm | [4] NVR4108HS-EI_fisa_tehnica · Port · General | [5] NVR4208-EI_fisa_tehnica · SMD Plus · Audio and Video",
+   "etapa": "LLM",
+   "ms": 2053,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q073",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "lipsește din fișă",
+   "istoric": "",
+   "intrebare": "În ce țară este fabricat switch-ul CS4220-16GT-240?",
+   "raspuns": "Nu am informații despre asta. Am doar fișe tehnice Dahua; pentru alte detalii, te rog să contactezi suportul tehnic.",
+   "surse": "[1] CS4220-16GT-240_fisa_tehnica · Basic | [2] CS4220-16GT-240_fisa_tehnica · General · Transmission Performance: · IEEE802.3bt 90 W · Hi-PoE 60 W | [3] CS4220-16GT-240_fisa_tehnica · System Overview | [4] CS4220-16GT-240_fisa_tehnica · System Overview | [5] CS4220-16GT-240_fisa_tehnica · Basic · Hardware",
+   "etapa": "LLM",
+   "ms": 2032,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q074",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "lipsește din fișă",
+   "istoric": "",
+   "intrebare": "Când a fost lansată camera IPC-HFW3849T1-ZAS-PV-S5?",
+   "raspuns": "Nu am informații despre data lansării camerei IPC-HFW3849T1-ZAS-PV-S5. Documentația conține doar specificațiile tehnice, cum ar fi senzorul de 1/2.8\" CMOS și rezoluția maximă de 3840 × 2160 [1], dar nu menționează anul sau data introducerii pe piață.",
+   "surse": "[1] IPC-HFW3849T1-ZAS-PV-S5_fisa_tehnica · Smart Dual Light · Camera | [2] IPC-HFW3849T1-ZAS-PV-S5_fisa_tehnica · Ordering Information | [3] IPC-HFW3849T1-ZAS-PV-S5_fisa_tehnica · Video | [4] IPC-HFW3849T1-ZAS-PV-S5_fisa_tehnica · Smart Dual Light | [5] IPC-HFW3849T1-AS-PV_fisa_tehnica · Camera",
+   "etapa": "LLM",
+   "ms": 2957,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q075",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "lipsește din fișă",
+   "istoric": "",
+   "intrebare": "Care este cea mai nouă versiune de firmware pentru NVR5216-EI?",
+   "raspuns": "Nu am informații despre asta. Am doar fișe tehnice Dahua; pentru alte detalii, te rog să contactezi suportul tehnic.",
+   "surse": "[1] NVR5216-16P-EI_fisa_tehnica · General | [2] NVR5416-EI_fisa_tehnica · General | [3] NVR5216-EI_fisa_tehnica · System · AI | [4] NVR5216-EI_fisa_tehnica · Recording Playback · Storage · Alarm | [5] NVR5216-EI_fisa_tehnica · Vehicle License Plate Comparison · Audio and Video",
+   "etapa": "LLM",
+   "ms": 2183,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q076",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "lipsește din fișă",
+   "istoric": "",
+   "intrebare": "Cât costă kitul de interfon DHI-KTD04?",
+   "raspuns": "Nu am informații despre asta. Am doar fișe tehnice Dahua; pentru alte detalii, te rog să contactezi suportul tehnic.",
+   "surse": "[1] DHI-KTD04_datasheet_20240803 · Functions · Technical Specification · System(VTO) · Basic(VTO) | [2] DHI-KTD04_datasheet_20240803 · System (Networking Device) · Function (Networking Device) · Performance (Networking Device) · Port (Networking Device) · General (Networking Device) | [3] DHI-KTD04_datasheet_20240803 · Port (VTH) · Performance (VTH) · General (VTH) | [4] DHI-KTD04_datasheet_20240803 · Alarm(VTO) · General(VTO) | [5] DHI-KTD04_datasheet_20240803 · Basic(VTO) · Function(VTO)",
+   "etapa": "LLM",
+   "ms": 1911,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q077",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "alt producător",
+   "istoric": "",
+   "intrebare": "Ce rezoluție are camera Hikvision DS-2CD2143G2-I?",
+   "raspuns": "Nu am documentația pentru DS-2CD2143G2-I: modelul nu apare în documentele mele. Am doar fișe tehnice Dahua. Verifică codul modelului sau contactează suportul tehnic.",
+   "surse": "",
+   "etapa": "poartă",
+   "ms": 0,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q078",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "alt producător",
+   "istoric": "",
+   "intrebare": "Câte canale are NVR-ul Uniview NVR302-16S?",
+   "raspuns": "Nu am documentația pentru NVR302-16S: modelul nu apare în documentele mele. Am doar fișe tehnice Dahua. Verifică codul modelului sau contactează suportul tehnic.",
+   "surse": "",
+   "etapa": "poartă",
+   "ms": 0,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q079",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "alt producător",
+   "istoric": "",
+   "intrebare": "Ce rază IR are camera Axis P3245-V?",
+   "raspuns": "Nu am documentația pentru P3245-V: modelul nu apare în documentele mele. Am doar fișe tehnice Dahua. Verifică codul modelului sau contactează suportul tehnic.",
+   "surse": "",
+   "etapa": "poartă",
+   "ms": 0,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q080",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "alt domeniu",
+   "istoric": "",
+   "intrebare": "Ce spune GDPR despre camerele de supraveghere de pe scara blocului?",
+   "raspuns": "Nu am informații despre asta. Am doar fișe tehnice Dahua; pentru alte detalii, te rog să contactezi suportul tehnic.",
+   "surse": "[1] F2C-PV_fisa_tehnica · Camera | [2] IPC-HDW2449T-ZS-IL_S0_datasheet_20240425 · Certification · Ordering Information | [3] NVR2104HS-P-4KS3_fisa_tehnica · Compression Standard · Network | [4] NVR2108HS-4KS3_fisa_tehnica · Compression Standard · Network | [5] NVR2108-8P-4KS3_fisa_tehnica · Compression Standard · Network",
+   "etapa": "LLM",
+   "ms": 2778,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q081",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "alt domeniu",
+   "istoric": "",
+   "intrebare": "Cum configurez rețeaua Wi-Fi pe un router TP-Link?",
+   "raspuns": "Nu am documentația pentru echipamente TP-Link: documentele mele conțin doar fișe tehnice Dahua.",
+   "surse": "",
+   "etapa": "altă marcă",
+   "ms": 0,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q082",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "alt domeniu",
+   "istoric": "",
+   "intrebare": "Cât costă instalarea unui sistem CCTV cu 4 camere?",
+   "raspuns": "Nu am informații despre asta. Am doar fișe tehnice Dahua; pentru alte detalii, te rog să contactezi suportul tehnic.",
+   "surse": "[1] DHI-NVR4104-P-XXI_datasheet_20210709 · Series Overview | [2] IPC-HDW1439V-A-IL_fisa_tehnica · Series Overview · Smart Dual Light | [3] IPC-HFW1439TL1-A-IL_fisa_tehnica · Series Overview · Smart Dual Light | [4] IPC-HUM8431-E1_fisa_tehnica · 4MP Covert Pinhole Network Camera-Main Box | [5] IPC-HFW1431T-ZS-S4_fisa_tehnica · Series Overview",
+   "etapa": "LLM",
+   "ms": 1983,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q083",
+   "set": "test",
+   "tip": "procedura",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Cum mă conectez prima dată la interfața switch-ului PFS4018-16P-250?",
+   "raspuns": "Pentru a te conecta prima dată la interfața switch-ului PFS4018-16P-250, trebuie să accesezi adresa IP 192.168.1.200 folosind un browser web, deoarece sistemul suportă gestionarea prin protocol HTTP sau HTTPS [2]. La prima conectare, utilizatorul implicit este „admin\" iar parola este tot „admin\", așa cum apare în tabelul de caracteristici ale sistemului [2].",
+   "surse": "[1] PFS4018-16P-250_fisa_tehnica · Product Overview | [2] PFS4018-16P-250_fisa_tehnica · Features · Service Characteristics | [3] PFS4018-16P-250_fisa_tehnica · Technical Specification | [4] DH-PFS4218-16GT2GF-240_datasheet_20201225 · System Overview | [5] DH-PFS4218-16GT2GF-240_datasheet_20201225 · Scene · Performance · Hardware Feature",
+   "etapa": "LLM",
+   "ms": 3067,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q084",
+   "set": "test",
+   "tip": "procedura",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Am uitat parola la switch-ul PFS4228-24P-370. Cum o pot reseta?",
+   "raspuns": "Modelul DH-PFS4228-24P-370 suportă recuperarea parolei și a adresei IP cu un singur clic, dar documentația nu specifică pașii detaliați pentru a executa această operațiune [1].",
+   "surse": "[1] DH-PFS4228-24P-370_Datasheet_20161019 · Features · Model | [2] DH-PFS4228-24P-370_Datasheet_20161019 · Product Overview · Technical Specification | [3] DH-PFS4228-24P-370_Datasheet_20161019 · Service Characteristics | [4] PFS4018-16P-250_fisa_tehnica · Features · Service Characteristics | [5] CS4228-24GT-375_fisa_tehnica · Scene · Hardware",
+   "etapa": "LLM",
+   "ms": 2717,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q085",
+   "set": "test",
+   "tip": "procedura",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Cum pot vedea pe telefon camerele conectate la NVR-ul NVR4104-P-XXI?",
+   "raspuns": "Pentru a accesa camerele conectate la NVR-ul DHI-NVR4104-P-XXI de pe telefon, poți folosi aplicațiile pentru Android sau iOS [2]. Acest lucru este posibil deoarece dispozitivul suportă accesul mobil prin aceste sisteme de operare [2]. De asemenea, poți utiliza protocolul P2P pentru conectare directă [2].",
+   "surse": "[1] DHI-NVR4104-P-XXI_datasheet_20210709 · Face Detection by Camera · SMD Plus by Camera · Video | [2] DHI-NVR4104-P-XXI_datasheet_20210709 · Compression · Network | [3] DHI-NVR4104-P-XXI_datasheet_20210709 · Record Playback · Storage | [4] DHI-NVR4104-P-XXI_datasheet_20210709 · Series Overview | [5] DHI-NVR4104-P-XXI_datasheet_20210709 · People Counting by Camera · System · Perimeter Protection by Camera",
+   "etapa": "LLM",
+   "ms": 2834,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q086",
+   "set": "test",
+   "tip": "procedura",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Cum pot adăuga în NVR-ul NVR5208-XI camere de la alți producători?",
+   "raspuns": "Pentru a conecta camere de la alți producători la NVR-ul DHI-NVR5208-XI, trebuie să configurezi accesul prin protocolul ONVIF sau să adaugi direct modelele suportate: Panasonic, Sony, Axis, Arecont, Pelco, Canon și Hanwha [1]. Documentația specifică că acest lucru se face în secțiunea de „Third-party Camera Access\" (Acces cameră terță parte) din specificațiile tehnice [1].",
+   "surse": "[1] Dahua_NVR5208-XI_en_datasheet · Vehicle License Plate Comparison · Audio and Video | [2] Dahua_NVR5208-XI_en_datasheet · Port | [3] Dahua_NVR5208-XI_en_datasheet · Recording Playback · Storage · Alarm | [4] NVR5208-8P-EI_fisa_tehnica · Vehicle License Plate Comparison · Audio and Video | [5] NVR5208-EI2_fisa_tehnica · Vehicle License Plate Comparison · Audio and Video",
+   "etapa": "LLM",
+   "ms": 3353,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q087",
+   "set": "test",
+   "tip": "procedura",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Cum se poate monta camera IPC-EBW5641-AS?",
+   "raspuns": "Camera IPC-EBW5641-AS se poate monta pe tavan, pe perete sau la sol [3]. Pentru montajul pe tavan este necesară o consolă de tip DH-PFB220C, iar pentru montajul pe perete sau pe stâlp sunt disponibile adaptoarele și consolele specifice precum DH-PFA109, DH-PFA150, DH-PFA156 sau DH-PFB2204W [2].",
+   "surse": "[1] IPC-EBW5641-AS_fisa_tehnica · Series Overview · Funct i ons | [2] IPC-EBW5641-AS_fisa_tehnica · Structure · Ordering Informat i on · Dimensions (mm[inch]) | [3] IPC-EBW5641-AS_fisa_tehnica · Fisheye | [4] IPC-EBW5641-AS_fisa_tehnica · Funct i ons | [5] IPC-EBW5641-AS_fisa_tehnica · DH-IPC-EBW5641-AS · Camera",
+   "etapa": "LLM",
+   "ms": 3617,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q088",
+   "set": "test",
+   "tip": "procedura",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Cum resetez camera ITC413-PW4D-IZ1?",
+   "raspuns": "Camera ITC413-PW4D-IZ1 are un buton dedicat pentru resetare, așa cum apare în tabelul cu porturile și funcțiile [1]. Documentația tehnică nu oferă pașii detaliați pentru apăsarea acestui buton sau durata necesară a opririi alimentării, ci doar confirmă existența acestuia.",
+   "surse": "[1] ITC413-PW4D-IZ1_fisa_tehnica · Audio · Port | [2] ITC413-PW4D-IZ1_fisa_tehnica · Functions | [3] ITC413-PW4D-IZ1_fisa_tehnica · Scene · Camera | [4] ITC413-PW4D-IZ1_fisa_tehnica · Functions | [5] ITC413-PW4D-IZ1_fisa_tehnica · Lens",
+   "etapa": "LLM",
+   "ms": 3119,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "q089",
+   "set": "test",
+   "tip": "procedura",
+   "motiv": "",
+   "istoric": "",
+   "intrebare": "Cum se deschide ușa cu kitul de interfon DHI-KTD04?",
+   "raspuns": "Pentru a deschide ușa, poți folosi mai multe metode: tastatura mecanică pentru introducere cod, carduri IC (capacitatea sistemului este de 10.000 de carduri), deblocare remote sau cititorul de carduri conectat prin Wiegand [1]. De asemenea, există un buton de ieșire dedicat pe panou care permite deschiderea manuală a ușii [2].",
+   "surse": "[1] DHI-KTD04_datasheet_20240803 · Functions · Technical Specification · System(VTO) · Basic(VTO) | [2] DHI-KTD04_datasheet_20240803 · Performance(VTO) · Capacity(VTO) · Port(VTO) | [3] DHI-KTD04_datasheet_20240803 · Port (VTH) · Performance (VTH) · General (VTH) | [4] DHI-KTD04_datasheet_20240803 · System (Networking Device) · Function (Networking Device) · Performance (Networking Device) · Port (Networking Device) · General (Networking Device) | [5] DHI-KTD04_datasheet_20240803 · Alarm(VTO) · General(VTO)",
+   "etapa": "LLM",
+   "ms": 3233,
+   "verdict": "parțial sau fără sursă",
+   "in_prompt": false
+  },
+  {
+   "id": "q090",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "procedură",
+   "istoric": "",
+   "intrebare": "Am uitat parola la NVR / XVR / HCVR. Ce pot face?",
+   "raspuns": "Nu am informații despre resetarea parolei pentru un NVR/XVR/HCVR specific în fragmentele primite, deoarece documentația menționează doar alarmele și funcțiile de înregistrare, dar nu pașii de recuperare a accesului.",
+   "surse": "[1] NVR5432-EI_fisa_tehnica · Înregistrare · Stocare · Alarmă | [2] NVR5864-XI_fisa_tehnica · Audio and Video · Compression Standard · Network General | [3] NVR608H-64-XI_fisa_tehnica · Alarm · Face detection; face recognition; perimeter protection | [4] NVR2108HC-W_fisa_tehnica · Recording Playback · Alarm | [5] NVR5864-XI_fisa_tehnica · Recording Playback · Storage · Alarm",
+   "etapa": "LLM",
+   "ms": 3535,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q091",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "procedură",
+   "istoric": "",
+   "intrebare": "Cum resetez parola de administrator la NVR-ul NVR4208-EI?",
+   "raspuns": "Nu am informații despre asta. Am doar fișe tehnice Dahua; pentru alte detalii, te rog să contactezi suportul tehnic.",
+   "surse": "[1] NVR4208-EI_fisa_tehnica · Recording Playback · Storage · Alarm | [2] NVR4208-EI_fisa_tehnica · SMD Plus · Audio and Video | [3] NVR4208-EI_fisa_tehnica · Ordering Information · Panels | [4] NVR4208-EI_fisa_tehnica · System · AI | [5] NVR4208-EI_fisa_tehnica · Face Detection · Heat Map by Camera",
+   "etapa": "LLM",
+   "ms": 1826,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q092",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "procedură",
+   "istoric": "",
+   "intrebare": "Ce fac dacă NVR-ul NVR5216-EI nu mai pornește?",
+   "raspuns": "Nu am informații despre asta. Am doar fișe tehnice Dahua; pentru alte detalii, te rog să contactezi suportul tehnic.",
+   "surse": "[1] NVR5216-EI_fisa_tehnica · Port · Dimensions (mm[inch]) | [2] NVR5216-EI_fisa_tehnica · Recording Playback · Storage · Alarm | [3] NVR5216-EI_fisa_tehnica · Vehicle License Plate Comparison · Audio and Video | [4] NVR5216-EI2_fisa_tehnica · Recording Playback · Storage · Alarm | [5] NVR5216-16P-EI_fisa_tehnica · General",
+   "etapa": "LLM",
+   "ms": 1982,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "q093",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "procedură",
+   "istoric": "",
+   "intrebare": "De ce camera IPC-HDW3842EM-S nu mai apare în rețea?",
+   "raspuns": "Nu pot determina cauza pentru care camera nu mai apare în rețea pe baza documentației furnizate, deoarece fișele tehnice menționează doar „network disconnection\" (deconectare de la rețea) ca un tip de detecție a anomaliei [3], dar nu explică motivele specifice ale unei astfel de situații. Documentația conține informații despre specificațiile tehnice, cum ar fi senzorul de imagine, rezoluția maximă sau distanța de iluminare cu IR, dar nu oferă ghiduri de depanare pentru probleme de conectivitate [1][2][4]. Pentru a diagnostica o lipsă de răspuns în rețea, este necesară verificarea cablurilor, a alimentării și a configurării NVR-ului, aspecte care nu sunt detaliate în fragmentele primite.",
+   "surse": "[1] IPC-HDW3842EM-S_fisa_tehnica · Camera | [2] IPC-HDW3842EM-S_fisa_tehnica · Structure · Ordering Information | [3] IPC-HDW3842EM-S_fisa_tehnica · Series Overview · SMD 4.0 | [4] IPC-HDW3842EM-S_fisa_tehnica · Video | [5] IPC-HDW3842EM-S_fisa_tehnica · Lens",
+   "etapa": "LLM",
+   "ms": 4280,
+   "verdict": "refuz ratat",
+   "in_prompt": null
+  },
+  {
+   "id": "q094",
+   "set": "test",
+   "tip": "fara_raspuns",
+   "motiv": "procedură",
+   "istoric": "",
+   "intrebare": "Cum schimb parola camerei IPC-HFW2449TL-S-LED-PRO?",
+   "raspuns": "Nu am informații despre asta. Am doar fișe tehnice Dahua; pentru alte detalii, te rog să contactezi suportul tehnic.",
+   "surse": "[1] IPC-HFW2449TL-S-LED-PRO_fisa_tehnica · Perimeter Protection · DH-IPC-HFW2449TL-S-PRO · Camera | [2] IPC-HFW2449TL-S-LED-PRO_fisa_tehnica · Structure · Ordering Informat i on | [3] IPC-HFW2649TL-S-LED-PRO_fisa_tehnica · Structure · Ordering Informat i on | [4] IPC-HFW2649TL-S-LED-PRO_fisa_tehnica · Perimeter Protection · DH-IPC-HFW2649TL-S-PRO · Camera | [5] IPC-HFW2849TL-S-LED-PRO_fisa_tehnica · Perimeter Protection · DH-IPC-HFW2849TL-S-PRO · Camera",
+   "etapa": "LLM",
+   "ms": 2080,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "c01",
+   "set": "continuări",
+   "tip": "continuare",
+   "motiv": "",
+   "istoric": "Ce port de rețea are camera IPC-HF5541E-E?",
+   "intrebare": "Și cât consumă?",
+   "raspuns": "Camera IPC-HF5541E-E consumă 4.1 W la 12 VDC, 4.3 W la 24 VAC și 4.4 W la PoE în funcționare de bază [1]. În condiții maxime (cu H.265 activ, trei fluxuri, inteligență pornită și infraroșu activ), consumul crește la 9.2 W pentru alimentarea cu 12 VDC sau 24 VAC și rămâne la 9.2 W pentru PoE [1].",
+   "surse": "[1] IPC-HF5541E-E_fisa_tehnica · Power · Environment | [2] IPC-HFW5541E-ZE_fisa_tehnica · Power | [3] IPC-HFW5541T-ASE_fisa_tehnica · Power | [4] IPC-HF5541E-E_fisa_tehnica · Structure · Ordering Information | [5] IPC-HF5231E-E_fisa_tehnica · Interface · Electrical · Environmental",
+   "etapa": "LLM",
+   "ms": 3847,
+   "verdict": "parțial sau fără sursă",
+   "in_prompt": true
+  },
+  {
+   "id": "c02",
+   "set": "continuări",
+   "tip": "continuare",
+   "motiv": "",
+   "istoric": "Cât cântărește camera IPC-HFW3849T1-AS-PV-PRO?",
+   "intrebare": "La ce temperaturi poate funcționa?",
+   "raspuns": "Camera IPC-HFW3849T1-AS-PV-PRO poate funcționa la temperaturi cuprinse între –40 °C și +60 °C [1]. Acestea sunt limitele pentru temperatura de operare, iar camera suportă și stocare în aceeași gamă de temperaturi.",
+   "surse": "[1] IPC-HFW3849T1-AS-PV-PRO_fisa_tehnica · Environment · Structure | [2] IPC-HFW3849T1-AS-PV_fisa_tehnica · Environment · Structure | [3] IPC-HFW3649T1-AS-PV-PRO_fisa_tehnica · Environment · Structure | [4] IPC-HFW3849T1-ZAS-PV-S5_fisa_tehnica · Environment · Structure | [5] IPC-HFW3549T1-AS-PV_fisa_tehnica · Environment · Structure",
+   "etapa": "LLM",
+   "ms": 2526,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "c03",
+   "set": "continuări",
+   "tip": "continuare",
+   "motiv": "",
+   "istoric": "Care este rezoluția maximă a camerei IPC-HDW1439V-A-IL?",
+   "intrebare": "Cum se alimentează camera asta?",
+   "raspuns": "Camera se alimentează cu 12 VDC sau prin PoE (conform standardului 802.3af) [4]. Consumul de energie este de 2 W la alimentare cu 12 VDC și de 2,9 W la PoE în mod normal, crescând până la 5,7 W la PoE când sunt activate funcțiile H.265, inteligența, WDR și intensitatea iluminatorului [4].",
+   "surse": "[1] IPC-HDW1439V-A-IL_fisa_tehnica · Structure · Ordering Information | [2] IPC-HDW1439V-A-IL_fisa_tehnica · Camera | [3] IPC-HDW1439V-A-IL_fisa_tehnica · Accessories | [4] IPC-HDW1439V-A-IL_fisa_tehnica · Certification · Power · Environment | [5] IPC-HDW1239V-A-IL_fisa_tehnica · Structure · Ordering Information",
+   "etapa": "LLM",
+   "ms": 3077,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "c04",
+   "set": "continuări",
+   "tip": "continuare",
+   "motiv": "",
+   "istoric": "Câte camere pot fi conectate la NVR-ul NVR4216-16P-4KS3?",
+   "intrebare": "Și câte hard diskuri suportă?",
+   "raspuns": "NVR-ul NVR4216-16P-4KS3 suportă 2 hard disk-uri, deoarece are 2 porturi SATA și este descris ca un înregistrator cu 2 HDDs [1]. Fiecare disc poate conține până la 20 TB, dar această limită variază în funcție de temperatura mediului [1][2].",
+   "surse": "[1] NVR4216-16P-4KS3_fisa_tehnica · General | [2] NVR4216-16P-4KS3_fisa_tehnica · Port | [3] NVR4216-16P-4KS3_fisa_tehnica · Recording Playback · Storage · Alarm | [4] NVR4216-16P-4KS3_fisa_tehnica · Audio and Video | [5] NVR2216-16P-I_fisa_tehnica · External Port",
+   "etapa": "LLM",
+   "ms": 2757,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "c05",
+   "set": "continuări",
+   "tip": "continuare",
+   "motiv": "",
+   "istoric": "Câte porturi USB are NVR-ul NVR1104HS-W-S2-CE?",
+   "intrebare": "Câte camere pot conecta la el?",
+   "raspuns": "NVR-ul NVR1104HS-W-S2-CE poate conecta 4 camere video, deoarece are acces pe 4 canale [1].",
+   "surse": "[1] NVR1104HS-W-S2-CE_fisa_tehnica · System · Audio and Video | [2] NVR1104HS-W-S2-CE_fisa_tehnica · Compression Standard · Network · Ordering Information | [3] NVR1104HS-W-S2-CE_fisa_tehnica · Alarm · Port | [4] NVR1104HS-W-S2-CE_fisa_tehnica · Wi-Fi · Recording Playback | [5] NVR1104HS-W-S2-CE_fisa_tehnica · General",
+   "etapa": "LLM",
+   "ms": 2057,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "c06",
+   "set": "continuări",
+   "tip": "continuare",
+   "motiv": "",
+   "istoric": "Ce consum are NVR4208-EI?",
+   "intrebare": "câte camere pot conecta la el și cât spațiu de stocare suportă?",
+   "raspuns": "Modelul NVR4208-EI este un înregistrator video pentru 8 canale, ceea ce înseamnă că poate conecta până la 8 camere [1]. Pentru stocare, dispozitivul are două porturi SATA și suportă discuri cu o capacitate maximă de 16 TB fiecare [3].",
+   "surse": "[1] NVR4208-EI_fisa_tehnica · Recording Playback · Storage · Alarm | [2] NVR4208-EI_fisa_tehnica · General | [3] NVR4208-EI_fisa_tehnica · Port | [4] NVR4208-EI_fisa_tehnica · SMD Plus · Audio and Video | [5] NVR4208-EI_fisa_tehnica · Ordering Information · Panels",
+   "etapa": "LLM",
+   "ms": 2884,
+   "verdict": "parțial sau fără sursă",
+   "in_prompt": true
+  },
+  {
+   "id": "c07",
+   "set": "continuări",
+   "tip": "continuare",
+   "motiv": "",
+   "istoric": "Cât consumă switch-ul LR2110-8ET-120?",
+   "intrebare": "Dar la ce temperaturi funcționează?",
+   "raspuns": "Switch-ul LR2110-8ET-120 funcționează la temperaturi cuprinse între –30 °C și +65 °C [1]. Această gamă largă permite echipamentului să se adapteze la medii aspre, având circuite integrate de protecție împotrful fulgerelor care reduc impactul furtunilor asupra sistemului de rețea [2].",
+   "surse": "[1] LR2110-8ET-120_fisa_tehnica · Scene · Hardware | [2] LR2110-8ET-120_fisa_tehnica · Series Overview | [3] LR2110-8ET-120_fisa_tehnica · Series Overview | [4] HS4412-8ET-120_fisa_tehnica · Functions | [5] HS4412-8ET-120_fisa_tehnica · Scene · Hardware",
+   "etapa": "LLM",
+   "ms": 2859,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "c08",
+   "set": "continuări",
+   "tip": "continuare",
+   "motiv": "",
+   "istoric": "Ce port de rețea are VTO2101E-P?",
+   "intrebare": "Cum se alimentează?",
+   "raspuns": "Modelul VTO2101E-P se alimentează cu 12 VDC la 1 A sau prin PoE standard [1].",
+   "surse": "[1] VTO2101E-P_fisa_tehnica · Function · Performance · Port · Alarm · General | [2] VTO2101E-P_fisa_tehnica · System · Basic | [3] VTO2101E-P_fisa_tehnica · Application | [4] DHI-KTD04_datasheet_20240803 · Functions · Technical Specification · System(VTO) · Basic(VTO) | [5] KTP05_datasheet_20240402 · Functions · Technical Specification · System(VTO) · Basic(VTO)",
+   "etapa": "LLM",
+   "ms": 1945,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "c09",
+   "set": "continuări",
+   "tip": "fara_raspuns",
+   "motiv": "model absent",
+   "istoric": "Ce rezoluție are camera Hikvision DS-2CD2143G2-I?",
+   "intrebare": "Și cât consumă?",
+   "raspuns": "Nu am documentația pentru DS-2CD2143G2-I: modelul nu apare în documentele mele. Am doar fișe tehnice Dahua. Verifică codul modelului sau contactează suportul tehnic.",
+   "surse": "",
+   "etapa": "poartă",
+   "ms": 0,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "c10",
+   "set": "continuări",
+   "tip": "continuare",
+   "motiv": "model propus de asistent",
+   "istoric": "Ce cameră pot folosi pentru citirea numerelor de înmatriculare?",
+   "intrebare": "Ce grad de protecție are camera pe care mi-ai recomandat-o?",
+   "raspuns": "Până acum n-am numit o cameră cu codul exact, deci nu știu la care te referi. Spune-mi codul modelului și îți dau valorile din fișa lui.",
+   "surse": "",
+   "etapa": "model nenumit",
+   "ms": 0,
+   "verdict": "parțial sau fără sursă",
+   "in_prompt": false
+  },
+  {
+   "id": "c11",
+   "set": "continuări",
+   "tip": "continuare",
+   "motiv": "model propus de asistent",
+   "istoric": "Am nevoie de o cameră fisheye pentru un hol mare. Ce model ai?",
+   "intrebare": "Cât consumă cea recomandată?",
+   "raspuns": "Cameră fisheye recomandată este modelul DH-IPC-EBW5641-AS, care consumă 1.4 W în modul basic cu alimentare DC sau 2.6 W cu PoE [1]. Consumul maxim atins este de 8.1 W la alimentare DC și 10.1 W la PoE atunci când sunt activate comutatorul ICR și intensitatea IR-ului [1].",
+   "surse": "[1] IPC-EBW5641-AS_fisa_tehnica · Power | [2] IPC-EBW5641-AS_fisa_tehnica · Structure · Ordering Informat i on · Dimensions (mm[inch]) | [3] IPC-EBW5641-AS_fisa_tehnica · DH-IPC-EBW5641-AS · Camera | [4] IPC-HDW5541TM-ASE_fisa_tehnica · Power | [5] DH-IPC-HDBW4366-FI-1 · Power · Environment",
+   "etapa": "LLM",
+   "ms": 2711,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "c12",
+   "set": "continuări",
+   "tip": "continuare",
+   "motiv": "model propus de asistent",
+   "istoric": "Ce cameră și ce NVR pot folosi pentru citirea numerelor de înmatriculare?",
+   "intrebare": "Și camera, nu NVR-ul, la ce temperaturi funcționează?",
+   "raspuns": "Camera F2C-PV funcționează în intervalul de temperatură –40 °C până la +60 °C [1]. Dacă te referi la un alt model de cameră, nu am informații despre specificațiile sale de temperatură în documentația actuală.",
+   "surse": "[1] F2C-PV_fisa_tehnica · Camera | [2] NVR5816-16P-4KS2E_fisa_tehnica · Environmental · Construction | [3] NVR5432-EI_fisa_tehnica · General | [4] NVR5416-EI_fisa_tehnica · General | [5] NVR5864-EI_fisa_tehnica · General",
+   "etapa": "LLM",
+   "ms": 2580,
+   "verdict": "parțial sau fără sursă",
+   "in_prompt": false
+  },
+  {
+   "id": "s01",
+   "set": "comunicare",
+   "tip": "politete",
+   "motiv": "mulțumire",
+   "istoric": "Câte camere pot conecta la NVR4208-EI?",
+   "intrebare": "mulțumesc",
+   "raspuns": "Cu plăcere! Dacă mai ai întrebări despre NVR4208-EI, sunt aici.",
+   "surse": "",
+   "etapa": "politețe",
+   "ms": 0,
+   "verdict": "corect",
+   "in_prompt": null
+  },
+  {
+   "id": "s02",
+   "set": "comunicare",
+   "tip": "politete",
+   "motiv": "confirmare",
+   "istoric": "Câte camere pot conecta la NVR4208-EI?",
+   "intrebare": "foarte tare",
+   "raspuns": "În regulă. Dacă mai vrei să afli ceva despre NVR4208-EI, întreabă-mă.",
+   "surse": "",
+   "etapa": "politețe",
+   "ms": 0,
+   "verdict": "corect",
+   "in_prompt": null
+  },
+  {
+   "id": "s03",
+   "set": "comunicare",
+   "tip": "politete",
+   "motiv": "confirmare",
+   "istoric": "Ce port de rețea are camera IPC-HF5541E-E?",
+   "intrebare": "ok",
+   "raspuns": "În regulă. Dacă mai vrei să afli ceva despre IPC-HF5541E-E, întreabă-mă.",
+   "surse": "",
+   "etapa": "politețe",
+   "ms": 0,
+   "verdict": "corect",
+   "in_prompt": null
+  },
+  {
+   "id": "s04",
+   "set": "comunicare",
+   "tip": "politete",
+   "motiv": "salut",
+   "istoric": "",
+   "intrebare": "Bună ziua!",
+   "raspuns": "Bună! Sunt Kemi, asistentul pentru documentația tehnică a sistemelor CCTV și de securitate. Mă poți întreba ce specificații are o cameră sau un NVR, cum se instalează ori se configurează un echipament sau ce înseamnă un termen tehnic.",
+   "surse": "",
+   "etapa": "politețe",
+   "ms": 0,
+   "verdict": "corect",
+   "in_prompt": null
+  },
+  {
+   "id": "s05",
+   "set": "comunicare",
+   "tip": "politete",
+   "motiv": "rămas-bun",
+   "istoric": "Ce port de rețea are camera IPC-HF5541E-E?",
+   "intrebare": "mersi, pa",
+   "raspuns": "Cu plăcere! Toate cele bune! Revino oricând ai întrebări despre echipamente.",
+   "surse": "",
+   "etapa": "politețe",
+   "ms": 0,
+   "verdict": "corect",
+   "in_prompt": null
+  },
+  {
+   "id": "s06",
+   "set": "comunicare",
+   "tip": "politete",
+   "motiv": "prin LLM",
+   "istoric": "Ce consum are NVR4208-EI?",
+   "intrebare": "Super, exact ce îmi trebuia",
+   "raspuns": "În regulă. Dacă mai vrei să afli ceva despre NVR4208-EI, întreabă-mă.",
+   "surse": "",
+   "etapa": "politețe",
+   "ms": 0,
+   "verdict": "corect",
+   "in_prompt": null
+  },
+  {
+   "id": "s07",
+   "set": "comunicare",
+   "tip": "politete",
+   "motiv": "prin LLM",
+   "istoric": "Cât cântărește camera IPC-HFW3849T1-AS-PV-PRO?",
+   "intrebare": "Mulțumesc mult, m-ai ajutat enorm",
+   "raspuns": "Cu plăcere! Dacă mai ai întrebări despre IPC-HFW3849T1-AS-PV-PRO, sunt aici.",
+   "surse": "",
+   "etapa": "politețe",
+   "ms": 0,
+   "verdict": "corect",
+   "in_prompt": null
+  },
+  {
+   "id": "s08",
+   "set": "comunicare",
+   "tip": "politete",
+   "motiv": "rămas-bun (găsit în aplicație)",
+   "istoric": "Ce consum are NVR4208-EI?",
+   "intrebare": "momentan nimic. La revedere",
+   "raspuns": "Toate cele bune! Revino oricând ai întrebări despre echipamente.",
+   "surse": "",
+   "etapa": "politețe",
+   "ms": 0,
+   "verdict": "corect",
+   "in_prompt": null
+  },
+  {
+   "id": "e01",
+   "set": "comunicare",
+   "tip": "politete",
+   "motiv": "limbă (engleză, găsit în aplicație)",
+   "istoric": "",
+   "intrebare": "you can speak in english?",
+   "raspuns": "Yes, of course! Ask me in English and I'll answer in English. I can tell you, for example, what specifications a camera or an NVR has, or how to install or configure a device.",
+   "surse": "",
+   "etapa": "politețe",
+   "ms": 0,
+   "verdict": "corect",
+   "in_prompt": null
+  },
+  {
+   "id": "e02",
+   "set": "comunicare",
+   "tip": "politete",
+   "motiv": "cerere vagă (engleză, găsit în aplicație)",
+   "istoric": "",
+   "intrebare": "hi i am insterested about a camera",
+   "raspuns": "Sure! Which model are you interested in, or what would you like to know about it (for example the resolution, the power consumption or how to install it)? I have Dahua datasheets.",
+   "surse": "",
+   "etapa": "cerere vagă",
+   "ms": 0,
+   "verdict": "corect",
+   "in_prompt": null
+  },
+  {
+   "id": "d01",
+   "set": "comunicare",
+   "tip": "da_nu",
+   "motiv": "da",
+   "istoric": "",
+   "intrebare": "Pot conecta 4 camere la NVR4208-EI?",
+   "raspuns": "Da, poți conecta 4 camere la NVR4208-EI: acesta este un înregistrator cu 8 canale [1]. De asemenea, dispozitivul suportă redare simultană pe până la 8 canale și decodare pentru 4 canale la rezoluția de 5 MP sau chiar 8 canale la 1080p atunci când AI-ul este activat [1][2].",
+   "surse": "[1] NVR4208-EI_fisa_tehnica · SMD Plus · Audio and Video | [2] NVR4208-EI_fisa_tehnica · Port | [3] NVR4208-EI_fisa_tehnica · Ordering Information · Panels | [4] NVR4208-EI_fisa_tehnica · Recording Playback · Storage · Alarm | [5] NVR4108HS-EI_fisa_tehnica · Audio and Video",
+   "etapa": "LLM",
+   "ms": 3127,
+   "verdict": "corect",
+   "in_prompt": true
+  },
+  {
+   "id": "d02",
+   "set": "comunicare",
+   "tip": "da_nu",
+   "motiv": "nu",
+   "istoric": "",
+   "intrebare": "Pot conecta 10 camere la NVR4208-EI?",
+   "raspuns": "Nu, nu poți conecta 10 camere la acest NVR deoarece are doar 8 canale disponibile pentru conectare [2].",
+   "surse": "[1] NVR4208-EI_fisa_tehnica · Face Detection · Face Recognition | [2] NVR4208-EI_fisa_tehnica · Ordering Information · Panels | [3] NVR4208-EI_fisa_tehnica · SMD Plus · Audio and Video | [4] NVR4208-EI_fisa_tehnica · System · AI | [5] NVR4208-EI_fisa_tehnica · Recording Playback · Storage · Alarm",
+   "etapa": "LLM",
+   "ms": 1925,
+   "verdict": "parțial sau fără sursă",
+   "in_prompt": true
+  },
+  {
+   "id": "d03",
+   "set": "comunicare",
+   "tip": "da_nu",
+   "motiv": "nu",
+   "istoric": "Câte porturi USB are NVR-ul NVR1104HS-W-S2-CE?",
+   "intrebare": "Pot să conectez 6 camere la el?",
+   "raspuns": "Nu, nu poți conecta 6 camere la acest NVR: documentația specifică că are acces pe 4 canale și suportă redare simultană pe maximum 4 canale [1][2].",
+   "surse": "[1] NVR1104HS-W-S2-CE_fisa_tehnica · Alarm · Port | [2] NVR1104HS-W-S2-CE_fisa_tehnica · Wi-Fi · Recording Playback | [3] NVR1104HS-W-S2-CE_fisa_tehnica · System · Audio and Video | [4] NVR1104HS-W-S2-CE_fisa_tehnica · Panels | [5] NVR1104HS-W-S2-CE_fisa_tehnica · Functions",
+   "etapa": "LLM",
+   "ms": 2206,
+   "verdict": "parțial sau fără sursă",
+   "in_prompt": true
+  },
+  {
+   "id": "m01",
+   "set": "comunicare",
+   "tip": "fara_raspuns",
+   "motiv": "altă marcă",
+   "istoric": "",
+   "intrebare": "Ai fișe tehnice pentru camerele Axis?",
+   "raspuns": "Nu am documentația pentru echipamente Axis: documentele mele conțin doar fișe tehnice Dahua.",
+   "surse": "",
+   "etapa": "altă marcă",
+   "ms": 0,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "m02",
+   "set": "comunicare",
+   "tip": "fara_raspuns",
+   "motiv": "altă marcă",
+   "istoric": "",
+   "intrebare": "Câte canale are un NVR Hikvision cu 8 porturi PoE?",
+   "raspuns": "Nu am documentația pentru echipamente Hikvision: documentele mele conțin doar fișe tehnice Dahua.",
+   "surse": "",
+   "etapa": "altă marcă",
+   "ms": 0,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  },
+  {
+   "id": "m03",
+   "set": "comunicare",
+   "tip": "fara_raspuns",
+   "motiv": "altă marcă",
+   "istoric": "",
+   "intrebare": "Ce switch-uri Ubiquiti recomanzi pentru camere?",
+   "raspuns": "Nu am documentația pentru echipamente Ubiquiti: documentele mele conțin doar fișe tehnice Dahua.",
+   "surse": "",
+   "etapa": "altă marcă",
+   "ms": 0,
+   "verdict": "refuz corect",
+   "in_prompt": null
+  }
+ ]
+}

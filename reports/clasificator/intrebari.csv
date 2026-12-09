@@ -1,0 +1,1744 @@
+id,tip,variantă,model,text,categorie,prezis,corect
+q001,rand,întrebarea întreagă,cea mai frecventă clasă,Ce port de rețea are camera IPC-HF5541E-E?,camere,camere,True
+q002,rand,întrebarea întreagă,cea mai frecventă clasă,Ce opțiuni de stocare are camera IPC-PDW3849-A180-E2-AS-PV-BLACK?,camere,camere,True
+q003,rand,întrebarea întreagă,cea mai frecventă clasă,Ce tip de obiectiv are camera IPC-HFW2649TL-S-LED-PRO?,camere,camere,True
+q004,rand,întrebarea întreagă,cea mai frecventă clasă,Ce rază de iluminare IR are camera IPC-HFW2849S-S-IL?,camere,camere,True
+q005,rand,întrebarea întreagă,cea mai frecventă clasă,Din ce material e carcasa camerei IPC-HFW1639TC-A-IL?,camere,camere,True
+q006,rand,întrebarea întreagă,cea mai frecventă clasă,În ce interval de temperatură funcționează camera IPC-PDW2849-A180-E2-S-PV?,camere,camere,True
+q007,rand,întrebarea întreagă,cea mai frecventă clasă,Ce WDR are camera IPC-HDBW3649E-AS-IL-black?,camere,camere,True
+q008,rand,întrebarea întreagă,cea mai frecventă clasă,Ce distanță focală are obiectivul camerei IPC-HUM4231S-L4?,camere,camere,True
+q009,rand,întrebarea întreagă,cea mai frecventă clasă,Ce grad de protecție are camera IPC-HFW5541T-ASE?,camere,camere,True
+q010,rand,întrebarea întreagă,cea mai frecventă clasă,Cât cântărește camera IPC-HFW3849T1-AS-PV-PRO?,camere,camere,True
+q011,rand,întrebarea întreagă,cea mai frecventă clasă,La ce iluminare minimă poate filma camera IPC-HDW3849QM-S-IL?,camere,camere,True
+q012,rand,întrebarea întreagă,cea mai frecventă clasă,Ce senzor de imagine folosește camera IPC-PFW83242-A180-S2?,camere,camere,True
+q013,rand,întrebarea întreagă,cea mai frecventă clasă,Ce unghi de vizualizare are camera IPC-HFW2449TL-S-LED-PRO?,camere,camere,True
+q014,rand,întrebarea întreagă,cea mai frecventă clasă,Camera IPC-T1E40-A are microfon încorporat?,camere,camere,True
+q015,rand,întrebarea întreagă,cea mai frecventă clasă,Care este rezoluția maximă a camerei IPC-HDW1439V-A-IL?,camere,camere,True
+q016,rand,întrebarea întreagă,cea mai frecventă clasă,Cât consumă camera IPC-HUM8441-L3?,camere,camere,True
+q017,rand,întrebarea întreagă,cea mai frecventă clasă,Cum se alimentează NVR-ul NVR4108HS-4KS3?,nvr,camere,False
+q018,rand,întrebarea întreagă,cea mai frecventă clasă,Ce capacitate de decodare are NVR-ul NVR5208-EI2?,nvr,camere,False
+q019,rand,întrebarea întreagă,cea mai frecventă clasă,Ce lățime de bandă are NVR-ul NVR5464-EI?,nvr,camere,False
+q020,rand,întrebarea întreagă,cea mai frecventă clasă,Câte camere pot fi conectate la NVR-ul NVR4216-16P-4KS3?,nvr,camere,False
+q021,rand,întrebarea întreagă,cea mai frecventă clasă,Ce rezoluții de cameră acceptă NVR-ul NVR4108/4116HS-8P-4KS2?,nvr,camere,False
+q022,rand,întrebarea întreagă,cea mai frecventă clasă,Ce dimensiuni are NVR-ul NVR5464-EI2?,nvr,camere,False
+q023,rand,întrebarea întreagă,cea mai frecventă clasă,Ce ieșiri video are NVR-ul NVR2104HS-P-4KS3?,nvr,camere,False
+q024,rand,întrebarea întreagă,cea mai frecventă clasă,Câte hard diskuri suportă NVR-ul NVR2104-S3?,nvr,camere,False
+q025,rand,întrebarea întreagă,cea mai frecventă clasă,Cât consumă NVR-ul NVR5864-EI?,nvr,camere,False
+q026,rand,întrebarea întreagă,cea mai frecventă clasă,Câte porturi USB are NVR-ul NVR1104HS-W-S2-CE?,nvr,camere,False
+q027,rand,întrebarea întreagă,cea mai frecventă clasă,Câte intrări de alarmă are NVR-ul NVR5232-EI?,nvr,camere,False
+q028,rand,întrebarea întreagă,cea mai frecventă clasă,Ce putere PoE oferă switch-ul PFS3005-4GT-36?,switch,camere,False
+q029,rand,întrebarea întreagă,cea mai frecventă clasă,Ce standarde PoE suportă switch-ul CS4218-16ET-240?,switch,camere,False
+q030,rand,întrebarea întreagă,cea mai frecventă clasă,Switch-ul CS4010-8GT-110 este de nivel 2 sau de nivel 3?,switch,camere,False
+q031,rand,întrebarea întreagă,cea mai frecventă clasă,Ce rată de transfer a pachetelor are switch-ul S3226-24ET-240?,switch,camere,False
+q032,rand,întrebarea întreagă,cea mai frecventă clasă,Cât consumă switch-ul LR2110-8ET-120?,switch,camere,False
+q033,rand,întrebarea întreagă,cea mai frecventă clasă,Câte adrese MAC poate memora switch-ul CHS4110-8ET-90-F?,switch,camere,False
+q034,rand,întrebarea întreagă,cea mai frecventă clasă,La ce temperaturi funcționează switch-ul HS4412-8ET-120?,switch,camere,False
+q035,rand,întrebarea întreagă,cea mai frecventă clasă,Ce capacitate de comutare are switch-ul PFS4210-8GT-DP?,switch,camere,False
+q036,rand,întrebarea întreagă,cea mai frecventă clasă,Ce alimentare folosește switch-ul PFS3010-8GT-65?,switch,camere,False
+q037,rand,întrebarea întreagă,cea mai frecventă clasă,VTH5113H-W are Wi-Fi?,interfoane,camere,False
+q038,rand,întrebarea întreagă,cea mai frecventă clasă,Ce card de memorie acceptă VDKP01-WG?,interfoane,camere,False
+q039,rand,întrebarea întreagă,cea mai frecventă clasă,Ce port de rețea are VTO2101E-P?,interfoane,camere,False
+q040,rand,întrebarea întreagă,cea mai frecventă clasă,Cât consumă VTH5321GB-W?,interfoane,camere,False
+q041,rand,întrebarea întreagă,cea mai frecventă clasă,La ce temperaturi funcționează VTO2003F?,interfoane,camere,False
+q042,rand,întrebarea întreagă,cea mai frecventă clasă,Ce ecran are KTA02M?,interfoane,camere,False
+q043,rand,întrebarea întreagă,cea mai frecventă clasă,Ce grad de protecție are KTX03?,interfoane,camere,False
+q044,rand,întrebarea întreagă,cea mai frecventă clasă,Ce cameră are interfonul KTP03?,interfoane,camere,False
+q045,grupa,întrebarea întreagă,cea mai frecventă clasă,Ce porturi are camera IPC-HFW3441T-AS-P?,camere,camere,True
+q046,grupa,întrebarea întreagă,cea mai frecventă clasă,Ce funcții inteligente are camera IPC-HFW3649T1-AS-PV-PRO?,camere,camere,True
+q047,grupa,întrebarea întreagă,cea mai frecventă clasă,În ce condiții de mediu poate fi folosită camera IPC-HFW2549S-S-IL?,camere,camere,True
+q048,grupa,întrebarea întreagă,cea mai frecventă clasă,Ce caracteristici are obiectivul camerei IPC-HFW3849T1-AS-PV?,camere,camere,True
+q049,grupa,întrebarea întreagă,cea mai frecventă clasă,Ce porturi are NVR-ul NVR2116HS-S3?,nvr,camere,False
+q050,grupa,întrebarea întreagă,cea mai frecventă clasă,Ce funcții AI are NVR-ul NVR4208-EI?,nvr,camere,False
+q051,grupa,întrebarea întreagă,cea mai frecventă clasă,Ce tipuri de alarme are NVR-ul NVR5224-24P-4KS2?,nvr,camere,False
+q052,grupa,întrebarea întreagă,cea mai frecventă clasă,Ce porturi și ce alimentare are switch-ul AS5500-24GT4XF?,switch,camere,False
+q053,grupa,întrebarea întreagă,cea mai frecventă clasă,Ce performanțe de comutare are switch-ul PFS4218-16GT2GF-240?,switch,camere,False
+q054,grupa,întrebarea întreagă,cea mai frecventă clasă,Ce dimensiuni și ce greutate are switch-ul S3218-16ET-135?,switch,camere,False
+q055,grupa,întrebarea întreagă,cea mai frecventă clasă,Ce porturi are VTO6521H?,interfoane,camere,False
+q056,grupa,întrebarea întreagă,cea mai frecventă clasă,"Ce date generale (alimentare, mediu) are VTH2621G-WP?",interfoane,camere,False
+q065,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,Ce rază IR are camera Dahua DH-SD49425XB-HNR?,camere,camere,True
+q066,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,Ce senzor are camera IPC-HFW1839TC-A-IL?,camere,camere,True
+q067,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,Câte canale are NVR-ul DHI-NVR4416-16P-EI?,nvr,camere,False
+q068,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,Câte porturi PoE are switch-ul DH-PFS3009-8ET1GT-96?,switch,camere,False
+q069,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,Ce ecran are monitorul VTH5422HW-W?,interfoane,camere,False
+q070,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,Ce distanță focală are camera IPC-HDBW3441R-ZS-S2?,camere,camere,True
+q071,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,Cât costă camera IPC-HFW2549S-S-IL?,camere,camere,True
+q072,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,Ce garanție are NVR-ul NVR4208-EI?,nvr,camere,False
+q073,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,În ce țară este fabricat switch-ul CS4220-16GT-240?,switch,camere,False
+q074,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,Când a fost lansată camera IPC-HFW3849T1-ZAS-PV-S5?,camere,camere,True
+q075,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,Care este cea mai nouă versiune de firmware pentru NVR5216-EI?,nvr,camere,False
+q076,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,Cât costă kitul de interfon DHI-KTD04?,interfoane,camere,False
+q077,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,Ce rezoluție are camera Hikvision DS-2CD2143G2-I?,camere,camere,True
+q078,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,Câte canale are NVR-ul Uniview NVR302-16S?,nvr,camere,False
+q079,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,Ce rază IR are camera Axis P3245-V?,camere,camere,True
+q083,procedura,întrebarea întreagă,cea mai frecventă clasă,Cum mă conectez prima dată la interfața switch-ului PFS4018-16P-250?,switch,camere,False
+q084,procedura,întrebarea întreagă,cea mai frecventă clasă,Am uitat parola la switch-ul PFS4228-24P-370. Cum o pot reseta?,switch,camere,False
+q085,procedura,întrebarea întreagă,cea mai frecventă clasă,Cum pot vedea pe telefon camerele conectate la NVR-ul NVR4104-P-XXI?,nvr,camere,False
+q086,procedura,întrebarea întreagă,cea mai frecventă clasă,Cum pot adăuga în NVR-ul NVR5208-XI camere de la alți producători?,nvr,camere,False
+q087,procedura,întrebarea întreagă,cea mai frecventă clasă,Cum se poate monta camera IPC-EBW5641-AS?,camere,camere,True
+q088,procedura,întrebarea întreagă,cea mai frecventă clasă,Cum resetez camera ITC413-PW4D-IZ1?,camere,camere,True
+q089,procedura,întrebarea întreagă,cea mai frecventă clasă,Cum se deschide ușa cu kitul de interfon DHI-KTD04?,interfoane,camere,False
+q090,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,Am uitat parola la NVR / XVR / HCVR. Ce pot face?,nvr,camere,False
+q091,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,Cum resetez parola de administrator la NVR-ul NVR4208-EI?,nvr,camere,False
+q092,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,Ce fac dacă NVR-ul NVR5216-EI nu mai pornește?,nvr,camere,False
+q093,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,De ce camera IPC-HDW3842EM-S nu mai apare în rețea?,camere,camere,True
+q094,fara_raspuns,întrebarea întreagă,cea mai frecventă clasă,Cum schimb parola camerei IPC-HFW2449TL-S-LED-PRO?,camere,camere,True
+q001,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce port de rețea are camera IPC-HF5541E-E?,camere,nvr,False
+q002,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce opțiuni de stocare are camera IPC-PDW3849-A180-E2-AS-PV-BLACK?,camere,camere,True
+q003,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce tip de obiectiv are camera IPC-HFW2649TL-S-LED-PRO?,camere,camere,True
+q004,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce rază de iluminare IR are camera IPC-HFW2849S-S-IL?,camere,camere,True
+q005,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Din ce material e carcasa camerei IPC-HFW1639TC-A-IL?,camere,camere,True
+q006,rand,întrebarea întreagă,TF-IDF + Naive Bayes,În ce interval de temperatură funcționează camera IPC-PDW2849-A180-E2-S-PV?,camere,camere,True
+q007,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce WDR are camera IPC-HDBW3649E-AS-IL-black?,camere,camere,True
+q008,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce distanță focală are obiectivul camerei IPC-HUM4231S-L4?,camere,camere,True
+q009,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce grad de protecție are camera IPC-HFW5541T-ASE?,camere,camere,True
+q010,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Cât cântărește camera IPC-HFW3849T1-AS-PV-PRO?,camere,camere,True
+q011,rand,întrebarea întreagă,TF-IDF + Naive Bayes,La ce iluminare minimă poate filma camera IPC-HDW3849QM-S-IL?,camere,camere,True
+q012,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce senzor de imagine folosește camera IPC-PFW83242-A180-S2?,camere,camere,True
+q013,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce unghi de vizualizare are camera IPC-HFW2449TL-S-LED-PRO?,camere,camere,True
+q014,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Camera IPC-T1E40-A are microfon încorporat?,camere,camere,True
+q015,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Care este rezoluția maximă a camerei IPC-HDW1439V-A-IL?,camere,camere,True
+q016,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Cât consumă camera IPC-HUM8441-L3?,camere,camere,True
+q017,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Cum se alimentează NVR-ul NVR4108HS-4KS3?,nvr,nvr,True
+q018,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce capacitate de decodare are NVR-ul NVR5208-EI2?,nvr,nvr,True
+q019,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce lățime de bandă are NVR-ul NVR5464-EI?,nvr,nvr,True
+q020,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Câte camere pot fi conectate la NVR-ul NVR4216-16P-4KS3?,nvr,nvr,True
+q021,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce rezoluții de cameră acceptă NVR-ul NVR4108/4116HS-8P-4KS2?,nvr,nvr,True
+q022,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce dimensiuni are NVR-ul NVR5464-EI2?,nvr,nvr,True
+q023,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce ieșiri video are NVR-ul NVR2104HS-P-4KS3?,nvr,nvr,True
+q024,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Câte hard diskuri suportă NVR-ul NVR2104-S3?,nvr,camere,False
+q025,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Cât consumă NVR-ul NVR5864-EI?,nvr,nvr,True
+q026,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Câte porturi USB are NVR-ul NVR1104HS-W-S2-CE?,nvr,nvr,True
+q027,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Câte intrări de alarmă are NVR-ul NVR5232-EI?,nvr,nvr,True
+q028,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce putere PoE oferă switch-ul PFS3005-4GT-36?,switch,switch,True
+q029,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce standarde PoE suportă switch-ul CS4218-16ET-240?,switch,camere,False
+q030,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Switch-ul CS4010-8GT-110 este de nivel 2 sau de nivel 3?,switch,switch,True
+q031,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce rată de transfer a pachetelor are switch-ul S3226-24ET-240?,switch,camere,False
+q032,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Cât consumă switch-ul LR2110-8ET-120?,switch,switch,True
+q033,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Câte adrese MAC poate memora switch-ul CHS4110-8ET-90-F?,switch,switch,True
+q034,rand,întrebarea întreagă,TF-IDF + Naive Bayes,La ce temperaturi funcționează switch-ul HS4412-8ET-120?,switch,switch,True
+q035,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce capacitate de comutare are switch-ul PFS4210-8GT-DP?,switch,nvr,False
+q036,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce alimentare folosește switch-ul PFS3010-8GT-65?,switch,switch,True
+q037,rand,întrebarea întreagă,TF-IDF + Naive Bayes,VTH5113H-W are Wi-Fi?,interfoane,interfoane,True
+q038,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce card de memorie acceptă VDKP01-WG?,interfoane,camere,False
+q039,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce port de rețea are VTO2101E-P?,interfoane,nvr,False
+q040,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Cât consumă VTH5321GB-W?,interfoane,camere,False
+q041,rand,întrebarea întreagă,TF-IDF + Naive Bayes,La ce temperaturi funcționează VTO2003F?,interfoane,nvr,False
+q042,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce ecran are KTA02M?,interfoane,camere,False
+q043,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce grad de protecție are KTX03?,interfoane,nvr,False
+q044,rand,întrebarea întreagă,TF-IDF + Naive Bayes,Ce cameră are interfonul KTP03?,interfoane,camere,False
+q045,grupa,întrebarea întreagă,TF-IDF + Naive Bayes,Ce porturi are camera IPC-HFW3441T-AS-P?,camere,camere,True
+q046,grupa,întrebarea întreagă,TF-IDF + Naive Bayes,Ce funcții inteligente are camera IPC-HFW3649T1-AS-PV-PRO?,camere,camere,True
+q047,grupa,întrebarea întreagă,TF-IDF + Naive Bayes,În ce condiții de mediu poate fi folosită camera IPC-HFW2549S-S-IL?,camere,camere,True
+q048,grupa,întrebarea întreagă,TF-IDF + Naive Bayes,Ce caracteristici are obiectivul camerei IPC-HFW3849T1-AS-PV?,camere,camere,True
+q049,grupa,întrebarea întreagă,TF-IDF + Naive Bayes,Ce porturi are NVR-ul NVR2116HS-S3?,nvr,nvr,True
+q050,grupa,întrebarea întreagă,TF-IDF + Naive Bayes,Ce funcții AI are NVR-ul NVR4208-EI?,nvr,nvr,True
+q051,grupa,întrebarea întreagă,TF-IDF + Naive Bayes,Ce tipuri de alarme are NVR-ul NVR5224-24P-4KS2?,nvr,nvr,True
+q052,grupa,întrebarea întreagă,TF-IDF + Naive Bayes,Ce porturi și ce alimentare are switch-ul AS5500-24GT4XF?,switch,nvr,False
+q053,grupa,întrebarea întreagă,TF-IDF + Naive Bayes,Ce performanțe de comutare are switch-ul PFS4218-16GT2GF-240?,switch,camere,False
+q054,grupa,întrebarea întreagă,TF-IDF + Naive Bayes,Ce dimensiuni și ce greutate are switch-ul S3218-16ET-135?,switch,nvr,False
+q055,grupa,întrebarea întreagă,TF-IDF + Naive Bayes,Ce porturi are VTO6521H?,interfoane,nvr,False
+q056,grupa,întrebarea întreagă,TF-IDF + Naive Bayes,"Ce date generale (alimentare, mediu) are VTH2621G-WP?",interfoane,interfoane,True
+q065,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,Ce rază IR are camera Dahua DH-SD49425XB-HNR?,camere,camere,True
+q066,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,Ce senzor are camera IPC-HFW1839TC-A-IL?,camere,camere,True
+q067,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,Câte canale are NVR-ul DHI-NVR4416-16P-EI?,nvr,nvr,True
+q068,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,Câte porturi PoE are switch-ul DH-PFS3009-8ET1GT-96?,switch,camere,False
+q069,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,Ce ecran are monitorul VTH5422HW-W?,interfoane,camere,False
+q070,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,Ce distanță focală are camera IPC-HDBW3441R-ZS-S2?,camere,camere,True
+q071,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,Cât costă camera IPC-HFW2549S-S-IL?,camere,camere,True
+q072,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,Ce garanție are NVR-ul NVR4208-EI?,nvr,nvr,True
+q073,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,În ce țară este fabricat switch-ul CS4220-16GT-240?,switch,camere,False
+q074,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,Când a fost lansată camera IPC-HFW3849T1-ZAS-PV-S5?,camere,camere,True
+q075,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,Care este cea mai nouă versiune de firmware pentru NVR5216-EI?,nvr,nvr,True
+q076,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,Cât costă kitul de interfon DHI-KTD04?,interfoane,nvr,False
+q077,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,Ce rezoluție are camera Hikvision DS-2CD2143G2-I?,camere,camere,True
+q078,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,Câte canale are NVR-ul Uniview NVR302-16S?,nvr,nvr,True
+q079,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,Ce rază IR are camera Axis P3245-V?,camere,camere,True
+q083,procedura,întrebarea întreagă,TF-IDF + Naive Bayes,Cum mă conectez prima dată la interfața switch-ului PFS4018-16P-250?,switch,switch,True
+q084,procedura,întrebarea întreagă,TF-IDF + Naive Bayes,Am uitat parola la switch-ul PFS4228-24P-370. Cum o pot reseta?,switch,switch,True
+q085,procedura,întrebarea întreagă,TF-IDF + Naive Bayes,Cum pot vedea pe telefon camerele conectate la NVR-ul NVR4104-P-XXI?,nvr,nvr,True
+q086,procedura,întrebarea întreagă,TF-IDF + Naive Bayes,Cum pot adăuga în NVR-ul NVR5208-XI camere de la alți producători?,nvr,nvr,True
+q087,procedura,întrebarea întreagă,TF-IDF + Naive Bayes,Cum se poate monta camera IPC-EBW5641-AS?,camere,camere,True
+q088,procedura,întrebarea întreagă,TF-IDF + Naive Bayes,Cum resetez camera ITC413-PW4D-IZ1?,camere,camere,True
+q089,procedura,întrebarea întreagă,TF-IDF + Naive Bayes,Cum se deschide ușa cu kitul de interfon DHI-KTD04?,interfoane,nvr,False
+q090,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,Am uitat parola la NVR / XVR / HCVR. Ce pot face?,nvr,nvr,True
+q091,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,Cum resetez parola de administrator la NVR-ul NVR4208-EI?,nvr,nvr,True
+q092,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,Ce fac dacă NVR-ul NVR5216-EI nu mai pornește?,nvr,nvr,True
+q093,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,De ce camera IPC-HDW3842EM-S nu mai apare în rețea?,camere,nvr,False
+q094,fara_raspuns,întrebarea întreagă,TF-IDF + Naive Bayes,Cum schimb parola camerei IPC-HFW2449TL-S-LED-PRO?,camere,camere,True
+q001,rand,întrebarea întreagă,TF-IDF + LogReg,Ce port de rețea are camera IPC-HF5541E-E?,camere,camere,True
+q002,rand,întrebarea întreagă,TF-IDF + LogReg,Ce opțiuni de stocare are camera IPC-PDW3849-A180-E2-AS-PV-BLACK?,camere,camere,True
+q003,rand,întrebarea întreagă,TF-IDF + LogReg,Ce tip de obiectiv are camera IPC-HFW2649TL-S-LED-PRO?,camere,camere,True
+q004,rand,întrebarea întreagă,TF-IDF + LogReg,Ce rază de iluminare IR are camera IPC-HFW2849S-S-IL?,camere,camere,True
+q005,rand,întrebarea întreagă,TF-IDF + LogReg,Din ce material e carcasa camerei IPC-HFW1639TC-A-IL?,camere,camere,True
+q006,rand,întrebarea întreagă,TF-IDF + LogReg,În ce interval de temperatură funcționează camera IPC-PDW2849-A180-E2-S-PV?,camere,camere,True
+q007,rand,întrebarea întreagă,TF-IDF + LogReg,Ce WDR are camera IPC-HDBW3649E-AS-IL-black?,camere,camere,True
+q008,rand,întrebarea întreagă,TF-IDF + LogReg,Ce distanță focală are obiectivul camerei IPC-HUM4231S-L4?,camere,camere,True
+q009,rand,întrebarea întreagă,TF-IDF + LogReg,Ce grad de protecție are camera IPC-HFW5541T-ASE?,camere,camere,True
+q010,rand,întrebarea întreagă,TF-IDF + LogReg,Cât cântărește camera IPC-HFW3849T1-AS-PV-PRO?,camere,camere,True
+q011,rand,întrebarea întreagă,TF-IDF + LogReg,La ce iluminare minimă poate filma camera IPC-HDW3849QM-S-IL?,camere,camere,True
+q012,rand,întrebarea întreagă,TF-IDF + LogReg,Ce senzor de imagine folosește camera IPC-PFW83242-A180-S2?,camere,camere,True
+q013,rand,întrebarea întreagă,TF-IDF + LogReg,Ce unghi de vizualizare are camera IPC-HFW2449TL-S-LED-PRO?,camere,camere,True
+q014,rand,întrebarea întreagă,TF-IDF + LogReg,Camera IPC-T1E40-A are microfon încorporat?,camere,camere,True
+q015,rand,întrebarea întreagă,TF-IDF + LogReg,Care este rezoluția maximă a camerei IPC-HDW1439V-A-IL?,camere,camere,True
+q016,rand,întrebarea întreagă,TF-IDF + LogReg,Cât consumă camera IPC-HUM8441-L3?,camere,camere,True
+q017,rand,întrebarea întreagă,TF-IDF + LogReg,Cum se alimentează NVR-ul NVR4108HS-4KS3?,nvr,nvr,True
+q018,rand,întrebarea întreagă,TF-IDF + LogReg,Ce capacitate de decodare are NVR-ul NVR5208-EI2?,nvr,nvr,True
+q019,rand,întrebarea întreagă,TF-IDF + LogReg,Ce lățime de bandă are NVR-ul NVR5464-EI?,nvr,nvr,True
+q020,rand,întrebarea întreagă,TF-IDF + LogReg,Câte camere pot fi conectate la NVR-ul NVR4216-16P-4KS3?,nvr,nvr,True
+q021,rand,întrebarea întreagă,TF-IDF + LogReg,Ce rezoluții de cameră acceptă NVR-ul NVR4108/4116HS-8P-4KS2?,nvr,nvr,True
+q022,rand,întrebarea întreagă,TF-IDF + LogReg,Ce dimensiuni are NVR-ul NVR5464-EI2?,nvr,camere,False
+q023,rand,întrebarea întreagă,TF-IDF + LogReg,Ce ieșiri video are NVR-ul NVR2104HS-P-4KS3?,nvr,nvr,True
+q024,rand,întrebarea întreagă,TF-IDF + LogReg,Câte hard diskuri suportă NVR-ul NVR2104-S3?,nvr,camere,False
+q025,rand,întrebarea întreagă,TF-IDF + LogReg,Cât consumă NVR-ul NVR5864-EI?,nvr,nvr,True
+q026,rand,întrebarea întreagă,TF-IDF + LogReg,Câte porturi USB are NVR-ul NVR1104HS-W-S2-CE?,nvr,nvr,True
+q027,rand,întrebarea întreagă,TF-IDF + LogReg,Câte intrări de alarmă are NVR-ul NVR5232-EI?,nvr,nvr,True
+q028,rand,întrebarea întreagă,TF-IDF + LogReg,Ce putere PoE oferă switch-ul PFS3005-4GT-36?,switch,switch,True
+q029,rand,întrebarea întreagă,TF-IDF + LogReg,Ce standarde PoE suportă switch-ul CS4218-16ET-240?,switch,switch,True
+q030,rand,întrebarea întreagă,TF-IDF + LogReg,Switch-ul CS4010-8GT-110 este de nivel 2 sau de nivel 3?,switch,switch,True
+q031,rand,întrebarea întreagă,TF-IDF + LogReg,Ce rată de transfer a pachetelor are switch-ul S3226-24ET-240?,switch,camere,False
+q032,rand,întrebarea întreagă,TF-IDF + LogReg,Cât consumă switch-ul LR2110-8ET-120?,switch,camere,False
+q033,rand,întrebarea întreagă,TF-IDF + LogReg,Câte adrese MAC poate memora switch-ul CHS4110-8ET-90-F?,switch,switch,True
+q034,rand,întrebarea întreagă,TF-IDF + LogReg,La ce temperaturi funcționează switch-ul HS4412-8ET-120?,switch,camere,False
+q035,rand,întrebarea întreagă,TF-IDF + LogReg,Ce capacitate de comutare are switch-ul PFS4210-8GT-DP?,switch,camere,False
+q036,rand,întrebarea întreagă,TF-IDF + LogReg,Ce alimentare folosește switch-ul PFS3010-8GT-65?,switch,switch,True
+q037,rand,întrebarea întreagă,TF-IDF + LogReg,VTH5113H-W are Wi-Fi?,interfoane,interfoane,True
+q038,rand,întrebarea întreagă,TF-IDF + LogReg,Ce card de memorie acceptă VDKP01-WG?,interfoane,camere,False
+q039,rand,întrebarea întreagă,TF-IDF + LogReg,Ce port de rețea are VTO2101E-P?,interfoane,nvr,False
+q040,rand,întrebarea întreagă,TF-IDF + LogReg,Cât consumă VTH5321GB-W?,interfoane,camere,False
+q041,rand,întrebarea întreagă,TF-IDF + LogReg,La ce temperaturi funcționează VTO2003F?,interfoane,camere,False
+q042,rand,întrebarea întreagă,TF-IDF + LogReg,Ce ecran are KTA02M?,interfoane,camere,False
+q043,rand,întrebarea întreagă,TF-IDF + LogReg,Ce grad de protecție are KTX03?,interfoane,camere,False
+q044,rand,întrebarea întreagă,TF-IDF + LogReg,Ce cameră are interfonul KTP03?,interfoane,camere,False
+q045,grupa,întrebarea întreagă,TF-IDF + LogReg,Ce porturi are camera IPC-HFW3441T-AS-P?,camere,camere,True
+q046,grupa,întrebarea întreagă,TF-IDF + LogReg,Ce funcții inteligente are camera IPC-HFW3649T1-AS-PV-PRO?,camere,camere,True
+q047,grupa,întrebarea întreagă,TF-IDF + LogReg,În ce condiții de mediu poate fi folosită camera IPC-HFW2549S-S-IL?,camere,camere,True
+q048,grupa,întrebarea întreagă,TF-IDF + LogReg,Ce caracteristici are obiectivul camerei IPC-HFW3849T1-AS-PV?,camere,camere,True
+q049,grupa,întrebarea întreagă,TF-IDF + LogReg,Ce porturi are NVR-ul NVR2116HS-S3?,nvr,camere,False
+q050,grupa,întrebarea întreagă,TF-IDF + LogReg,Ce funcții AI are NVR-ul NVR4208-EI?,nvr,nvr,True
+q051,grupa,întrebarea întreagă,TF-IDF + LogReg,Ce tipuri de alarme are NVR-ul NVR5224-24P-4KS2?,nvr,nvr,True
+q052,grupa,întrebarea întreagă,TF-IDF + LogReg,Ce porturi și ce alimentare are switch-ul AS5500-24GT4XF?,switch,camere,False
+q053,grupa,întrebarea întreagă,TF-IDF + LogReg,Ce performanțe de comutare are switch-ul PFS4218-16GT2GF-240?,switch,camere,False
+q054,grupa,întrebarea întreagă,TF-IDF + LogReg,Ce dimensiuni și ce greutate are switch-ul S3218-16ET-135?,switch,camere,False
+q055,grupa,întrebarea întreagă,TF-IDF + LogReg,Ce porturi are VTO6521H?,interfoane,camere,False
+q056,grupa,întrebarea întreagă,TF-IDF + LogReg,"Ce date generale (alimentare, mediu) are VTH2621G-WP?",interfoane,camere,False
+q065,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,Ce rază IR are camera Dahua DH-SD49425XB-HNR?,camere,camere,True
+q066,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,Ce senzor are camera IPC-HFW1839TC-A-IL?,camere,camere,True
+q067,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,Câte canale are NVR-ul DHI-NVR4416-16P-EI?,nvr,nvr,True
+q068,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,Câte porturi PoE are switch-ul DH-PFS3009-8ET1GT-96?,switch,switch,True
+q069,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,Ce ecran are monitorul VTH5422HW-W?,interfoane,camere,False
+q070,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,Ce distanță focală are camera IPC-HDBW3441R-ZS-S2?,camere,camere,True
+q071,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,Cât costă camera IPC-HFW2549S-S-IL?,camere,camere,True
+q072,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,Ce garanție are NVR-ul NVR4208-EI?,nvr,camere,False
+q073,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,În ce țară este fabricat switch-ul CS4220-16GT-240?,switch,camere,False
+q074,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,Când a fost lansată camera IPC-HFW3849T1-ZAS-PV-S5?,camere,camere,True
+q075,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,Care este cea mai nouă versiune de firmware pentru NVR5216-EI?,nvr,camere,False
+q076,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,Cât costă kitul de interfon DHI-KTD04?,interfoane,nvr,False
+q077,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,Ce rezoluție are camera Hikvision DS-2CD2143G2-I?,camere,camere,True
+q078,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,Câte canale are NVR-ul Uniview NVR302-16S?,nvr,nvr,True
+q079,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,Ce rază IR are camera Axis P3245-V?,camere,camere,True
+q083,procedura,întrebarea întreagă,TF-IDF + LogReg,Cum mă conectez prima dată la interfața switch-ului PFS4018-16P-250?,switch,switch,True
+q084,procedura,întrebarea întreagă,TF-IDF + LogReg,Am uitat parola la switch-ul PFS4228-24P-370. Cum o pot reseta?,switch,switch,True
+q085,procedura,întrebarea întreagă,TF-IDF + LogReg,Cum pot vedea pe telefon camerele conectate la NVR-ul NVR4104-P-XXI?,nvr,nvr,True
+q086,procedura,întrebarea întreagă,TF-IDF + LogReg,Cum pot adăuga în NVR-ul NVR5208-XI camere de la alți producători?,nvr,nvr,True
+q087,procedura,întrebarea întreagă,TF-IDF + LogReg,Cum se poate monta camera IPC-EBW5641-AS?,camere,camere,True
+q088,procedura,întrebarea întreagă,TF-IDF + LogReg,Cum resetez camera ITC413-PW4D-IZ1?,camere,camere,True
+q089,procedura,întrebarea întreagă,TF-IDF + LogReg,Cum se deschide ușa cu kitul de interfon DHI-KTD04?,interfoane,nvr,False
+q090,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,Am uitat parola la NVR / XVR / HCVR. Ce pot face?,nvr,nvr,True
+q091,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,Cum resetez parola de administrator la NVR-ul NVR4208-EI?,nvr,nvr,True
+q092,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,Ce fac dacă NVR-ul NVR5216-EI nu mai pornește?,nvr,camere,False
+q093,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,De ce camera IPC-HDW3842EM-S nu mai apare în rețea?,camere,camere,True
+q094,fara_raspuns,întrebarea întreagă,TF-IDF + LogReg,Cum schimb parola camerei IPC-HFW2449TL-S-LED-PRO?,camere,camere,True
+q001,rand,întrebarea întreagă,TF-IDF + SVM,Ce port de rețea are camera IPC-HF5541E-E?,camere,camere,True
+q002,rand,întrebarea întreagă,TF-IDF + SVM,Ce opțiuni de stocare are camera IPC-PDW3849-A180-E2-AS-PV-BLACK?,camere,camere,True
+q003,rand,întrebarea întreagă,TF-IDF + SVM,Ce tip de obiectiv are camera IPC-HFW2649TL-S-LED-PRO?,camere,camere,True
+q004,rand,întrebarea întreagă,TF-IDF + SVM,Ce rază de iluminare IR are camera IPC-HFW2849S-S-IL?,camere,camere,True
+q005,rand,întrebarea întreagă,TF-IDF + SVM,Din ce material e carcasa camerei IPC-HFW1639TC-A-IL?,camere,camere,True
+q006,rand,întrebarea întreagă,TF-IDF + SVM,În ce interval de temperatură funcționează camera IPC-PDW2849-A180-E2-S-PV?,camere,camere,True
+q007,rand,întrebarea întreagă,TF-IDF + SVM,Ce WDR are camera IPC-HDBW3649E-AS-IL-black?,camere,camere,True
+q008,rand,întrebarea întreagă,TF-IDF + SVM,Ce distanță focală are obiectivul camerei IPC-HUM4231S-L4?,camere,camere,True
+q009,rand,întrebarea întreagă,TF-IDF + SVM,Ce grad de protecție are camera IPC-HFW5541T-ASE?,camere,camere,True
+q010,rand,întrebarea întreagă,TF-IDF + SVM,Cât cântărește camera IPC-HFW3849T1-AS-PV-PRO?,camere,camere,True
+q011,rand,întrebarea întreagă,TF-IDF + SVM,La ce iluminare minimă poate filma camera IPC-HDW3849QM-S-IL?,camere,camere,True
+q012,rand,întrebarea întreagă,TF-IDF + SVM,Ce senzor de imagine folosește camera IPC-PFW83242-A180-S2?,camere,camere,True
+q013,rand,întrebarea întreagă,TF-IDF + SVM,Ce unghi de vizualizare are camera IPC-HFW2449TL-S-LED-PRO?,camere,camere,True
+q014,rand,întrebarea întreagă,TF-IDF + SVM,Camera IPC-T1E40-A are microfon încorporat?,camere,camere,True
+q015,rand,întrebarea întreagă,TF-IDF + SVM,Care este rezoluția maximă a camerei IPC-HDW1439V-A-IL?,camere,camere,True
+q016,rand,întrebarea întreagă,TF-IDF + SVM,Cât consumă camera IPC-HUM8441-L3?,camere,camere,True
+q017,rand,întrebarea întreagă,TF-IDF + SVM,Cum se alimentează NVR-ul NVR4108HS-4KS3?,nvr,camere,False
+q018,rand,întrebarea întreagă,TF-IDF + SVM,Ce capacitate de decodare are NVR-ul NVR5208-EI2?,nvr,nvr,True
+q019,rand,întrebarea întreagă,TF-IDF + SVM,Ce lățime de bandă are NVR-ul NVR5464-EI?,nvr,camere,False
+q020,rand,întrebarea întreagă,TF-IDF + SVM,Câte camere pot fi conectate la NVR-ul NVR4216-16P-4KS3?,nvr,nvr,True
+q021,rand,întrebarea întreagă,TF-IDF + SVM,Ce rezoluții de cameră acceptă NVR-ul NVR4108/4116HS-8P-4KS2?,nvr,nvr,True
+q022,rand,întrebarea întreagă,TF-IDF + SVM,Ce dimensiuni are NVR-ul NVR5464-EI2?,nvr,camere,False
+q023,rand,întrebarea întreagă,TF-IDF + SVM,Ce ieșiri video are NVR-ul NVR2104HS-P-4KS3?,nvr,camere,False
+q024,rand,întrebarea întreagă,TF-IDF + SVM,Câte hard diskuri suportă NVR-ul NVR2104-S3?,nvr,camere,False
+q025,rand,întrebarea întreagă,TF-IDF + SVM,Cât consumă NVR-ul NVR5864-EI?,nvr,camere,False
+q026,rand,întrebarea întreagă,TF-IDF + SVM,Câte porturi USB are NVR-ul NVR1104HS-W-S2-CE?,nvr,nvr,True
+q027,rand,întrebarea întreagă,TF-IDF + SVM,Câte intrări de alarmă are NVR-ul NVR5232-EI?,nvr,nvr,True
+q028,rand,întrebarea întreagă,TF-IDF + SVM,Ce putere PoE oferă switch-ul PFS3005-4GT-36?,switch,switch,True
+q029,rand,întrebarea întreagă,TF-IDF + SVM,Ce standarde PoE suportă switch-ul CS4218-16ET-240?,switch,switch,True
+q030,rand,întrebarea întreagă,TF-IDF + SVM,Switch-ul CS4010-8GT-110 este de nivel 2 sau de nivel 3?,switch,camere,False
+q031,rand,întrebarea întreagă,TF-IDF + SVM,Ce rată de transfer a pachetelor are switch-ul S3226-24ET-240?,switch,camere,False
+q032,rand,întrebarea întreagă,TF-IDF + SVM,Cât consumă switch-ul LR2110-8ET-120?,switch,camere,False
+q033,rand,întrebarea întreagă,TF-IDF + SVM,Câte adrese MAC poate memora switch-ul CHS4110-8ET-90-F?,switch,switch,True
+q034,rand,întrebarea întreagă,TF-IDF + SVM,La ce temperaturi funcționează switch-ul HS4412-8ET-120?,switch,camere,False
+q035,rand,întrebarea întreagă,TF-IDF + SVM,Ce capacitate de comutare are switch-ul PFS4210-8GT-DP?,switch,camere,False
+q036,rand,întrebarea întreagă,TF-IDF + SVM,Ce alimentare folosește switch-ul PFS3010-8GT-65?,switch,switch,True
+q037,rand,întrebarea întreagă,TF-IDF + SVM,VTH5113H-W are Wi-Fi?,interfoane,interfoane,True
+q038,rand,întrebarea întreagă,TF-IDF + SVM,Ce card de memorie acceptă VDKP01-WG?,interfoane,camere,False
+q039,rand,întrebarea întreagă,TF-IDF + SVM,Ce port de rețea are VTO2101E-P?,interfoane,camere,False
+q040,rand,întrebarea întreagă,TF-IDF + SVM,Cât consumă VTH5321GB-W?,interfoane,camere,False
+q041,rand,întrebarea întreagă,TF-IDF + SVM,La ce temperaturi funcționează VTO2003F?,interfoane,camere,False
+q042,rand,întrebarea întreagă,TF-IDF + SVM,Ce ecran are KTA02M?,interfoane,camere,False
+q043,rand,întrebarea întreagă,TF-IDF + SVM,Ce grad de protecție are KTX03?,interfoane,camere,False
+q044,rand,întrebarea întreagă,TF-IDF + SVM,Ce cameră are interfonul KTP03?,interfoane,camere,False
+q045,grupa,întrebarea întreagă,TF-IDF + SVM,Ce porturi are camera IPC-HFW3441T-AS-P?,camere,camere,True
+q046,grupa,întrebarea întreagă,TF-IDF + SVM,Ce funcții inteligente are camera IPC-HFW3649T1-AS-PV-PRO?,camere,camere,True
+q047,grupa,întrebarea întreagă,TF-IDF + SVM,În ce condiții de mediu poate fi folosită camera IPC-HFW2549S-S-IL?,camere,camere,True
+q048,grupa,întrebarea întreagă,TF-IDF + SVM,Ce caracteristici are obiectivul camerei IPC-HFW3849T1-AS-PV?,camere,camere,True
+q049,grupa,întrebarea întreagă,TF-IDF + SVM,Ce porturi are NVR-ul NVR2116HS-S3?,nvr,camere,False
+q050,grupa,întrebarea întreagă,TF-IDF + SVM,Ce funcții AI are NVR-ul NVR4208-EI?,nvr,nvr,True
+q051,grupa,întrebarea întreagă,TF-IDF + SVM,Ce tipuri de alarme are NVR-ul NVR5224-24P-4KS2?,nvr,camere,False
+q052,grupa,întrebarea întreagă,TF-IDF + SVM,Ce porturi și ce alimentare are switch-ul AS5500-24GT4XF?,switch,camere,False
+q053,grupa,întrebarea întreagă,TF-IDF + SVM,Ce performanțe de comutare are switch-ul PFS4218-16GT2GF-240?,switch,camere,False
+q054,grupa,întrebarea întreagă,TF-IDF + SVM,Ce dimensiuni și ce greutate are switch-ul S3218-16ET-135?,switch,camere,False
+q055,grupa,întrebarea întreagă,TF-IDF + SVM,Ce porturi are VTO6521H?,interfoane,camere,False
+q056,grupa,întrebarea întreagă,TF-IDF + SVM,"Ce date generale (alimentare, mediu) are VTH2621G-WP?",interfoane,camere,False
+q065,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,Ce rază IR are camera Dahua DH-SD49425XB-HNR?,camere,camere,True
+q066,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,Ce senzor are camera IPC-HFW1839TC-A-IL?,camere,camere,True
+q067,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,Câte canale are NVR-ul DHI-NVR4416-16P-EI?,nvr,nvr,True
+q068,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,Câte porturi PoE are switch-ul DH-PFS3009-8ET1GT-96?,switch,switch,True
+q069,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,Ce ecran are monitorul VTH5422HW-W?,interfoane,camere,False
+q070,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,Ce distanță focală are camera IPC-HDBW3441R-ZS-S2?,camere,camere,True
+q071,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,Cât costă camera IPC-HFW2549S-S-IL?,camere,camere,True
+q072,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,Ce garanție are NVR-ul NVR4208-EI?,nvr,camere,False
+q073,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,În ce țară este fabricat switch-ul CS4220-16GT-240?,switch,camere,False
+q074,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,Când a fost lansată camera IPC-HFW3849T1-ZAS-PV-S5?,camere,camere,True
+q075,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,Care este cea mai nouă versiune de firmware pentru NVR5216-EI?,nvr,camere,False
+q076,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,Cât costă kitul de interfon DHI-KTD04?,interfoane,nvr,False
+q077,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,Ce rezoluție are camera Hikvision DS-2CD2143G2-I?,camere,camere,True
+q078,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,Câte canale are NVR-ul Uniview NVR302-16S?,nvr,nvr,True
+q079,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,Ce rază IR are camera Axis P3245-V?,camere,camere,True
+q083,procedura,întrebarea întreagă,TF-IDF + SVM,Cum mă conectez prima dată la interfața switch-ului PFS4018-16P-250?,switch,switch,True
+q084,procedura,întrebarea întreagă,TF-IDF + SVM,Am uitat parola la switch-ul PFS4228-24P-370. Cum o pot reseta?,switch,camere,False
+q085,procedura,întrebarea întreagă,TF-IDF + SVM,Cum pot vedea pe telefon camerele conectate la NVR-ul NVR4104-P-XXI?,nvr,camere,False
+q086,procedura,întrebarea întreagă,TF-IDF + SVM,Cum pot adăuga în NVR-ul NVR5208-XI camere de la alți producători?,nvr,camere,False
+q087,procedura,întrebarea întreagă,TF-IDF + SVM,Cum se poate monta camera IPC-EBW5641-AS?,camere,camere,True
+q088,procedura,întrebarea întreagă,TF-IDF + SVM,Cum resetez camera ITC413-PW4D-IZ1?,camere,camere,True
+q089,procedura,întrebarea întreagă,TF-IDF + SVM,Cum se deschide ușa cu kitul de interfon DHI-KTD04?,interfoane,nvr,False
+q090,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,Am uitat parola la NVR / XVR / HCVR. Ce pot face?,nvr,nvr,True
+q091,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,Cum resetez parola de administrator la NVR-ul NVR4208-EI?,nvr,nvr,True
+q092,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,Ce fac dacă NVR-ul NVR5216-EI nu mai pornește?,nvr,camere,False
+q093,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,De ce camera IPC-HDW3842EM-S nu mai apare în rețea?,camere,camere,True
+q094,fara_raspuns,întrebarea întreagă,TF-IDF + SVM,Cum schimb parola camerei IPC-HFW2449TL-S-LED-PRO?,camere,camere,True
+q001,rand,întrebarea întreagă,bge-m3 + LogReg,Ce port de rețea are camera IPC-HF5541E-E?,camere,camere,True
+q002,rand,întrebarea întreagă,bge-m3 + LogReg,Ce opțiuni de stocare are camera IPC-PDW3849-A180-E2-AS-PV-BLACK?,camere,nvr,False
+q003,rand,întrebarea întreagă,bge-m3 + LogReg,Ce tip de obiectiv are camera IPC-HFW2649TL-S-LED-PRO?,camere,camere,True
+q004,rand,întrebarea întreagă,bge-m3 + LogReg,Ce rază de iluminare IR are camera IPC-HFW2849S-S-IL?,camere,camere,True
+q005,rand,întrebarea întreagă,bge-m3 + LogReg,Din ce material e carcasa camerei IPC-HFW1639TC-A-IL?,camere,camere,True
+q006,rand,întrebarea întreagă,bge-m3 + LogReg,În ce interval de temperatură funcționează camera IPC-PDW2849-A180-E2-S-PV?,camere,camere,True
+q007,rand,întrebarea întreagă,bge-m3 + LogReg,Ce WDR are camera IPC-HDBW3649E-AS-IL-black?,camere,camere,True
+q008,rand,întrebarea întreagă,bge-m3 + LogReg,Ce distanță focală are obiectivul camerei IPC-HUM4231S-L4?,camere,camere,True
+q009,rand,întrebarea întreagă,bge-m3 + LogReg,Ce grad de protecție are camera IPC-HFW5541T-ASE?,camere,camere,True
+q010,rand,întrebarea întreagă,bge-m3 + LogReg,Cât cântărește camera IPC-HFW3849T1-AS-PV-PRO?,camere,camere,True
+q011,rand,întrebarea întreagă,bge-m3 + LogReg,La ce iluminare minimă poate filma camera IPC-HDW3849QM-S-IL?,camere,camere,True
+q012,rand,întrebarea întreagă,bge-m3 + LogReg,Ce senzor de imagine folosește camera IPC-PFW83242-A180-S2?,camere,camere,True
+q013,rand,întrebarea întreagă,bge-m3 + LogReg,Ce unghi de vizualizare are camera IPC-HFW2449TL-S-LED-PRO?,camere,camere,True
+q014,rand,întrebarea întreagă,bge-m3 + LogReg,Camera IPC-T1E40-A are microfon încorporat?,camere,camere,True
+q015,rand,întrebarea întreagă,bge-m3 + LogReg,Care este rezoluția maximă a camerei IPC-HDW1439V-A-IL?,camere,camere,True
+q016,rand,întrebarea întreagă,bge-m3 + LogReg,Cât consumă camera IPC-HUM8441-L3?,camere,nvr,False
+q017,rand,întrebarea întreagă,bge-m3 + LogReg,Cum se alimentează NVR-ul NVR4108HS-4KS3?,nvr,camere,False
+q018,rand,întrebarea întreagă,bge-m3 + LogReg,Ce capacitate de decodare are NVR-ul NVR5208-EI2?,nvr,nvr,True
+q019,rand,întrebarea întreagă,bge-m3 + LogReg,Ce lățime de bandă are NVR-ul NVR5464-EI?,nvr,nvr,True
+q020,rand,întrebarea întreagă,bge-m3 + LogReg,Câte camere pot fi conectate la NVR-ul NVR4216-16P-4KS3?,nvr,nvr,True
+q021,rand,întrebarea întreagă,bge-m3 + LogReg,Ce rezoluții de cameră acceptă NVR-ul NVR4108/4116HS-8P-4KS2?,nvr,nvr,True
+q022,rand,întrebarea întreagă,bge-m3 + LogReg,Ce dimensiuni are NVR-ul NVR5464-EI2?,nvr,nvr,True
+q023,rand,întrebarea întreagă,bge-m3 + LogReg,Ce ieșiri video are NVR-ul NVR2104HS-P-4KS3?,nvr,nvr,True
+q024,rand,întrebarea întreagă,bge-m3 + LogReg,Câte hard diskuri suportă NVR-ul NVR2104-S3?,nvr,nvr,True
+q025,rand,întrebarea întreagă,bge-m3 + LogReg,Cât consumă NVR-ul NVR5864-EI?,nvr,nvr,True
+q026,rand,întrebarea întreagă,bge-m3 + LogReg,Câte porturi USB are NVR-ul NVR1104HS-W-S2-CE?,nvr,nvr,True
+q027,rand,întrebarea întreagă,bge-m3 + LogReg,Câte intrări de alarmă are NVR-ul NVR5232-EI?,nvr,nvr,True
+q028,rand,întrebarea întreagă,bge-m3 + LogReg,Ce putere PoE oferă switch-ul PFS3005-4GT-36?,switch,camere,False
+q029,rand,întrebarea întreagă,bge-m3 + LogReg,Ce standarde PoE suportă switch-ul CS4218-16ET-240?,switch,switch,True
+q030,rand,întrebarea întreagă,bge-m3 + LogReg,Switch-ul CS4010-8GT-110 este de nivel 2 sau de nivel 3?,switch,switch,True
+q031,rand,întrebarea întreagă,bge-m3 + LogReg,Ce rată de transfer a pachetelor are switch-ul S3226-24ET-240?,switch,switch,True
+q032,rand,întrebarea întreagă,bge-m3 + LogReg,Cât consumă switch-ul LR2110-8ET-120?,switch,switch,True
+q033,rand,întrebarea întreagă,bge-m3 + LogReg,Câte adrese MAC poate memora switch-ul CHS4110-8ET-90-F?,switch,switch,True
+q034,rand,întrebarea întreagă,bge-m3 + LogReg,La ce temperaturi funcționează switch-ul HS4412-8ET-120?,switch,switch,True
+q035,rand,întrebarea întreagă,bge-m3 + LogReg,Ce capacitate de comutare are switch-ul PFS4210-8GT-DP?,switch,switch,True
+q036,rand,întrebarea întreagă,bge-m3 + LogReg,Ce alimentare folosește switch-ul PFS3010-8GT-65?,switch,switch,True
+q037,rand,întrebarea întreagă,bge-m3 + LogReg,VTH5113H-W are Wi-Fi?,interfoane,interfoane,True
+q038,rand,întrebarea întreagă,bge-m3 + LogReg,Ce card de memorie acceptă VDKP01-WG?,interfoane,interfoane,True
+q039,rand,întrebarea întreagă,bge-m3 + LogReg,Ce port de rețea are VTO2101E-P?,interfoane,interfoane,True
+q040,rand,întrebarea întreagă,bge-m3 + LogReg,Cât consumă VTH5321GB-W?,interfoane,interfoane,True
+q041,rand,întrebarea întreagă,bge-m3 + LogReg,La ce temperaturi funcționează VTO2003F?,interfoane,interfoane,True
+q042,rand,întrebarea întreagă,bge-m3 + LogReg,Ce ecran are KTA02M?,interfoane,interfoane,True
+q043,rand,întrebarea întreagă,bge-m3 + LogReg,Ce grad de protecție are KTX03?,interfoane,camere,False
+q044,rand,întrebarea întreagă,bge-m3 + LogReg,Ce cameră are interfonul KTP03?,interfoane,interfoane,True
+q045,grupa,întrebarea întreagă,bge-m3 + LogReg,Ce porturi are camera IPC-HFW3441T-AS-P?,camere,camere,True
+q046,grupa,întrebarea întreagă,bge-m3 + LogReg,Ce funcții inteligente are camera IPC-HFW3649T1-AS-PV-PRO?,camere,camere,True
+q047,grupa,întrebarea întreagă,bge-m3 + LogReg,În ce condiții de mediu poate fi folosită camera IPC-HFW2549S-S-IL?,camere,camere,True
+q048,grupa,întrebarea întreagă,bge-m3 + LogReg,Ce caracteristici are obiectivul camerei IPC-HFW3849T1-AS-PV?,camere,camere,True
+q049,grupa,întrebarea întreagă,bge-m3 + LogReg,Ce porturi are NVR-ul NVR2116HS-S3?,nvr,nvr,True
+q050,grupa,întrebarea întreagă,bge-m3 + LogReg,Ce funcții AI are NVR-ul NVR4208-EI?,nvr,nvr,True
+q051,grupa,întrebarea întreagă,bge-m3 + LogReg,Ce tipuri de alarme are NVR-ul NVR5224-24P-4KS2?,nvr,nvr,True
+q052,grupa,întrebarea întreagă,bge-m3 + LogReg,Ce porturi și ce alimentare are switch-ul AS5500-24GT4XF?,switch,switch,True
+q053,grupa,întrebarea întreagă,bge-m3 + LogReg,Ce performanțe de comutare are switch-ul PFS4218-16GT2GF-240?,switch,switch,True
+q054,grupa,întrebarea întreagă,bge-m3 + LogReg,Ce dimensiuni și ce greutate are switch-ul S3218-16ET-135?,switch,switch,True
+q055,grupa,întrebarea întreagă,bge-m3 + LogReg,Ce porturi are VTO6521H?,interfoane,interfoane,True
+q056,grupa,întrebarea întreagă,bge-m3 + LogReg,"Ce date generale (alimentare, mediu) are VTH2621G-WP?",interfoane,interfoane,True
+q065,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,Ce rază IR are camera Dahua DH-SD49425XB-HNR?,camere,camere,True
+q066,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,Ce senzor are camera IPC-HFW1839TC-A-IL?,camere,camere,True
+q067,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,Câte canale are NVR-ul DHI-NVR4416-16P-EI?,nvr,nvr,True
+q068,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,Câte porturi PoE are switch-ul DH-PFS3009-8ET1GT-96?,switch,switch,True
+q069,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,Ce ecran are monitorul VTH5422HW-W?,interfoane,interfoane,True
+q070,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,Ce distanță focală are camera IPC-HDBW3441R-ZS-S2?,camere,camere,True
+q071,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,Cât costă camera IPC-HFW2549S-S-IL?,camere,camere,True
+q072,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,Ce garanție are NVR-ul NVR4208-EI?,nvr,nvr,True
+q073,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,În ce țară este fabricat switch-ul CS4220-16GT-240?,switch,switch,True
+q074,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,Când a fost lansată camera IPC-HFW3849T1-ZAS-PV-S5?,camere,camere,True
+q075,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,Care este cea mai nouă versiune de firmware pentru NVR5216-EI?,nvr,nvr,True
+q076,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,Cât costă kitul de interfon DHI-KTD04?,interfoane,interfoane,True
+q077,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,Ce rezoluție are camera Hikvision DS-2CD2143G2-I?,camere,camere,True
+q078,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,Câte canale are NVR-ul Uniview NVR302-16S?,nvr,nvr,True
+q079,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,Ce rază IR are camera Axis P3245-V?,camere,camere,True
+q083,procedura,întrebarea întreagă,bge-m3 + LogReg,Cum mă conectez prima dată la interfața switch-ului PFS4018-16P-250?,switch,camere,False
+q084,procedura,întrebarea întreagă,bge-m3 + LogReg,Am uitat parola la switch-ul PFS4228-24P-370. Cum o pot reseta?,switch,camere,False
+q085,procedura,întrebarea întreagă,bge-m3 + LogReg,Cum pot vedea pe telefon camerele conectate la NVR-ul NVR4104-P-XXI?,nvr,nvr,True
+q086,procedura,întrebarea întreagă,bge-m3 + LogReg,Cum pot adăuga în NVR-ul NVR5208-XI camere de la alți producători?,nvr,nvr,True
+q087,procedura,întrebarea întreagă,bge-m3 + LogReg,Cum se poate monta camera IPC-EBW5641-AS?,camere,camere,True
+q088,procedura,întrebarea întreagă,bge-m3 + LogReg,Cum resetez camera ITC413-PW4D-IZ1?,camere,camere,True
+q089,procedura,întrebarea întreagă,bge-m3 + LogReg,Cum se deschide ușa cu kitul de interfon DHI-KTD04?,interfoane,interfoane,True
+q090,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,Am uitat parola la NVR / XVR / HCVR. Ce pot face?,nvr,nvr,True
+q091,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,Cum resetez parola de administrator la NVR-ul NVR4208-EI?,nvr,nvr,True
+q092,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,Ce fac dacă NVR-ul NVR5216-EI nu mai pornește?,nvr,nvr,True
+q093,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,De ce camera IPC-HDW3842EM-S nu mai apare în rețea?,camere,camere,True
+q094,fara_raspuns,întrebarea întreagă,bge-m3 + LogReg,Cum schimb parola camerei IPC-HFW2449TL-S-LED-PRO?,camere,interfoane,False
+q001,rand,întrebarea întreagă,regula pe cod (fără ML),Ce port de rețea are camera IPC-HF5541E-E?,camere,camere,True
+q002,rand,întrebarea întreagă,regula pe cod (fără ML),Ce opțiuni de stocare are camera IPC-PDW3849-A180-E2-AS-PV-BLACK?,camere,camere,True
+q003,rand,întrebarea întreagă,regula pe cod (fără ML),Ce tip de obiectiv are camera IPC-HFW2649TL-S-LED-PRO?,camere,camere,True
+q004,rand,întrebarea întreagă,regula pe cod (fără ML),Ce rază de iluminare IR are camera IPC-HFW2849S-S-IL?,camere,camere,True
+q005,rand,întrebarea întreagă,regula pe cod (fără ML),Din ce material e carcasa camerei IPC-HFW1639TC-A-IL?,camere,camere,True
+q006,rand,întrebarea întreagă,regula pe cod (fără ML),În ce interval de temperatură funcționează camera IPC-PDW2849-A180-E2-S-PV?,camere,camere,True
+q007,rand,întrebarea întreagă,regula pe cod (fără ML),Ce WDR are camera IPC-HDBW3649E-AS-IL-black?,camere,camere,True
+q008,rand,întrebarea întreagă,regula pe cod (fără ML),Ce distanță focală are obiectivul camerei IPC-HUM4231S-L4?,camere,camere,True
+q009,rand,întrebarea întreagă,regula pe cod (fără ML),Ce grad de protecție are camera IPC-HFW5541T-ASE?,camere,camere,True
+q010,rand,întrebarea întreagă,regula pe cod (fără ML),Cât cântărește camera IPC-HFW3849T1-AS-PV-PRO?,camere,camere,True
+q011,rand,întrebarea întreagă,regula pe cod (fără ML),La ce iluminare minimă poate filma camera IPC-HDW3849QM-S-IL?,camere,camere,True
+q012,rand,întrebarea întreagă,regula pe cod (fără ML),Ce senzor de imagine folosește camera IPC-PFW83242-A180-S2?,camere,camere,True
+q013,rand,întrebarea întreagă,regula pe cod (fără ML),Ce unghi de vizualizare are camera IPC-HFW2449TL-S-LED-PRO?,camere,camere,True
+q014,rand,întrebarea întreagă,regula pe cod (fără ML),Camera IPC-T1E40-A are microfon încorporat?,camere,camere,True
+q015,rand,întrebarea întreagă,regula pe cod (fără ML),Care este rezoluția maximă a camerei IPC-HDW1439V-A-IL?,camere,camere,True
+q016,rand,întrebarea întreagă,regula pe cod (fără ML),Cât consumă camera IPC-HUM8441-L3?,camere,camere,True
+q017,rand,întrebarea întreagă,regula pe cod (fără ML),Cum se alimentează NVR-ul NVR4108HS-4KS3?,nvr,nvr,True
+q018,rand,întrebarea întreagă,regula pe cod (fără ML),Ce capacitate de decodare are NVR-ul NVR5208-EI2?,nvr,nvr,True
+q019,rand,întrebarea întreagă,regula pe cod (fără ML),Ce lățime de bandă are NVR-ul NVR5464-EI?,nvr,nvr,True
+q020,rand,întrebarea întreagă,regula pe cod (fără ML),Câte camere pot fi conectate la NVR-ul NVR4216-16P-4KS3?,nvr,nvr,True
+q021,rand,întrebarea întreagă,regula pe cod (fără ML),Ce rezoluții de cameră acceptă NVR-ul NVR4108/4116HS-8P-4KS2?,nvr,nvr,True
+q022,rand,întrebarea întreagă,regula pe cod (fără ML),Ce dimensiuni are NVR-ul NVR5464-EI2?,nvr,nvr,True
+q023,rand,întrebarea întreagă,regula pe cod (fără ML),Ce ieșiri video are NVR-ul NVR2104HS-P-4KS3?,nvr,nvr,True
+q024,rand,întrebarea întreagă,regula pe cod (fără ML),Câte hard diskuri suportă NVR-ul NVR2104-S3?,nvr,nvr,True
+q025,rand,întrebarea întreagă,regula pe cod (fără ML),Cât consumă NVR-ul NVR5864-EI?,nvr,nvr,True
+q026,rand,întrebarea întreagă,regula pe cod (fără ML),Câte porturi USB are NVR-ul NVR1104HS-W-S2-CE?,nvr,nvr,True
+q027,rand,întrebarea întreagă,regula pe cod (fără ML),Câte intrări de alarmă are NVR-ul NVR5232-EI?,nvr,nvr,True
+q028,rand,întrebarea întreagă,regula pe cod (fără ML),Ce putere PoE oferă switch-ul PFS3005-4GT-36?,switch,switch,True
+q029,rand,întrebarea întreagă,regula pe cod (fără ML),Ce standarde PoE suportă switch-ul CS4218-16ET-240?,switch,switch,True
+q030,rand,întrebarea întreagă,regula pe cod (fără ML),Switch-ul CS4010-8GT-110 este de nivel 2 sau de nivel 3?,switch,switch,True
+q031,rand,întrebarea întreagă,regula pe cod (fără ML),Ce rată de transfer a pachetelor are switch-ul S3226-24ET-240?,switch,switch,True
+q032,rand,întrebarea întreagă,regula pe cod (fără ML),Cât consumă switch-ul LR2110-8ET-120?,switch,switch,True
+q033,rand,întrebarea întreagă,regula pe cod (fără ML),Câte adrese MAC poate memora switch-ul CHS4110-8ET-90-F?,switch,switch,True
+q034,rand,întrebarea întreagă,regula pe cod (fără ML),La ce temperaturi funcționează switch-ul HS4412-8ET-120?,switch,switch,True
+q035,rand,întrebarea întreagă,regula pe cod (fără ML),Ce capacitate de comutare are switch-ul PFS4210-8GT-DP?,switch,switch,True
+q036,rand,întrebarea întreagă,regula pe cod (fără ML),Ce alimentare folosește switch-ul PFS3010-8GT-65?,switch,switch,True
+q037,rand,întrebarea întreagă,regula pe cod (fără ML),VTH5113H-W are Wi-Fi?,interfoane,interfoane,True
+q038,rand,întrebarea întreagă,regula pe cod (fără ML),Ce card de memorie acceptă VDKP01-WG?,interfoane,nu știe,False
+q039,rand,întrebarea întreagă,regula pe cod (fără ML),Ce port de rețea are VTO2101E-P?,interfoane,interfoane,True
+q040,rand,întrebarea întreagă,regula pe cod (fără ML),Cât consumă VTH5321GB-W?,interfoane,interfoane,True
+q041,rand,întrebarea întreagă,regula pe cod (fără ML),La ce temperaturi funcționează VTO2003F?,interfoane,interfoane,True
+q042,rand,întrebarea întreagă,regula pe cod (fără ML),Ce ecran are KTA02M?,interfoane,nu știe,False
+q043,rand,întrebarea întreagă,regula pe cod (fără ML),Ce grad de protecție are KTX03?,interfoane,nu știe,False
+q044,rand,întrebarea întreagă,regula pe cod (fără ML),Ce cameră are interfonul KTP03?,interfoane,interfoane,True
+q045,grupa,întrebarea întreagă,regula pe cod (fără ML),Ce porturi are camera IPC-HFW3441T-AS-P?,camere,camere,True
+q046,grupa,întrebarea întreagă,regula pe cod (fără ML),Ce funcții inteligente are camera IPC-HFW3649T1-AS-PV-PRO?,camere,camere,True
+q047,grupa,întrebarea întreagă,regula pe cod (fără ML),În ce condiții de mediu poate fi folosită camera IPC-HFW2549S-S-IL?,camere,camere,True
+q048,grupa,întrebarea întreagă,regula pe cod (fără ML),Ce caracteristici are obiectivul camerei IPC-HFW3849T1-AS-PV?,camere,camere,True
+q049,grupa,întrebarea întreagă,regula pe cod (fără ML),Ce porturi are NVR-ul NVR2116HS-S3?,nvr,nvr,True
+q050,grupa,întrebarea întreagă,regula pe cod (fără ML),Ce funcții AI are NVR-ul NVR4208-EI?,nvr,nvr,True
+q051,grupa,întrebarea întreagă,regula pe cod (fără ML),Ce tipuri de alarme are NVR-ul NVR5224-24P-4KS2?,nvr,nvr,True
+q052,grupa,întrebarea întreagă,regula pe cod (fără ML),Ce porturi și ce alimentare are switch-ul AS5500-24GT4XF?,switch,switch,True
+q053,grupa,întrebarea întreagă,regula pe cod (fără ML),Ce performanțe de comutare are switch-ul PFS4218-16GT2GF-240?,switch,switch,True
+q054,grupa,întrebarea întreagă,regula pe cod (fără ML),Ce dimensiuni și ce greutate are switch-ul S3218-16ET-135?,switch,switch,True
+q055,grupa,întrebarea întreagă,regula pe cod (fără ML),Ce porturi are VTO6521H?,interfoane,interfoane,True
+q056,grupa,întrebarea întreagă,regula pe cod (fără ML),"Ce date generale (alimentare, mediu) are VTH2621G-WP?",interfoane,interfoane,True
+q065,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),Ce rază IR are camera Dahua DH-SD49425XB-HNR?,camere,camere,True
+q066,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),Ce senzor are camera IPC-HFW1839TC-A-IL?,camere,camere,True
+q067,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),Câte canale are NVR-ul DHI-NVR4416-16P-EI?,nvr,nvr,True
+q068,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),Câte porturi PoE are switch-ul DH-PFS3009-8ET1GT-96?,switch,switch,True
+q069,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),Ce ecran are monitorul VTH5422HW-W?,interfoane,interfoane,True
+q070,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),Ce distanță focală are camera IPC-HDBW3441R-ZS-S2?,camere,camere,True
+q071,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),Cât costă camera IPC-HFW2549S-S-IL?,camere,camere,True
+q072,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),Ce garanție are NVR-ul NVR4208-EI?,nvr,nvr,True
+q073,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),În ce țară este fabricat switch-ul CS4220-16GT-240?,switch,switch,True
+q074,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),Când a fost lansată camera IPC-HFW3849T1-ZAS-PV-S5?,camere,camere,True
+q075,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),Care este cea mai nouă versiune de firmware pentru NVR5216-EI?,nvr,nvr,True
+q076,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),Cât costă kitul de interfon DHI-KTD04?,interfoane,interfoane,True
+q077,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),Ce rezoluție are camera Hikvision DS-2CD2143G2-I?,camere,camere,True
+q078,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),Câte canale are NVR-ul Uniview NVR302-16S?,nvr,nvr,True
+q079,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),Ce rază IR are camera Axis P3245-V?,camere,camere,True
+q083,procedura,întrebarea întreagă,regula pe cod (fără ML),Cum mă conectez prima dată la interfața switch-ului PFS4018-16P-250?,switch,switch,True
+q084,procedura,întrebarea întreagă,regula pe cod (fără ML),Am uitat parola la switch-ul PFS4228-24P-370. Cum o pot reseta?,switch,switch,True
+q085,procedura,întrebarea întreagă,regula pe cod (fără ML),Cum pot vedea pe telefon camerele conectate la NVR-ul NVR4104-P-XXI?,nvr,nvr,True
+q086,procedura,întrebarea întreagă,regula pe cod (fără ML),Cum pot adăuga în NVR-ul NVR5208-XI camere de la alți producători?,nvr,nvr,True
+q087,procedura,întrebarea întreagă,regula pe cod (fără ML),Cum se poate monta camera IPC-EBW5641-AS?,camere,camere,True
+q088,procedura,întrebarea întreagă,regula pe cod (fără ML),Cum resetez camera ITC413-PW4D-IZ1?,camere,camere,True
+q089,procedura,întrebarea întreagă,regula pe cod (fără ML),Cum se deschide ușa cu kitul de interfon DHI-KTD04?,interfoane,interfoane,True
+q090,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),Am uitat parola la NVR / XVR / HCVR. Ce pot face?,nvr,nvr,True
+q091,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),Cum resetez parola de administrator la NVR-ul NVR4208-EI?,nvr,nvr,True
+q092,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),Ce fac dacă NVR-ul NVR5216-EI nu mai pornește?,nvr,nvr,True
+q093,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),De ce camera IPC-HDW3842EM-S nu mai apare în rețea?,camere,camere,True
+q094,fara_raspuns,întrebarea întreagă,regula pe cod (fără ML),Cum schimb parola camerei IPC-HFW2449TL-S-LED-PRO?,camere,camere,True
+q001,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce port de rețea are camera IPC-HF5541E-E?,camere,camere,True
+q002,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce opțiuni de stocare are camera IPC-PDW3849-A180-E2-AS-PV-BLACK?,camere,camere,True
+q003,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce tip de obiectiv are camera IPC-HFW2649TL-S-LED-PRO?,camere,camere,True
+q004,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce rază de iluminare IR are camera IPC-HFW2849S-S-IL?,camere,camere,True
+q005,rand,întrebarea întreagă,"regula, altfel bge-m3",Din ce material e carcasa camerei IPC-HFW1639TC-A-IL?,camere,camere,True
+q006,rand,întrebarea întreagă,"regula, altfel bge-m3",În ce interval de temperatură funcționează camera IPC-PDW2849-A180-E2-S-PV?,camere,camere,True
+q007,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce WDR are camera IPC-HDBW3649E-AS-IL-black?,camere,camere,True
+q008,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce distanță focală are obiectivul camerei IPC-HUM4231S-L4?,camere,camere,True
+q009,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce grad de protecție are camera IPC-HFW5541T-ASE?,camere,camere,True
+q010,rand,întrebarea întreagă,"regula, altfel bge-m3",Cât cântărește camera IPC-HFW3849T1-AS-PV-PRO?,camere,camere,True
+q011,rand,întrebarea întreagă,"regula, altfel bge-m3",La ce iluminare minimă poate filma camera IPC-HDW3849QM-S-IL?,camere,camere,True
+q012,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce senzor de imagine folosește camera IPC-PFW83242-A180-S2?,camere,camere,True
+q013,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce unghi de vizualizare are camera IPC-HFW2449TL-S-LED-PRO?,camere,camere,True
+q014,rand,întrebarea întreagă,"regula, altfel bge-m3",Camera IPC-T1E40-A are microfon încorporat?,camere,camere,True
+q015,rand,întrebarea întreagă,"regula, altfel bge-m3",Care este rezoluția maximă a camerei IPC-HDW1439V-A-IL?,camere,camere,True
+q016,rand,întrebarea întreagă,"regula, altfel bge-m3",Cât consumă camera IPC-HUM8441-L3?,camere,camere,True
+q017,rand,întrebarea întreagă,"regula, altfel bge-m3",Cum se alimentează NVR-ul NVR4108HS-4KS3?,nvr,nvr,True
+q018,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce capacitate de decodare are NVR-ul NVR5208-EI2?,nvr,nvr,True
+q019,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce lățime de bandă are NVR-ul NVR5464-EI?,nvr,nvr,True
+q020,rand,întrebarea întreagă,"regula, altfel bge-m3",Câte camere pot fi conectate la NVR-ul NVR4216-16P-4KS3?,nvr,nvr,True
+q021,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce rezoluții de cameră acceptă NVR-ul NVR4108/4116HS-8P-4KS2?,nvr,nvr,True
+q022,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce dimensiuni are NVR-ul NVR5464-EI2?,nvr,nvr,True
+q023,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce ieșiri video are NVR-ul NVR2104HS-P-4KS3?,nvr,nvr,True
+q024,rand,întrebarea întreagă,"regula, altfel bge-m3",Câte hard diskuri suportă NVR-ul NVR2104-S3?,nvr,nvr,True
+q025,rand,întrebarea întreagă,"regula, altfel bge-m3",Cât consumă NVR-ul NVR5864-EI?,nvr,nvr,True
+q026,rand,întrebarea întreagă,"regula, altfel bge-m3",Câte porturi USB are NVR-ul NVR1104HS-W-S2-CE?,nvr,nvr,True
+q027,rand,întrebarea întreagă,"regula, altfel bge-m3",Câte intrări de alarmă are NVR-ul NVR5232-EI?,nvr,nvr,True
+q028,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce putere PoE oferă switch-ul PFS3005-4GT-36?,switch,switch,True
+q029,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce standarde PoE suportă switch-ul CS4218-16ET-240?,switch,switch,True
+q030,rand,întrebarea întreagă,"regula, altfel bge-m3",Switch-ul CS4010-8GT-110 este de nivel 2 sau de nivel 3?,switch,switch,True
+q031,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce rată de transfer a pachetelor are switch-ul S3226-24ET-240?,switch,switch,True
+q032,rand,întrebarea întreagă,"regula, altfel bge-m3",Cât consumă switch-ul LR2110-8ET-120?,switch,switch,True
+q033,rand,întrebarea întreagă,"regula, altfel bge-m3",Câte adrese MAC poate memora switch-ul CHS4110-8ET-90-F?,switch,switch,True
+q034,rand,întrebarea întreagă,"regula, altfel bge-m3",La ce temperaturi funcționează switch-ul HS4412-8ET-120?,switch,switch,True
+q035,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce capacitate de comutare are switch-ul PFS4210-8GT-DP?,switch,switch,True
+q036,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce alimentare folosește switch-ul PFS3010-8GT-65?,switch,switch,True
+q037,rand,întrebarea întreagă,"regula, altfel bge-m3",VTH5113H-W are Wi-Fi?,interfoane,interfoane,True
+q038,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce card de memorie acceptă VDKP01-WG?,interfoane,interfoane,True
+q039,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce port de rețea are VTO2101E-P?,interfoane,interfoane,True
+q040,rand,întrebarea întreagă,"regula, altfel bge-m3",Cât consumă VTH5321GB-W?,interfoane,interfoane,True
+q041,rand,întrebarea întreagă,"regula, altfel bge-m3",La ce temperaturi funcționează VTO2003F?,interfoane,interfoane,True
+q042,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce ecran are KTA02M?,interfoane,interfoane,True
+q043,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce grad de protecție are KTX03?,interfoane,camere,False
+q044,rand,întrebarea întreagă,"regula, altfel bge-m3",Ce cameră are interfonul KTP03?,interfoane,interfoane,True
+q045,grupa,întrebarea întreagă,"regula, altfel bge-m3",Ce porturi are camera IPC-HFW3441T-AS-P?,camere,camere,True
+q046,grupa,întrebarea întreagă,"regula, altfel bge-m3",Ce funcții inteligente are camera IPC-HFW3649T1-AS-PV-PRO?,camere,camere,True
+q047,grupa,întrebarea întreagă,"regula, altfel bge-m3",În ce condiții de mediu poate fi folosită camera IPC-HFW2549S-S-IL?,camere,camere,True
+q048,grupa,întrebarea întreagă,"regula, altfel bge-m3",Ce caracteristici are obiectivul camerei IPC-HFW3849T1-AS-PV?,camere,camere,True
+q049,grupa,întrebarea întreagă,"regula, altfel bge-m3",Ce porturi are NVR-ul NVR2116HS-S3?,nvr,nvr,True
+q050,grupa,întrebarea întreagă,"regula, altfel bge-m3",Ce funcții AI are NVR-ul NVR4208-EI?,nvr,nvr,True
+q051,grupa,întrebarea întreagă,"regula, altfel bge-m3",Ce tipuri de alarme are NVR-ul NVR5224-24P-4KS2?,nvr,nvr,True
+q052,grupa,întrebarea întreagă,"regula, altfel bge-m3",Ce porturi și ce alimentare are switch-ul AS5500-24GT4XF?,switch,switch,True
+q053,grupa,întrebarea întreagă,"regula, altfel bge-m3",Ce performanțe de comutare are switch-ul PFS4218-16GT2GF-240?,switch,switch,True
+q054,grupa,întrebarea întreagă,"regula, altfel bge-m3",Ce dimensiuni și ce greutate are switch-ul S3218-16ET-135?,switch,switch,True
+q055,grupa,întrebarea întreagă,"regula, altfel bge-m3",Ce porturi are VTO6521H?,interfoane,interfoane,True
+q056,grupa,întrebarea întreagă,"regula, altfel bge-m3","Ce date generale (alimentare, mediu) are VTH2621G-WP?",interfoane,interfoane,True
+q065,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",Ce rază IR are camera Dahua DH-SD49425XB-HNR?,camere,camere,True
+q066,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",Ce senzor are camera IPC-HFW1839TC-A-IL?,camere,camere,True
+q067,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",Câte canale are NVR-ul DHI-NVR4416-16P-EI?,nvr,nvr,True
+q068,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",Câte porturi PoE are switch-ul DH-PFS3009-8ET1GT-96?,switch,switch,True
+q069,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",Ce ecran are monitorul VTH5422HW-W?,interfoane,interfoane,True
+q070,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",Ce distanță focală are camera IPC-HDBW3441R-ZS-S2?,camere,camere,True
+q071,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",Cât costă camera IPC-HFW2549S-S-IL?,camere,camere,True
+q072,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",Ce garanție are NVR-ul NVR4208-EI?,nvr,nvr,True
+q073,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",În ce țară este fabricat switch-ul CS4220-16GT-240?,switch,switch,True
+q074,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",Când a fost lansată camera IPC-HFW3849T1-ZAS-PV-S5?,camere,camere,True
+q075,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",Care este cea mai nouă versiune de firmware pentru NVR5216-EI?,nvr,nvr,True
+q076,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",Cât costă kitul de interfon DHI-KTD04?,interfoane,interfoane,True
+q077,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",Ce rezoluție are camera Hikvision DS-2CD2143G2-I?,camere,camere,True
+q078,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",Câte canale are NVR-ul Uniview NVR302-16S?,nvr,nvr,True
+q079,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",Ce rază IR are camera Axis P3245-V?,camere,camere,True
+q083,procedura,întrebarea întreagă,"regula, altfel bge-m3",Cum mă conectez prima dată la interfața switch-ului PFS4018-16P-250?,switch,switch,True
+q084,procedura,întrebarea întreagă,"regula, altfel bge-m3",Am uitat parola la switch-ul PFS4228-24P-370. Cum o pot reseta?,switch,switch,True
+q085,procedura,întrebarea întreagă,"regula, altfel bge-m3",Cum pot vedea pe telefon camerele conectate la NVR-ul NVR4104-P-XXI?,nvr,nvr,True
+q086,procedura,întrebarea întreagă,"regula, altfel bge-m3",Cum pot adăuga în NVR-ul NVR5208-XI camere de la alți producători?,nvr,nvr,True
+q087,procedura,întrebarea întreagă,"regula, altfel bge-m3",Cum se poate monta camera IPC-EBW5641-AS?,camere,camere,True
+q088,procedura,întrebarea întreagă,"regula, altfel bge-m3",Cum resetez camera ITC413-PW4D-IZ1?,camere,camere,True
+q089,procedura,întrebarea întreagă,"regula, altfel bge-m3",Cum se deschide ușa cu kitul de interfon DHI-KTD04?,interfoane,interfoane,True
+q090,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",Am uitat parola la NVR / XVR / HCVR. Ce pot face?,nvr,nvr,True
+q091,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",Cum resetez parola de administrator la NVR-ul NVR4208-EI?,nvr,nvr,True
+q092,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",Ce fac dacă NVR-ul NVR5216-EI nu mai pornește?,nvr,nvr,True
+q093,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",De ce camera IPC-HDW3842EM-S nu mai apare în rețea?,camere,camere,True
+q094,fara_raspuns,întrebarea întreagă,"regula, altfel bge-m3",Cum schimb parola camerei IPC-HFW2449TL-S-LED-PRO?,camere,camere,True
+q001,rand,fără cod de model,cea mai frecventă clasă,Ce port de rețea are camera?,camere,camere,True
+q002,rand,fără cod de model,cea mai frecventă clasă,Ce opțiuni de stocare are camera?,camere,camere,True
+q003,rand,fără cod de model,cea mai frecventă clasă,Ce tip de obiectiv are camera?,camere,camere,True
+q004,rand,fără cod de model,cea mai frecventă clasă,Ce rază de iluminare IR are camera?,camere,camere,True
+q005,rand,fără cod de model,cea mai frecventă clasă,Din ce material e carcasa camerei?,camere,camere,True
+q006,rand,fără cod de model,cea mai frecventă clasă,În ce interval de temperatură funcționează camera?,camere,camere,True
+q007,rand,fără cod de model,cea mai frecventă clasă,Ce WDR are camera?,camere,camere,True
+q008,rand,fără cod de model,cea mai frecventă clasă,Ce distanță focală are obiectivul camerei?,camere,camere,True
+q009,rand,fără cod de model,cea mai frecventă clasă,Ce grad de protecție are camera?,camere,camere,True
+q010,rand,fără cod de model,cea mai frecventă clasă,Cât cântărește camera?,camere,camere,True
+q011,rand,fără cod de model,cea mai frecventă clasă,La ce iluminare minimă poate filma camera?,camere,camere,True
+q012,rand,fără cod de model,cea mai frecventă clasă,Ce senzor de imagine folosește camera?,camere,camere,True
+q013,rand,fără cod de model,cea mai frecventă clasă,Ce unghi de vizualizare are camera?,camere,camere,True
+q014,rand,fără cod de model,cea mai frecventă clasă,Camera are microfon încorporat?,camere,camere,True
+q015,rand,fără cod de model,cea mai frecventă clasă,Care este rezoluția maximă a camerei?,camere,camere,True
+q016,rand,fără cod de model,cea mai frecventă clasă,Cât consumă camera?,camere,camere,True
+q017,rand,fără cod de model,cea mai frecventă clasă,Cum se alimentează NVR-ul?,nvr,camere,False
+q018,rand,fără cod de model,cea mai frecventă clasă,Ce capacitate de decodare are NVR-ul?,nvr,camere,False
+q019,rand,fără cod de model,cea mai frecventă clasă,Ce lățime de bandă are NVR-ul?,nvr,camere,False
+q020,rand,fără cod de model,cea mai frecventă clasă,Câte camere pot fi conectate la NVR-ul?,nvr,camere,False
+q021,rand,fără cod de model,cea mai frecventă clasă,Ce rezoluții de cameră acceptă NVR-ul?,nvr,camere,False
+q022,rand,fără cod de model,cea mai frecventă clasă,Ce dimensiuni are NVR-ul?,nvr,camere,False
+q023,rand,fără cod de model,cea mai frecventă clasă,Ce ieșiri video are NVR-ul?,nvr,camere,False
+q024,rand,fără cod de model,cea mai frecventă clasă,Câte hard diskuri suportă NVR-ul?,nvr,camere,False
+q025,rand,fără cod de model,cea mai frecventă clasă,Cât consumă NVR-ul?,nvr,camere,False
+q026,rand,fără cod de model,cea mai frecventă clasă,Câte porturi USB are NVR-ul?,nvr,camere,False
+q027,rand,fără cod de model,cea mai frecventă clasă,Câte intrări de alarmă are NVR-ul?,nvr,camere,False
+q028,rand,fără cod de model,cea mai frecventă clasă,Ce putere PoE oferă switch-ul?,switch,camere,False
+q029,rand,fără cod de model,cea mai frecventă clasă,Ce standarde PoE suportă switch-ul?,switch,camere,False
+q030,rand,fără cod de model,cea mai frecventă clasă,Switch-ul este de nivel 2 sau de nivel 3?,switch,camere,False
+q031,rand,fără cod de model,cea mai frecventă clasă,Ce rată de transfer a pachetelor are switch-ul?,switch,camere,False
+q032,rand,fără cod de model,cea mai frecventă clasă,Cât consumă switch-ul?,switch,camere,False
+q033,rand,fără cod de model,cea mai frecventă clasă,Câte adrese MAC poate memora switch-ul?,switch,camere,False
+q034,rand,fără cod de model,cea mai frecventă clasă,La ce temperaturi funcționează switch-ul?,switch,camere,False
+q035,rand,fără cod de model,cea mai frecventă clasă,Ce capacitate de comutare are switch-ul?,switch,camere,False
+q036,rand,fără cod de model,cea mai frecventă clasă,Ce alimentare folosește switch-ul?,switch,camere,False
+q037,rand,fără cod de model,cea mai frecventă clasă,are Wi-Fi?,interfoane,camere,False
+q038,rand,fără cod de model,cea mai frecventă clasă,Ce card de memorie acceptă?,interfoane,camere,False
+q039,rand,fără cod de model,cea mai frecventă clasă,Ce port de rețea are?,interfoane,camere,False
+q040,rand,fără cod de model,cea mai frecventă clasă,Cât consumă?,interfoane,camere,False
+q041,rand,fără cod de model,cea mai frecventă clasă,La ce temperaturi funcționează?,interfoane,camere,False
+q042,rand,fără cod de model,cea mai frecventă clasă,Ce ecran are?,interfoane,camere,False
+q043,rand,fără cod de model,cea mai frecventă clasă,Ce grad de protecție are?,interfoane,camere,False
+q044,rand,fără cod de model,cea mai frecventă clasă,Ce cameră are interfonul?,interfoane,camere,False
+q045,grupa,fără cod de model,cea mai frecventă clasă,Ce porturi are camera?,camere,camere,True
+q046,grupa,fără cod de model,cea mai frecventă clasă,Ce funcții inteligente are camera?,camere,camere,True
+q047,grupa,fără cod de model,cea mai frecventă clasă,În ce condiții de mediu poate fi folosită camera?,camere,camere,True
+q048,grupa,fără cod de model,cea mai frecventă clasă,Ce caracteristici are obiectivul camerei?,camere,camere,True
+q049,grupa,fără cod de model,cea mai frecventă clasă,Ce porturi are NVR-ul?,nvr,camere,False
+q050,grupa,fără cod de model,cea mai frecventă clasă,Ce funcții AI are NVR-ul?,nvr,camere,False
+q051,grupa,fără cod de model,cea mai frecventă clasă,Ce tipuri de alarme are NVR-ul?,nvr,camere,False
+q052,grupa,fără cod de model,cea mai frecventă clasă,Ce porturi și ce alimentare are switch-ul?,switch,camere,False
+q053,grupa,fără cod de model,cea mai frecventă clasă,Ce performanțe de comutare are switch-ul?,switch,camere,False
+q054,grupa,fără cod de model,cea mai frecventă clasă,Ce dimensiuni și ce greutate are switch-ul?,switch,camere,False
+q055,grupa,fără cod de model,cea mai frecventă clasă,Ce porturi are?,interfoane,camere,False
+q056,grupa,fără cod de model,cea mai frecventă clasă,"Ce date generale (alimentare, mediu) are?",interfoane,camere,False
+q065,fara_raspuns,fără cod de model,cea mai frecventă clasă,Ce rază IR are camera Dahua?,camere,camere,True
+q066,fara_raspuns,fără cod de model,cea mai frecventă clasă,Ce senzor are camera?,camere,camere,True
+q067,fara_raspuns,fără cod de model,cea mai frecventă clasă,Câte canale are NVR-ul?,nvr,camere,False
+q068,fara_raspuns,fără cod de model,cea mai frecventă clasă,Câte porturi PoE are switch-ul?,switch,camere,False
+q069,fara_raspuns,fără cod de model,cea mai frecventă clasă,Ce ecran are monitorul?,interfoane,camere,False
+q070,fara_raspuns,fără cod de model,cea mai frecventă clasă,Ce distanță focală are camera?,camere,camere,True
+q071,fara_raspuns,fără cod de model,cea mai frecventă clasă,Cât costă camera?,camere,camere,True
+q072,fara_raspuns,fără cod de model,cea mai frecventă clasă,Ce garanție are NVR-ul?,nvr,camere,False
+q073,fara_raspuns,fără cod de model,cea mai frecventă clasă,În ce țară este fabricat switch-ul?,switch,camere,False
+q074,fara_raspuns,fără cod de model,cea mai frecventă clasă,Când a fost lansată camera?,camere,camere,True
+q075,fara_raspuns,fără cod de model,cea mai frecventă clasă,Care este cea mai nouă versiune de firmware pentru?,nvr,camere,False
+q076,fara_raspuns,fără cod de model,cea mai frecventă clasă,Cât costă kitul de interfon?,interfoane,camere,False
+q077,fara_raspuns,fără cod de model,cea mai frecventă clasă,Ce rezoluție are camera Hikvision?,camere,camere,True
+q078,fara_raspuns,fără cod de model,cea mai frecventă clasă,Câte canale are NVR-ul Uniview?,nvr,camere,False
+q079,fara_raspuns,fără cod de model,cea mai frecventă clasă,Ce rază IR are camera Axis?,camere,camere,True
+q083,procedura,fără cod de model,cea mai frecventă clasă,Cum mă conectez prima dată la interfața switch-ului?,switch,camere,False
+q084,procedura,fără cod de model,cea mai frecventă clasă,Am uitat parola la switch-ul Cum o pot reseta?,switch,camere,False
+q085,procedura,fără cod de model,cea mai frecventă clasă,Cum pot vedea pe telefon camerele conectate la NVR-ul?,nvr,camere,False
+q086,procedura,fără cod de model,cea mai frecventă clasă,Cum pot adăuga în NVR-ul camere de la alți producători?,nvr,camere,False
+q087,procedura,fără cod de model,cea mai frecventă clasă,Cum se poate monta camera?,camere,camere,True
+q088,procedura,fără cod de model,cea mai frecventă clasă,Cum resetez camera?,camere,camere,True
+q089,procedura,fără cod de model,cea mai frecventă clasă,Cum se deschide ușa cu kitul de interfon?,interfoane,camere,False
+q090,fara_raspuns,fără cod de model,cea mai frecventă clasă,Am uitat parola la NVR / XVR / HCVR. Ce pot face?,nvr,camere,False
+q091,fara_raspuns,fără cod de model,cea mai frecventă clasă,Cum resetez parola de administrator la NVR-ul?,nvr,camere,False
+q092,fara_raspuns,fără cod de model,cea mai frecventă clasă,Ce fac dacă NVR-ul nu mai pornește?,nvr,camere,False
+q093,fara_raspuns,fără cod de model,cea mai frecventă clasă,De ce camera nu mai apare în rețea?,camere,camere,True
+q094,fara_raspuns,fără cod de model,cea mai frecventă clasă,Cum schimb parola camerei?,camere,camere,True
+q001,rand,fără cod de model,TF-IDF + Naive Bayes,Ce port de rețea are camera?,camere,nvr,False
+q002,rand,fără cod de model,TF-IDF + Naive Bayes,Ce opțiuni de stocare are camera?,camere,nvr,False
+q003,rand,fără cod de model,TF-IDF + Naive Bayes,Ce tip de obiectiv are camera?,camere,nvr,False
+q004,rand,fără cod de model,TF-IDF + Naive Bayes,Ce rază de iluminare IR are camera?,camere,camere,True
+q005,rand,fără cod de model,TF-IDF + Naive Bayes,Din ce material e carcasa camerei?,camere,switch,False
+q006,rand,fără cod de model,TF-IDF + Naive Bayes,În ce interval de temperatură funcționează camera?,camere,nvr,False
+q007,rand,fără cod de model,TF-IDF + Naive Bayes,Ce WDR are camera?,camere,camere,True
+q008,rand,fără cod de model,TF-IDF + Naive Bayes,Ce distanță focală are obiectivul camerei?,camere,camere,True
+q009,rand,fără cod de model,TF-IDF + Naive Bayes,Ce grad de protecție are camera?,camere,nvr,False
+q010,rand,fără cod de model,TF-IDF + Naive Bayes,Cât cântărește camera?,camere,camere,True
+q011,rand,fără cod de model,TF-IDF + Naive Bayes,La ce iluminare minimă poate filma camera?,camere,nvr,False
+q012,rand,fără cod de model,TF-IDF + Naive Bayes,Ce senzor de imagine folosește camera?,camere,nvr,False
+q013,rand,fără cod de model,TF-IDF + Naive Bayes,Ce unghi de vizualizare are camera?,camere,nvr,False
+q014,rand,fără cod de model,TF-IDF + Naive Bayes,Camera are microfon încorporat?,camere,camere,True
+q015,rand,fără cod de model,TF-IDF + Naive Bayes,Care este rezoluția maximă a camerei?,camere,camere,True
+q016,rand,fără cod de model,TF-IDF + Naive Bayes,Cât consumă camera?,camere,camere,True
+q017,rand,fără cod de model,TF-IDF + Naive Bayes,Cum se alimentează NVR-ul?,nvr,camere,False
+q018,rand,fără cod de model,TF-IDF + Naive Bayes,Ce capacitate de decodare are NVR-ul?,nvr,nvr,True
+q019,rand,fără cod de model,TF-IDF + Naive Bayes,Ce lățime de bandă are NVR-ul?,nvr,nvr,True
+q020,rand,fără cod de model,TF-IDF + Naive Bayes,Câte camere pot fi conectate la NVR-ul?,nvr,nvr,True
+q021,rand,fără cod de model,TF-IDF + Naive Bayes,Ce rezoluții de cameră acceptă NVR-ul?,nvr,nvr,True
+q022,rand,fără cod de model,TF-IDF + Naive Bayes,Ce dimensiuni are NVR-ul?,nvr,camere,False
+q023,rand,fără cod de model,TF-IDF + Naive Bayes,Ce ieșiri video are NVR-ul?,nvr,camere,False
+q024,rand,fără cod de model,TF-IDF + Naive Bayes,Câte hard diskuri suportă NVR-ul?,nvr,camere,False
+q025,rand,fără cod de model,TF-IDF + Naive Bayes,Cât consumă NVR-ul?,nvr,camere,False
+q026,rand,fără cod de model,TF-IDF + Naive Bayes,Câte porturi USB are NVR-ul?,nvr,nvr,True
+q027,rand,fără cod de model,TF-IDF + Naive Bayes,Câte intrări de alarmă are NVR-ul?,nvr,nvr,True
+q028,rand,fără cod de model,TF-IDF + Naive Bayes,Ce putere PoE oferă switch-ul?,switch,camere,False
+q029,rand,fără cod de model,TF-IDF + Naive Bayes,Ce standarde PoE suportă switch-ul?,switch,camere,False
+q030,rand,fără cod de model,TF-IDF + Naive Bayes,Switch-ul este de nivel 2 sau de nivel 3?,switch,nvr,False
+q031,rand,fără cod de model,TF-IDF + Naive Bayes,Ce rată de transfer a pachetelor are switch-ul?,switch,camere,False
+q032,rand,fără cod de model,TF-IDF + Naive Bayes,Cât consumă switch-ul?,switch,camere,False
+q033,rand,fără cod de model,TF-IDF + Naive Bayes,Câte adrese MAC poate memora switch-ul?,switch,switch,True
+q034,rand,fără cod de model,TF-IDF + Naive Bayes,La ce temperaturi funcționează switch-ul?,switch,camere,False
+q035,rand,fără cod de model,TF-IDF + Naive Bayes,Ce capacitate de comutare are switch-ul?,switch,nvr,False
+q036,rand,fără cod de model,TF-IDF + Naive Bayes,Ce alimentare folosește switch-ul?,switch,camere,False
+q037,rand,fără cod de model,TF-IDF + Naive Bayes,are Wi-Fi?,interfoane,interfoane,True
+q038,rand,fără cod de model,TF-IDF + Naive Bayes,Ce card de memorie acceptă?,interfoane,camere,False
+q039,rand,fără cod de model,TF-IDF + Naive Bayes,Ce port de rețea are?,interfoane,nvr,False
+q040,rand,fără cod de model,TF-IDF + Naive Bayes,Cât consumă?,interfoane,camere,False
+q041,rand,fără cod de model,TF-IDF + Naive Bayes,La ce temperaturi funcționează?,interfoane,nvr,False
+q042,rand,fără cod de model,TF-IDF + Naive Bayes,Ce ecran are?,interfoane,camere,False
+q043,rand,fără cod de model,TF-IDF + Naive Bayes,Ce grad de protecție are?,interfoane,nvr,False
+q044,rand,fără cod de model,TF-IDF + Naive Bayes,Ce cameră are interfonul?,interfoane,camere,False
+q045,grupa,fără cod de model,TF-IDF + Naive Bayes,Ce porturi are camera?,camere,nvr,False
+q046,grupa,fără cod de model,TF-IDF + Naive Bayes,Ce funcții inteligente are camera?,camere,camere,True
+q047,grupa,fără cod de model,TF-IDF + Naive Bayes,În ce condiții de mediu poate fi folosită camera?,camere,nvr,False
+q048,grupa,fără cod de model,TF-IDF + Naive Bayes,Ce caracteristici are obiectivul camerei?,camere,camere,True
+q049,grupa,fără cod de model,TF-IDF + Naive Bayes,Ce porturi are NVR-ul?,nvr,camere,False
+q050,grupa,fără cod de model,TF-IDF + Naive Bayes,Ce funcții AI are NVR-ul?,nvr,camere,False
+q051,grupa,fără cod de model,TF-IDF + Naive Bayes,Ce tipuri de alarme are NVR-ul?,nvr,camere,False
+q052,grupa,fără cod de model,TF-IDF + Naive Bayes,Ce porturi și ce alimentare are switch-ul?,switch,nvr,False
+q053,grupa,fără cod de model,TF-IDF + Naive Bayes,Ce performanțe de comutare are switch-ul?,switch,camere,False
+q054,grupa,fără cod de model,TF-IDF + Naive Bayes,Ce dimensiuni și ce greutate are switch-ul?,switch,nvr,False
+q055,grupa,fără cod de model,TF-IDF + Naive Bayes,Ce porturi are?,interfoane,nvr,False
+q056,grupa,fără cod de model,TF-IDF + Naive Bayes,"Ce date generale (alimentare, mediu) are?",interfoane,nvr,False
+q065,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,Ce rază IR are camera Dahua?,camere,camere,True
+q066,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,Ce senzor are camera?,camere,camere,True
+q067,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,Câte canale are NVR-ul?,nvr,nvr,True
+q068,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,Câte porturi PoE are switch-ul?,switch,switch,True
+q069,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,Ce ecran are monitorul?,interfoane,camere,False
+q070,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,Ce distanță focală are camera?,camere,camere,True
+q071,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,Cât costă camera?,camere,camere,True
+q072,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,Ce garanție are NVR-ul?,nvr,camere,False
+q073,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,În ce țară este fabricat switch-ul?,switch,camere,False
+q074,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,Când a fost lansată camera?,camere,camere,True
+q075,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,Care este cea mai nouă versiune de firmware pentru?,nvr,camere,False
+q076,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,Cât costă kitul de interfon?,interfoane,nvr,False
+q077,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,Ce rezoluție are camera Hikvision?,camere,camere,True
+q078,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,Câte canale are NVR-ul Uniview?,nvr,nvr,True
+q079,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,Ce rază IR are camera Axis?,camere,camere,True
+q083,procedura,fără cod de model,TF-IDF + Naive Bayes,Cum mă conectez prima dată la interfața switch-ului?,switch,camere,False
+q084,procedura,fără cod de model,TF-IDF + Naive Bayes,Am uitat parola la switch-ul Cum o pot reseta?,switch,nvr,False
+q085,procedura,fără cod de model,TF-IDF + Naive Bayes,Cum pot vedea pe telefon camerele conectate la NVR-ul?,nvr,nvr,True
+q086,procedura,fără cod de model,TF-IDF + Naive Bayes,Cum pot adăuga în NVR-ul camere de la alți producători?,nvr,nvr,True
+q087,procedura,fără cod de model,TF-IDF + Naive Bayes,Cum se poate monta camera?,camere,camere,True
+q088,procedura,fără cod de model,TF-IDF + Naive Bayes,Cum resetez camera?,camere,camere,True
+q089,procedura,fără cod de model,TF-IDF + Naive Bayes,Cum se deschide ușa cu kitul de interfon?,interfoane,nvr,False
+q090,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,Am uitat parola la NVR / XVR / HCVR. Ce pot face?,nvr,nvr,True
+q091,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,Cum resetez parola de administrator la NVR-ul?,nvr,nvr,True
+q092,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,Ce fac dacă NVR-ul nu mai pornește?,nvr,camere,False
+q093,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,De ce camera nu mai apare în rețea?,camere,nvr,False
+q094,fara_raspuns,fără cod de model,TF-IDF + Naive Bayes,Cum schimb parola camerei?,camere,camere,True
+q001,rand,fără cod de model,TF-IDF + LogReg,Ce port de rețea are camera?,camere,nvr,False
+q002,rand,fără cod de model,TF-IDF + LogReg,Ce opțiuni de stocare are camera?,camere,camere,True
+q003,rand,fără cod de model,TF-IDF + LogReg,Ce tip de obiectiv are camera?,camere,nvr,False
+q004,rand,fără cod de model,TF-IDF + LogReg,Ce rază de iluminare IR are camera?,camere,camere,True
+q005,rand,fără cod de model,TF-IDF + LogReg,Din ce material e carcasa camerei?,camere,camere,True
+q006,rand,fără cod de model,TF-IDF + LogReg,În ce interval de temperatură funcționează camera?,camere,camere,True
+q007,rand,fără cod de model,TF-IDF + LogReg,Ce WDR are camera?,camere,camere,True
+q008,rand,fără cod de model,TF-IDF + LogReg,Ce distanță focală are obiectivul camerei?,camere,camere,True
+q009,rand,fără cod de model,TF-IDF + LogReg,Ce grad de protecție are camera?,camere,nvr,False
+q010,rand,fără cod de model,TF-IDF + LogReg,Cât cântărește camera?,camere,camere,True
+q011,rand,fără cod de model,TF-IDF + LogReg,La ce iluminare minimă poate filma camera?,camere,camere,True
+q012,rand,fără cod de model,TF-IDF + LogReg,Ce senzor de imagine folosește camera?,camere,nvr,False
+q013,rand,fără cod de model,TF-IDF + LogReg,Ce unghi de vizualizare are camera?,camere,nvr,False
+q014,rand,fără cod de model,TF-IDF + LogReg,Camera are microfon încorporat?,camere,camere,True
+q015,rand,fără cod de model,TF-IDF + LogReg,Care este rezoluția maximă a camerei?,camere,camere,True
+q016,rand,fără cod de model,TF-IDF + LogReg,Cât consumă camera?,camere,camere,True
+q017,rand,fără cod de model,TF-IDF + LogReg,Cum se alimentează NVR-ul?,nvr,nvr,True
+q018,rand,fără cod de model,TF-IDF + LogReg,Ce capacitate de decodare are NVR-ul?,nvr,nvr,True
+q019,rand,fără cod de model,TF-IDF + LogReg,Ce lățime de bandă are NVR-ul?,nvr,camere,False
+q020,rand,fără cod de model,TF-IDF + LogReg,Câte camere pot fi conectate la NVR-ul?,nvr,nvr,True
+q021,rand,fără cod de model,TF-IDF + LogReg,Ce rezoluții de cameră acceptă NVR-ul?,nvr,nvr,True
+q022,rand,fără cod de model,TF-IDF + LogReg,Ce dimensiuni are NVR-ul?,nvr,camere,False
+q023,rand,fără cod de model,TF-IDF + LogReg,Ce ieșiri video are NVR-ul?,nvr,nvr,True
+q024,rand,fără cod de model,TF-IDF + LogReg,Câte hard diskuri suportă NVR-ul?,nvr,nvr,True
+q025,rand,fără cod de model,TF-IDF + LogReg,Cât consumă NVR-ul?,nvr,nvr,True
+q026,rand,fără cod de model,TF-IDF + LogReg,Câte porturi USB are NVR-ul?,nvr,nvr,True
+q027,rand,fără cod de model,TF-IDF + LogReg,Câte intrări de alarmă are NVR-ul?,nvr,nvr,True
+q028,rand,fără cod de model,TF-IDF + LogReg,Ce putere PoE oferă switch-ul?,switch,switch,True
+q029,rand,fără cod de model,TF-IDF + LogReg,Ce standarde PoE suportă switch-ul?,switch,switch,True
+q030,rand,fără cod de model,TF-IDF + LogReg,Switch-ul este de nivel 2 sau de nivel 3?,switch,nvr,False
+q031,rand,fără cod de model,TF-IDF + LogReg,Ce rată de transfer a pachetelor are switch-ul?,switch,camere,False
+q032,rand,fără cod de model,TF-IDF + LogReg,Cât consumă switch-ul?,switch,switch,True
+q033,rand,fără cod de model,TF-IDF + LogReg,Câte adrese MAC poate memora switch-ul?,switch,switch,True
+q034,rand,fără cod de model,TF-IDF + LogReg,La ce temperaturi funcționează switch-ul?,switch,switch,True
+q035,rand,fără cod de model,TF-IDF + LogReg,Ce capacitate de comutare are switch-ul?,switch,camere,False
+q036,rand,fără cod de model,TF-IDF + LogReg,Ce alimentare folosește switch-ul?,switch,switch,True
+q037,rand,fără cod de model,TF-IDF + LogReg,are Wi-Fi?,interfoane,interfoane,True
+q038,rand,fără cod de model,TF-IDF + LogReg,Ce card de memorie acceptă?,interfoane,camere,False
+q039,rand,fără cod de model,TF-IDF + LogReg,Ce port de rețea are?,interfoane,nvr,False
+q040,rand,fără cod de model,TF-IDF + LogReg,Cât consumă?,interfoane,camere,False
+q041,rand,fără cod de model,TF-IDF + LogReg,La ce temperaturi funcționează?,interfoane,camere,False
+q042,rand,fără cod de model,TF-IDF + LogReg,Ce ecran are?,interfoane,camere,False
+q043,rand,fără cod de model,TF-IDF + LogReg,Ce grad de protecție are?,interfoane,camere,False
+q044,rand,fără cod de model,TF-IDF + LogReg,Ce cameră are interfonul?,interfoane,camere,False
+q045,grupa,fără cod de model,TF-IDF + LogReg,Ce porturi are camera?,camere,camere,True
+q046,grupa,fără cod de model,TF-IDF + LogReg,Ce funcții inteligente are camera?,camere,camere,True
+q047,grupa,fără cod de model,TF-IDF + LogReg,În ce condiții de mediu poate fi folosită camera?,camere,camere,True
+q048,grupa,fără cod de model,TF-IDF + LogReg,Ce caracteristici are obiectivul camerei?,camere,camere,True
+q049,grupa,fără cod de model,TF-IDF + LogReg,Ce porturi are NVR-ul?,nvr,camere,False
+q050,grupa,fără cod de model,TF-IDF + LogReg,Ce funcții AI are NVR-ul?,nvr,nvr,True
+q051,grupa,fără cod de model,TF-IDF + LogReg,Ce tipuri de alarme are NVR-ul?,nvr,nvr,True
+q052,grupa,fără cod de model,TF-IDF + LogReg,Ce porturi și ce alimentare are switch-ul?,switch,camere,False
+q053,grupa,fără cod de model,TF-IDF + LogReg,Ce performanțe de comutare are switch-ul?,switch,camere,False
+q054,grupa,fără cod de model,TF-IDF + LogReg,Ce dimensiuni și ce greutate are switch-ul?,switch,camere,False
+q055,grupa,fără cod de model,TF-IDF + LogReg,Ce porturi are?,interfoane,camere,False
+q056,grupa,fără cod de model,TF-IDF + LogReg,"Ce date generale (alimentare, mediu) are?",interfoane,camere,False
+q065,fara_raspuns,fără cod de model,TF-IDF + LogReg,Ce rază IR are camera Dahua?,camere,camere,True
+q066,fara_raspuns,fără cod de model,TF-IDF + LogReg,Ce senzor are camera?,camere,camere,True
+q067,fara_raspuns,fără cod de model,TF-IDF + LogReg,Câte canale are NVR-ul?,nvr,nvr,True
+q068,fara_raspuns,fără cod de model,TF-IDF + LogReg,Câte porturi PoE are switch-ul?,switch,switch,True
+q069,fara_raspuns,fără cod de model,TF-IDF + LogReg,Ce ecran are monitorul?,interfoane,camere,False
+q070,fara_raspuns,fără cod de model,TF-IDF + LogReg,Ce distanță focală are camera?,camere,camere,True
+q071,fara_raspuns,fără cod de model,TF-IDF + LogReg,Cât costă camera?,camere,camere,True
+q072,fara_raspuns,fără cod de model,TF-IDF + LogReg,Ce garanție are NVR-ul?,nvr,camere,False
+q073,fara_raspuns,fără cod de model,TF-IDF + LogReg,În ce țară este fabricat switch-ul?,switch,camere,False
+q074,fara_raspuns,fără cod de model,TF-IDF + LogReg,Când a fost lansată camera?,camere,nvr,False
+q075,fara_raspuns,fără cod de model,TF-IDF + LogReg,Care este cea mai nouă versiune de firmware pentru?,nvr,camere,False
+q076,fara_raspuns,fără cod de model,TF-IDF + LogReg,Cât costă kitul de interfon?,interfoane,nvr,False
+q077,fara_raspuns,fără cod de model,TF-IDF + LogReg,Ce rezoluție are camera Hikvision?,camere,camere,True
+q078,fara_raspuns,fără cod de model,TF-IDF + LogReg,Câte canale are NVR-ul Uniview?,nvr,nvr,True
+q079,fara_raspuns,fără cod de model,TF-IDF + LogReg,Ce rază IR are camera Axis?,camere,camere,True
+q083,procedura,fără cod de model,TF-IDF + LogReg,Cum mă conectez prima dată la interfața switch-ului?,switch,switch,True
+q084,procedura,fără cod de model,TF-IDF + LogReg,Am uitat parola la switch-ul Cum o pot reseta?,switch,switch,True
+q085,procedura,fără cod de model,TF-IDF + LogReg,Cum pot vedea pe telefon camerele conectate la NVR-ul?,nvr,nvr,True
+q086,procedura,fără cod de model,TF-IDF + LogReg,Cum pot adăuga în NVR-ul camere de la alți producători?,nvr,nvr,True
+q087,procedura,fără cod de model,TF-IDF + LogReg,Cum se poate monta camera?,camere,nvr,False
+q088,procedura,fără cod de model,TF-IDF + LogReg,Cum resetez camera?,camere,nvr,False
+q089,procedura,fără cod de model,TF-IDF + LogReg,Cum se deschide ușa cu kitul de interfon?,interfoane,nvr,False
+q090,fara_raspuns,fără cod de model,TF-IDF + LogReg,Am uitat parola la NVR / XVR / HCVR. Ce pot face?,nvr,nvr,True
+q091,fara_raspuns,fără cod de model,TF-IDF + LogReg,Cum resetez parola de administrator la NVR-ul?,nvr,nvr,True
+q092,fara_raspuns,fără cod de model,TF-IDF + LogReg,Ce fac dacă NVR-ul nu mai pornește?,nvr,camere,False
+q093,fara_raspuns,fără cod de model,TF-IDF + LogReg,De ce camera nu mai apare în rețea?,camere,camere,True
+q094,fara_raspuns,fără cod de model,TF-IDF + LogReg,Cum schimb parola camerei?,camere,camere,True
+q001,rand,fără cod de model,TF-IDF + SVM,Ce port de rețea are camera?,camere,nvr,False
+q002,rand,fără cod de model,TF-IDF + SVM,Ce opțiuni de stocare are camera?,camere,camere,True
+q003,rand,fără cod de model,TF-IDF + SVM,Ce tip de obiectiv are camera?,camere,camere,True
+q004,rand,fără cod de model,TF-IDF + SVM,Ce rază de iluminare IR are camera?,camere,camere,True
+q005,rand,fără cod de model,TF-IDF + SVM,Din ce material e carcasa camerei?,camere,camere,True
+q006,rand,fără cod de model,TF-IDF + SVM,În ce interval de temperatură funcționează camera?,camere,camere,True
+q007,rand,fără cod de model,TF-IDF + SVM,Ce WDR are camera?,camere,camere,True
+q008,rand,fără cod de model,TF-IDF + SVM,Ce distanță focală are obiectivul camerei?,camere,camere,True
+q009,rand,fără cod de model,TF-IDF + SVM,Ce grad de protecție are camera?,camere,nvr,False
+q010,rand,fără cod de model,TF-IDF + SVM,Cât cântărește camera?,camere,camere,True
+q011,rand,fără cod de model,TF-IDF + SVM,La ce iluminare minimă poate filma camera?,camere,camere,True
+q012,rand,fără cod de model,TF-IDF + SVM,Ce senzor de imagine folosește camera?,camere,nvr,False
+q013,rand,fără cod de model,TF-IDF + SVM,Ce unghi de vizualizare are camera?,camere,camere,True
+q014,rand,fără cod de model,TF-IDF + SVM,Camera are microfon încorporat?,camere,camere,True
+q015,rand,fără cod de model,TF-IDF + SVM,Care este rezoluția maximă a camerei?,camere,camere,True
+q016,rand,fără cod de model,TF-IDF + SVM,Cât consumă camera?,camere,camere,True
+q017,rand,fără cod de model,TF-IDF + SVM,Cum se alimentează NVR-ul?,nvr,camere,False
+q018,rand,fără cod de model,TF-IDF + SVM,Ce capacitate de decodare are NVR-ul?,nvr,camere,False
+q019,rand,fără cod de model,TF-IDF + SVM,Ce lățime de bandă are NVR-ul?,nvr,camere,False
+q020,rand,fără cod de model,TF-IDF + SVM,Câte camere pot fi conectate la NVR-ul?,nvr,nvr,True
+q021,rand,fără cod de model,TF-IDF + SVM,Ce rezoluții de cameră acceptă NVR-ul?,nvr,nvr,True
+q022,rand,fără cod de model,TF-IDF + SVM,Ce dimensiuni are NVR-ul?,nvr,camere,False
+q023,rand,fără cod de model,TF-IDF + SVM,Ce ieșiri video are NVR-ul?,nvr,camere,False
+q024,rand,fără cod de model,TF-IDF + SVM,Câte hard diskuri suportă NVR-ul?,nvr,camere,False
+q025,rand,fără cod de model,TF-IDF + SVM,Cât consumă NVR-ul?,nvr,camere,False
+q026,rand,fără cod de model,TF-IDF + SVM,Câte porturi USB are NVR-ul?,nvr,nvr,True
+q027,rand,fără cod de model,TF-IDF + SVM,Câte intrări de alarmă are NVR-ul?,nvr,nvr,True
+q028,rand,fără cod de model,TF-IDF + SVM,Ce putere PoE oferă switch-ul?,switch,switch,True
+q029,rand,fără cod de model,TF-IDF + SVM,Ce standarde PoE suportă switch-ul?,switch,switch,True
+q030,rand,fără cod de model,TF-IDF + SVM,Switch-ul este de nivel 2 sau de nivel 3?,switch,camere,False
+q031,rand,fără cod de model,TF-IDF + SVM,Ce rată de transfer a pachetelor are switch-ul?,switch,camere,False
+q032,rand,fără cod de model,TF-IDF + SVM,Cât consumă switch-ul?,switch,switch,True
+q033,rand,fără cod de model,TF-IDF + SVM,Câte adrese MAC poate memora switch-ul?,switch,switch,True
+q034,rand,fără cod de model,TF-IDF + SVM,La ce temperaturi funcționează switch-ul?,switch,switch,True
+q035,rand,fără cod de model,TF-IDF + SVM,Ce capacitate de comutare are switch-ul?,switch,camere,False
+q036,rand,fără cod de model,TF-IDF + SVM,Ce alimentare folosește switch-ul?,switch,camere,False
+q037,rand,fără cod de model,TF-IDF + SVM,are Wi-Fi?,interfoane,interfoane,True
+q038,rand,fără cod de model,TF-IDF + SVM,Ce card de memorie acceptă?,interfoane,camere,False
+q039,rand,fără cod de model,TF-IDF + SVM,Ce port de rețea are?,interfoane,camere,False
+q040,rand,fără cod de model,TF-IDF + SVM,Cât consumă?,interfoane,camere,False
+q041,rand,fără cod de model,TF-IDF + SVM,La ce temperaturi funcționează?,interfoane,camere,False
+q042,rand,fără cod de model,TF-IDF + SVM,Ce ecran are?,interfoane,camere,False
+q043,rand,fără cod de model,TF-IDF + SVM,Ce grad de protecție are?,interfoane,camere,False
+q044,rand,fără cod de model,TF-IDF + SVM,Ce cameră are interfonul?,interfoane,camere,False
+q045,grupa,fără cod de model,TF-IDF + SVM,Ce porturi are camera?,camere,camere,True
+q046,grupa,fără cod de model,TF-IDF + SVM,Ce funcții inteligente are camera?,camere,camere,True
+q047,grupa,fără cod de model,TF-IDF + SVM,În ce condiții de mediu poate fi folosită camera?,camere,camere,True
+q048,grupa,fără cod de model,TF-IDF + SVM,Ce caracteristici are obiectivul camerei?,camere,camere,True
+q049,grupa,fără cod de model,TF-IDF + SVM,Ce porturi are NVR-ul?,nvr,camere,False
+q050,grupa,fără cod de model,TF-IDF + SVM,Ce funcții AI are NVR-ul?,nvr,nvr,True
+q051,grupa,fără cod de model,TF-IDF + SVM,Ce tipuri de alarme are NVR-ul?,nvr,nvr,True
+q052,grupa,fără cod de model,TF-IDF + SVM,Ce porturi și ce alimentare are switch-ul?,switch,camere,False
+q053,grupa,fără cod de model,TF-IDF + SVM,Ce performanțe de comutare are switch-ul?,switch,camere,False
+q054,grupa,fără cod de model,TF-IDF + SVM,Ce dimensiuni și ce greutate are switch-ul?,switch,camere,False
+q055,grupa,fără cod de model,TF-IDF + SVM,Ce porturi are?,interfoane,camere,False
+q056,grupa,fără cod de model,TF-IDF + SVM,"Ce date generale (alimentare, mediu) are?",interfoane,camere,False
+q065,fara_raspuns,fără cod de model,TF-IDF + SVM,Ce rază IR are camera Dahua?,camere,camere,True
+q066,fara_raspuns,fără cod de model,TF-IDF + SVM,Ce senzor are camera?,camere,camere,True
+q067,fara_raspuns,fără cod de model,TF-IDF + SVM,Câte canale are NVR-ul?,nvr,nvr,True
+q068,fara_raspuns,fără cod de model,TF-IDF + SVM,Câte porturi PoE are switch-ul?,switch,switch,True
+q069,fara_raspuns,fără cod de model,TF-IDF + SVM,Ce ecran are monitorul?,interfoane,camere,False
+q070,fara_raspuns,fără cod de model,TF-IDF + SVM,Ce distanță focală are camera?,camere,camere,True
+q071,fara_raspuns,fără cod de model,TF-IDF + SVM,Cât costă camera?,camere,camere,True
+q072,fara_raspuns,fără cod de model,TF-IDF + SVM,Ce garanție are NVR-ul?,nvr,camere,False
+q073,fara_raspuns,fără cod de model,TF-IDF + SVM,În ce țară este fabricat switch-ul?,switch,camere,False
+q074,fara_raspuns,fără cod de model,TF-IDF + SVM,Când a fost lansată camera?,camere,camere,True
+q075,fara_raspuns,fără cod de model,TF-IDF + SVM,Care este cea mai nouă versiune de firmware pentru?,nvr,camere,False
+q076,fara_raspuns,fără cod de model,TF-IDF + SVM,Cât costă kitul de interfon?,interfoane,camere,False
+q077,fara_raspuns,fără cod de model,TF-IDF + SVM,Ce rezoluție are camera Hikvision?,camere,camere,True
+q078,fara_raspuns,fără cod de model,TF-IDF + SVM,Câte canale are NVR-ul Uniview?,nvr,nvr,True
+q079,fara_raspuns,fără cod de model,TF-IDF + SVM,Ce rază IR are camera Axis?,camere,camere,True
+q083,procedura,fără cod de model,TF-IDF + SVM,Cum mă conectez prima dată la interfața switch-ului?,switch,switch,True
+q084,procedura,fără cod de model,TF-IDF + SVM,Am uitat parola la switch-ul Cum o pot reseta?,switch,switch,True
+q085,procedura,fără cod de model,TF-IDF + SVM,Cum pot vedea pe telefon camerele conectate la NVR-ul?,nvr,camere,False
+q086,procedura,fără cod de model,TF-IDF + SVM,Cum pot adăuga în NVR-ul camere de la alți producători?,nvr,nvr,True
+q087,procedura,fără cod de model,TF-IDF + SVM,Cum se poate monta camera?,camere,camere,True
+q088,procedura,fără cod de model,TF-IDF + SVM,Cum resetez camera?,camere,camere,True
+q089,procedura,fără cod de model,TF-IDF + SVM,Cum se deschide ușa cu kitul de interfon?,interfoane,nvr,False
+q090,fara_raspuns,fără cod de model,TF-IDF + SVM,Am uitat parola la NVR / XVR / HCVR. Ce pot face?,nvr,nvr,True
+q091,fara_raspuns,fără cod de model,TF-IDF + SVM,Cum resetez parola de administrator la NVR-ul?,nvr,nvr,True
+q092,fara_raspuns,fără cod de model,TF-IDF + SVM,Ce fac dacă NVR-ul nu mai pornește?,nvr,camere,False
+q093,fara_raspuns,fără cod de model,TF-IDF + SVM,De ce camera nu mai apare în rețea?,camere,camere,True
+q094,fara_raspuns,fără cod de model,TF-IDF + SVM,Cum schimb parola camerei?,camere,camere,True
+q001,rand,fără cod de model,bge-m3 + LogReg,Ce port de rețea are camera?,camere,camere,True
+q002,rand,fără cod de model,bge-m3 + LogReg,Ce opțiuni de stocare are camera?,camere,nvr,False
+q003,rand,fără cod de model,bge-m3 + LogReg,Ce tip de obiectiv are camera?,camere,camere,True
+q004,rand,fără cod de model,bge-m3 + LogReg,Ce rază de iluminare IR are camera?,camere,camere,True
+q005,rand,fără cod de model,bge-m3 + LogReg,Din ce material e carcasa camerei?,camere,interfoane,False
+q006,rand,fără cod de model,bge-m3 + LogReg,În ce interval de temperatură funcționează camera?,camere,interfoane,False
+q007,rand,fără cod de model,bge-m3 + LogReg,Ce WDR are camera?,camere,camere,True
+q008,rand,fără cod de model,bge-m3 + LogReg,Ce distanță focală are obiectivul camerei?,camere,camere,True
+q009,rand,fără cod de model,bge-m3 + LogReg,Ce grad de protecție are camera?,camere,camere,True
+q010,rand,fără cod de model,bge-m3 + LogReg,Cât cântărește camera?,camere,camere,True
+q011,rand,fără cod de model,bge-m3 + LogReg,La ce iluminare minimă poate filma camera?,camere,camere,True
+q012,rand,fără cod de model,bge-m3 + LogReg,Ce senzor de imagine folosește camera?,camere,camere,True
+q013,rand,fără cod de model,bge-m3 + LogReg,Ce unghi de vizualizare are camera?,camere,camere,True
+q014,rand,fără cod de model,bge-m3 + LogReg,Camera are microfon încorporat?,camere,camere,True
+q015,rand,fără cod de model,bge-m3 + LogReg,Care este rezoluția maximă a camerei?,camere,camere,True
+q016,rand,fără cod de model,bge-m3 + LogReg,Cât consumă camera?,camere,camere,True
+q017,rand,fără cod de model,bge-m3 + LogReg,Cum se alimentează NVR-ul?,nvr,nvr,True
+q018,rand,fără cod de model,bge-m3 + LogReg,Ce capacitate de decodare are NVR-ul?,nvr,nvr,True
+q019,rand,fără cod de model,bge-m3 + LogReg,Ce lățime de bandă are NVR-ul?,nvr,nvr,True
+q020,rand,fără cod de model,bge-m3 + LogReg,Câte camere pot fi conectate la NVR-ul?,nvr,nvr,True
+q021,rand,fără cod de model,bge-m3 + LogReg,Ce rezoluții de cameră acceptă NVR-ul?,nvr,nvr,True
+q022,rand,fără cod de model,bge-m3 + LogReg,Ce dimensiuni are NVR-ul?,nvr,nvr,True
+q023,rand,fără cod de model,bge-m3 + LogReg,Ce ieșiri video are NVR-ul?,nvr,nvr,True
+q024,rand,fără cod de model,bge-m3 + LogReg,Câte hard diskuri suportă NVR-ul?,nvr,nvr,True
+q025,rand,fără cod de model,bge-m3 + LogReg,Cât consumă NVR-ul?,nvr,nvr,True
+q026,rand,fără cod de model,bge-m3 + LogReg,Câte porturi USB are NVR-ul?,nvr,nvr,True
+q027,rand,fără cod de model,bge-m3 + LogReg,Câte intrări de alarmă are NVR-ul?,nvr,nvr,True
+q028,rand,fără cod de model,bge-m3 + LogReg,Ce putere PoE oferă switch-ul?,switch,switch,True
+q029,rand,fără cod de model,bge-m3 + LogReg,Ce standarde PoE suportă switch-ul?,switch,switch,True
+q030,rand,fără cod de model,bge-m3 + LogReg,Switch-ul este de nivel 2 sau de nivel 3?,switch,switch,True
+q031,rand,fără cod de model,bge-m3 + LogReg,Ce rată de transfer a pachetelor are switch-ul?,switch,switch,True
+q032,rand,fără cod de model,bge-m3 + LogReg,Cât consumă switch-ul?,switch,switch,True
+q033,rand,fără cod de model,bge-m3 + LogReg,Câte adrese MAC poate memora switch-ul?,switch,switch,True
+q034,rand,fără cod de model,bge-m3 + LogReg,La ce temperaturi funcționează switch-ul?,switch,switch,True
+q035,rand,fără cod de model,bge-m3 + LogReg,Ce capacitate de comutare are switch-ul?,switch,switch,True
+q036,rand,fără cod de model,bge-m3 + LogReg,Ce alimentare folosește switch-ul?,switch,switch,True
+q037,rand,fără cod de model,bge-m3 + LogReg,are Wi-Fi?,interfoane,camere,False
+q038,rand,fără cod de model,bge-m3 + LogReg,Ce card de memorie acceptă?,interfoane,camere,False
+q039,rand,fără cod de model,bge-m3 + LogReg,Ce port de rețea are?,interfoane,switch,False
+q040,rand,fără cod de model,bge-m3 + LogReg,Cât consumă?,interfoane,camere,False
+q041,rand,fără cod de model,bge-m3 + LogReg,La ce temperaturi funcționează?,interfoane,interfoane,True
+q042,rand,fără cod de model,bge-m3 + LogReg,Ce ecran are?,interfoane,nvr,False
+q043,rand,fără cod de model,bge-m3 + LogReg,Ce grad de protecție are?,interfoane,camere,False
+q044,rand,fără cod de model,bge-m3 + LogReg,Ce cameră are interfonul?,interfoane,interfoane,True
+q045,grupa,fără cod de model,bge-m3 + LogReg,Ce porturi are camera?,camere,camere,True
+q046,grupa,fără cod de model,bge-m3 + LogReg,Ce funcții inteligente are camera?,camere,camere,True
+q047,grupa,fără cod de model,bge-m3 + LogReg,În ce condiții de mediu poate fi folosită camera?,camere,camere,True
+q048,grupa,fără cod de model,bge-m3 + LogReg,Ce caracteristici are obiectivul camerei?,camere,camere,True
+q049,grupa,fără cod de model,bge-m3 + LogReg,Ce porturi are NVR-ul?,nvr,nvr,True
+q050,grupa,fără cod de model,bge-m3 + LogReg,Ce funcții AI are NVR-ul?,nvr,nvr,True
+q051,grupa,fără cod de model,bge-m3 + LogReg,Ce tipuri de alarme are NVR-ul?,nvr,nvr,True
+q052,grupa,fără cod de model,bge-m3 + LogReg,Ce porturi și ce alimentare are switch-ul?,switch,switch,True
+q053,grupa,fără cod de model,bge-m3 + LogReg,Ce performanțe de comutare are switch-ul?,switch,switch,True
+q054,grupa,fără cod de model,bge-m3 + LogReg,Ce dimensiuni și ce greutate are switch-ul?,switch,switch,True
+q055,grupa,fără cod de model,bge-m3 + LogReg,Ce porturi are?,interfoane,switch,False
+q056,grupa,fără cod de model,bge-m3 + LogReg,"Ce date generale (alimentare, mediu) are?",interfoane,nvr,False
+q065,fara_raspuns,fără cod de model,bge-m3 + LogReg,Ce rază IR are camera Dahua?,camere,camere,True
+q066,fara_raspuns,fără cod de model,bge-m3 + LogReg,Ce senzor are camera?,camere,camere,True
+q067,fara_raspuns,fără cod de model,bge-m3 + LogReg,Câte canale are NVR-ul?,nvr,nvr,True
+q068,fara_raspuns,fără cod de model,bge-m3 + LogReg,Câte porturi PoE are switch-ul?,switch,switch,True
+q069,fara_raspuns,fără cod de model,bge-m3 + LogReg,Ce ecran are monitorul?,interfoane,nvr,False
+q070,fara_raspuns,fără cod de model,bge-m3 + LogReg,Ce distanță focală are camera?,camere,camere,True
+q071,fara_raspuns,fără cod de model,bge-m3 + LogReg,Cât costă camera?,camere,camere,True
+q072,fara_raspuns,fără cod de model,bge-m3 + LogReg,Ce garanție are NVR-ul?,nvr,nvr,True
+q073,fara_raspuns,fără cod de model,bge-m3 + LogReg,În ce țară este fabricat switch-ul?,switch,switch,True
+q074,fara_raspuns,fără cod de model,bge-m3 + LogReg,Când a fost lansată camera?,camere,camere,True
+q075,fara_raspuns,fără cod de model,bge-m3 + LogReg,Care este cea mai nouă versiune de firmware pentru?,nvr,nvr,True
+q076,fara_raspuns,fără cod de model,bge-m3 + LogReg,Cât costă kitul de interfon?,interfoane,camere,False
+q077,fara_raspuns,fără cod de model,bge-m3 + LogReg,Ce rezoluție are camera Hikvision?,camere,camere,True
+q078,fara_raspuns,fără cod de model,bge-m3 + LogReg,Câte canale are NVR-ul Uniview?,nvr,nvr,True
+q079,fara_raspuns,fără cod de model,bge-m3 + LogReg,Ce rază IR are camera Axis?,camere,camere,True
+q083,procedura,fără cod de model,bge-m3 + LogReg,Cum mă conectez prima dată la interfața switch-ului?,switch,switch,True
+q084,procedura,fără cod de model,bge-m3 + LogReg,Am uitat parola la switch-ul Cum o pot reseta?,switch,camere,False
+q085,procedura,fără cod de model,bge-m3 + LogReg,Cum pot vedea pe telefon camerele conectate la NVR-ul?,nvr,nvr,True
+q086,procedura,fără cod de model,bge-m3 + LogReg,Cum pot adăuga în NVR-ul camere de la alți producători?,nvr,nvr,True
+q087,procedura,fără cod de model,bge-m3 + LogReg,Cum se poate monta camera?,camere,camere,True
+q088,procedura,fără cod de model,bge-m3 + LogReg,Cum resetez camera?,camere,camere,True
+q089,procedura,fără cod de model,bge-m3 + LogReg,Cum se deschide ușa cu kitul de interfon?,interfoane,interfoane,True
+q090,fara_raspuns,fără cod de model,bge-m3 + LogReg,Am uitat parola la NVR / XVR / HCVR. Ce pot face?,nvr,nvr,True
+q091,fara_raspuns,fără cod de model,bge-m3 + LogReg,Cum resetez parola de administrator la NVR-ul?,nvr,nvr,True
+q092,fara_raspuns,fără cod de model,bge-m3 + LogReg,Ce fac dacă NVR-ul nu mai pornește?,nvr,nvr,True
+q093,fara_raspuns,fără cod de model,bge-m3 + LogReg,De ce camera nu mai apare în rețea?,camere,nvr,False
+q094,fara_raspuns,fără cod de model,bge-m3 + LogReg,Cum schimb parola camerei?,camere,interfoane,False
+q001,rand,fără cod de model,regula pe cod (fără ML),Ce port de rețea are camera?,camere,camere,True
+q002,rand,fără cod de model,regula pe cod (fără ML),Ce opțiuni de stocare are camera?,camere,camere,True
+q003,rand,fără cod de model,regula pe cod (fără ML),Ce tip de obiectiv are camera?,camere,camere,True
+q004,rand,fără cod de model,regula pe cod (fără ML),Ce rază de iluminare IR are camera?,camere,camere,True
+q005,rand,fără cod de model,regula pe cod (fără ML),Din ce material e carcasa camerei?,camere,camere,True
+q006,rand,fără cod de model,regula pe cod (fără ML),În ce interval de temperatură funcționează camera?,camere,camere,True
+q007,rand,fără cod de model,regula pe cod (fără ML),Ce WDR are camera?,camere,camere,True
+q008,rand,fără cod de model,regula pe cod (fără ML),Ce distanță focală are obiectivul camerei?,camere,camere,True
+q009,rand,fără cod de model,regula pe cod (fără ML),Ce grad de protecție are camera?,camere,camere,True
+q010,rand,fără cod de model,regula pe cod (fără ML),Cât cântărește camera?,camere,camere,True
+q011,rand,fără cod de model,regula pe cod (fără ML),La ce iluminare minimă poate filma camera?,camere,camere,True
+q012,rand,fără cod de model,regula pe cod (fără ML),Ce senzor de imagine folosește camera?,camere,camere,True
+q013,rand,fără cod de model,regula pe cod (fără ML),Ce unghi de vizualizare are camera?,camere,camere,True
+q014,rand,fără cod de model,regula pe cod (fără ML),Camera are microfon încorporat?,camere,camere,True
+q015,rand,fără cod de model,regula pe cod (fără ML),Care este rezoluția maximă a camerei?,camere,camere,True
+q016,rand,fără cod de model,regula pe cod (fără ML),Cât consumă camera?,camere,camere,True
+q017,rand,fără cod de model,regula pe cod (fără ML),Cum se alimentează NVR-ul?,nvr,nvr,True
+q018,rand,fără cod de model,regula pe cod (fără ML),Ce capacitate de decodare are NVR-ul?,nvr,nvr,True
+q019,rand,fără cod de model,regula pe cod (fără ML),Ce lățime de bandă are NVR-ul?,nvr,nvr,True
+q020,rand,fără cod de model,regula pe cod (fără ML),Câte camere pot fi conectate la NVR-ul?,nvr,nu știe,False
+q021,rand,fără cod de model,regula pe cod (fără ML),Ce rezoluții de cameră acceptă NVR-ul?,nvr,nu știe,False
+q022,rand,fără cod de model,regula pe cod (fără ML),Ce dimensiuni are NVR-ul?,nvr,nvr,True
+q023,rand,fără cod de model,regula pe cod (fără ML),Ce ieșiri video are NVR-ul?,nvr,nvr,True
+q024,rand,fără cod de model,regula pe cod (fără ML),Câte hard diskuri suportă NVR-ul?,nvr,nvr,True
+q025,rand,fără cod de model,regula pe cod (fără ML),Cât consumă NVR-ul?,nvr,nvr,True
+q026,rand,fără cod de model,regula pe cod (fără ML),Câte porturi USB are NVR-ul?,nvr,nvr,True
+q027,rand,fără cod de model,regula pe cod (fără ML),Câte intrări de alarmă are NVR-ul?,nvr,nvr,True
+q028,rand,fără cod de model,regula pe cod (fără ML),Ce putere PoE oferă switch-ul?,switch,switch,True
+q029,rand,fără cod de model,regula pe cod (fără ML),Ce standarde PoE suportă switch-ul?,switch,switch,True
+q030,rand,fără cod de model,regula pe cod (fără ML),Switch-ul este de nivel 2 sau de nivel 3?,switch,switch,True
+q031,rand,fără cod de model,regula pe cod (fără ML),Ce rată de transfer a pachetelor are switch-ul?,switch,switch,True
+q032,rand,fără cod de model,regula pe cod (fără ML),Cât consumă switch-ul?,switch,switch,True
+q033,rand,fără cod de model,regula pe cod (fără ML),Câte adrese MAC poate memora switch-ul?,switch,switch,True
+q034,rand,fără cod de model,regula pe cod (fără ML),La ce temperaturi funcționează switch-ul?,switch,switch,True
+q035,rand,fără cod de model,regula pe cod (fără ML),Ce capacitate de comutare are switch-ul?,switch,switch,True
+q036,rand,fără cod de model,regula pe cod (fără ML),Ce alimentare folosește switch-ul?,switch,switch,True
+q037,rand,fără cod de model,regula pe cod (fără ML),are Wi-Fi?,interfoane,nu știe,False
+q038,rand,fără cod de model,regula pe cod (fără ML),Ce card de memorie acceptă?,interfoane,nu știe,False
+q039,rand,fără cod de model,regula pe cod (fără ML),Ce port de rețea are?,interfoane,nu știe,False
+q040,rand,fără cod de model,regula pe cod (fără ML),Cât consumă?,interfoane,nu știe,False
+q041,rand,fără cod de model,regula pe cod (fără ML),La ce temperaturi funcționează?,interfoane,nu știe,False
+q042,rand,fără cod de model,regula pe cod (fără ML),Ce ecran are?,interfoane,nu știe,False
+q043,rand,fără cod de model,regula pe cod (fără ML),Ce grad de protecție are?,interfoane,nu știe,False
+q044,rand,fără cod de model,regula pe cod (fără ML),Ce cameră are interfonul?,interfoane,nu știe,False
+q045,grupa,fără cod de model,regula pe cod (fără ML),Ce porturi are camera?,camere,camere,True
+q046,grupa,fără cod de model,regula pe cod (fără ML),Ce funcții inteligente are camera?,camere,camere,True
+q047,grupa,fără cod de model,regula pe cod (fără ML),În ce condiții de mediu poate fi folosită camera?,camere,camere,True
+q048,grupa,fără cod de model,regula pe cod (fără ML),Ce caracteristici are obiectivul camerei?,camere,camere,True
+q049,grupa,fără cod de model,regula pe cod (fără ML),Ce porturi are NVR-ul?,nvr,nvr,True
+q050,grupa,fără cod de model,regula pe cod (fără ML),Ce funcții AI are NVR-ul?,nvr,nvr,True
+q051,grupa,fără cod de model,regula pe cod (fără ML),Ce tipuri de alarme are NVR-ul?,nvr,nvr,True
+q052,grupa,fără cod de model,regula pe cod (fără ML),Ce porturi și ce alimentare are switch-ul?,switch,switch,True
+q053,grupa,fără cod de model,regula pe cod (fără ML),Ce performanțe de comutare are switch-ul?,switch,switch,True
+q054,grupa,fără cod de model,regula pe cod (fără ML),Ce dimensiuni și ce greutate are switch-ul?,switch,switch,True
+q055,grupa,fără cod de model,regula pe cod (fără ML),Ce porturi are?,interfoane,nu știe,False
+q056,grupa,fără cod de model,regula pe cod (fără ML),"Ce date generale (alimentare, mediu) are?",interfoane,nu știe,False
+q065,fara_raspuns,fără cod de model,regula pe cod (fără ML),Ce rază IR are camera Dahua?,camere,camere,True
+q066,fara_raspuns,fără cod de model,regula pe cod (fără ML),Ce senzor are camera?,camere,camere,True
+q067,fara_raspuns,fără cod de model,regula pe cod (fără ML),Câte canale are NVR-ul?,nvr,nvr,True
+q068,fara_raspuns,fără cod de model,regula pe cod (fără ML),Câte porturi PoE are switch-ul?,switch,switch,True
+q069,fara_raspuns,fără cod de model,regula pe cod (fără ML),Ce ecran are monitorul?,interfoane,interfoane,True
+q070,fara_raspuns,fără cod de model,regula pe cod (fără ML),Ce distanță focală are camera?,camere,camere,True
+q071,fara_raspuns,fără cod de model,regula pe cod (fără ML),Cât costă camera?,camere,camere,True
+q072,fara_raspuns,fără cod de model,regula pe cod (fără ML),Ce garanție are NVR-ul?,nvr,nvr,True
+q073,fara_raspuns,fără cod de model,regula pe cod (fără ML),În ce țară este fabricat switch-ul?,switch,switch,True
+q074,fara_raspuns,fără cod de model,regula pe cod (fără ML),Când a fost lansată camera?,camere,camere,True
+q075,fara_raspuns,fără cod de model,regula pe cod (fără ML),Care este cea mai nouă versiune de firmware pentru?,nvr,nu știe,False
+q076,fara_raspuns,fără cod de model,regula pe cod (fără ML),Cât costă kitul de interfon?,interfoane,interfoane,True
+q077,fara_raspuns,fără cod de model,regula pe cod (fără ML),Ce rezoluție are camera Hikvision?,camere,camere,True
+q078,fara_raspuns,fără cod de model,regula pe cod (fără ML),Câte canale are NVR-ul Uniview?,nvr,nvr,True
+q079,fara_raspuns,fără cod de model,regula pe cod (fără ML),Ce rază IR are camera Axis?,camere,camere,True
+q083,procedura,fără cod de model,regula pe cod (fără ML),Cum mă conectez prima dată la interfața switch-ului?,switch,switch,True
+q084,procedura,fără cod de model,regula pe cod (fără ML),Am uitat parola la switch-ul Cum o pot reseta?,switch,switch,True
+q085,procedura,fără cod de model,regula pe cod (fără ML),Cum pot vedea pe telefon camerele conectate la NVR-ul?,nvr,nu știe,False
+q086,procedura,fără cod de model,regula pe cod (fără ML),Cum pot adăuga în NVR-ul camere de la alți producători?,nvr,nu știe,False
+q087,procedura,fără cod de model,regula pe cod (fără ML),Cum se poate monta camera?,camere,camere,True
+q088,procedura,fără cod de model,regula pe cod (fără ML),Cum resetez camera?,camere,camere,True
+q089,procedura,fără cod de model,regula pe cod (fără ML),Cum se deschide ușa cu kitul de interfon?,interfoane,interfoane,True
+q090,fara_raspuns,fără cod de model,regula pe cod (fără ML),Am uitat parola la NVR / XVR / HCVR. Ce pot face?,nvr,nvr,True
+q091,fara_raspuns,fără cod de model,regula pe cod (fără ML),Cum resetez parola de administrator la NVR-ul?,nvr,nvr,True
+q092,fara_raspuns,fără cod de model,regula pe cod (fără ML),Ce fac dacă NVR-ul nu mai pornește?,nvr,nvr,True
+q093,fara_raspuns,fără cod de model,regula pe cod (fără ML),De ce camera nu mai apare în rețea?,camere,camere,True
+q094,fara_raspuns,fără cod de model,regula pe cod (fără ML),Cum schimb parola camerei?,camere,camere,True
+q001,rand,fără cod de model,"regula, altfel bge-m3",Ce port de rețea are camera?,camere,camere,True
+q002,rand,fără cod de model,"regula, altfel bge-m3",Ce opțiuni de stocare are camera?,camere,camere,True
+q003,rand,fără cod de model,"regula, altfel bge-m3",Ce tip de obiectiv are camera?,camere,camere,True
+q004,rand,fără cod de model,"regula, altfel bge-m3",Ce rază de iluminare IR are camera?,camere,camere,True
+q005,rand,fără cod de model,"regula, altfel bge-m3",Din ce material e carcasa camerei?,camere,camere,True
+q006,rand,fără cod de model,"regula, altfel bge-m3",În ce interval de temperatură funcționează camera?,camere,camere,True
+q007,rand,fără cod de model,"regula, altfel bge-m3",Ce WDR are camera?,camere,camere,True
+q008,rand,fără cod de model,"regula, altfel bge-m3",Ce distanță focală are obiectivul camerei?,camere,camere,True
+q009,rand,fără cod de model,"regula, altfel bge-m3",Ce grad de protecție are camera?,camere,camere,True
+q010,rand,fără cod de model,"regula, altfel bge-m3",Cât cântărește camera?,camere,camere,True
+q011,rand,fără cod de model,"regula, altfel bge-m3",La ce iluminare minimă poate filma camera?,camere,camere,True
+q012,rand,fără cod de model,"regula, altfel bge-m3",Ce senzor de imagine folosește camera?,camere,camere,True
+q013,rand,fără cod de model,"regula, altfel bge-m3",Ce unghi de vizualizare are camera?,camere,camere,True
+q014,rand,fără cod de model,"regula, altfel bge-m3",Camera are microfon încorporat?,camere,camere,True
+q015,rand,fără cod de model,"regula, altfel bge-m3",Care este rezoluția maximă a camerei?,camere,camere,True
+q016,rand,fără cod de model,"regula, altfel bge-m3",Cât consumă camera?,camere,camere,True
+q017,rand,fără cod de model,"regula, altfel bge-m3",Cum se alimentează NVR-ul?,nvr,nvr,True
+q018,rand,fără cod de model,"regula, altfel bge-m3",Ce capacitate de decodare are NVR-ul?,nvr,nvr,True
+q019,rand,fără cod de model,"regula, altfel bge-m3",Ce lățime de bandă are NVR-ul?,nvr,nvr,True
+q020,rand,fără cod de model,"regula, altfel bge-m3",Câte camere pot fi conectate la NVR-ul?,nvr,nvr,True
+q021,rand,fără cod de model,"regula, altfel bge-m3",Ce rezoluții de cameră acceptă NVR-ul?,nvr,nvr,True
+q022,rand,fără cod de model,"regula, altfel bge-m3",Ce dimensiuni are NVR-ul?,nvr,nvr,True
+q023,rand,fără cod de model,"regula, altfel bge-m3",Ce ieșiri video are NVR-ul?,nvr,nvr,True
+q024,rand,fără cod de model,"regula, altfel bge-m3",Câte hard diskuri suportă NVR-ul?,nvr,nvr,True
+q025,rand,fără cod de model,"regula, altfel bge-m3",Cât consumă NVR-ul?,nvr,nvr,True
+q026,rand,fără cod de model,"regula, altfel bge-m3",Câte porturi USB are NVR-ul?,nvr,nvr,True
+q027,rand,fără cod de model,"regula, altfel bge-m3",Câte intrări de alarmă are NVR-ul?,nvr,nvr,True
+q028,rand,fără cod de model,"regula, altfel bge-m3",Ce putere PoE oferă switch-ul?,switch,switch,True
+q029,rand,fără cod de model,"regula, altfel bge-m3",Ce standarde PoE suportă switch-ul?,switch,switch,True
+q030,rand,fără cod de model,"regula, altfel bge-m3",Switch-ul este de nivel 2 sau de nivel 3?,switch,switch,True
+q031,rand,fără cod de model,"regula, altfel bge-m3",Ce rată de transfer a pachetelor are switch-ul?,switch,switch,True
+q032,rand,fără cod de model,"regula, altfel bge-m3",Cât consumă switch-ul?,switch,switch,True
+q033,rand,fără cod de model,"regula, altfel bge-m3",Câte adrese MAC poate memora switch-ul?,switch,switch,True
+q034,rand,fără cod de model,"regula, altfel bge-m3",La ce temperaturi funcționează switch-ul?,switch,switch,True
+q035,rand,fără cod de model,"regula, altfel bge-m3",Ce capacitate de comutare are switch-ul?,switch,switch,True
+q036,rand,fără cod de model,"regula, altfel bge-m3",Ce alimentare folosește switch-ul?,switch,switch,True
+q037,rand,fără cod de model,"regula, altfel bge-m3",are Wi-Fi?,interfoane,camere,False
+q038,rand,fără cod de model,"regula, altfel bge-m3",Ce card de memorie acceptă?,interfoane,camere,False
+q039,rand,fără cod de model,"regula, altfel bge-m3",Ce port de rețea are?,interfoane,switch,False
+q040,rand,fără cod de model,"regula, altfel bge-m3",Cât consumă?,interfoane,camere,False
+q041,rand,fără cod de model,"regula, altfel bge-m3",La ce temperaturi funcționează?,interfoane,interfoane,True
+q042,rand,fără cod de model,"regula, altfel bge-m3",Ce ecran are?,interfoane,nvr,False
+q043,rand,fără cod de model,"regula, altfel bge-m3",Ce grad de protecție are?,interfoane,camere,False
+q044,rand,fără cod de model,"regula, altfel bge-m3",Ce cameră are interfonul?,interfoane,interfoane,True
+q045,grupa,fără cod de model,"regula, altfel bge-m3",Ce porturi are camera?,camere,camere,True
+q046,grupa,fără cod de model,"regula, altfel bge-m3",Ce funcții inteligente are camera?,camere,camere,True
+q047,grupa,fără cod de model,"regula, altfel bge-m3",În ce condiții de mediu poate fi folosită camera?,camere,camere,True
+q048,grupa,fără cod de model,"regula, altfel bge-m3",Ce caracteristici are obiectivul camerei?,camere,camere,True
+q049,grupa,fără cod de model,"regula, altfel bge-m3",Ce porturi are NVR-ul?,nvr,nvr,True
+q050,grupa,fără cod de model,"regula, altfel bge-m3",Ce funcții AI are NVR-ul?,nvr,nvr,True
+q051,grupa,fără cod de model,"regula, altfel bge-m3",Ce tipuri de alarme are NVR-ul?,nvr,nvr,True
+q052,grupa,fără cod de model,"regula, altfel bge-m3",Ce porturi și ce alimentare are switch-ul?,switch,switch,True
+q053,grupa,fără cod de model,"regula, altfel bge-m3",Ce performanțe de comutare are switch-ul?,switch,switch,True
+q054,grupa,fără cod de model,"regula, altfel bge-m3",Ce dimensiuni și ce greutate are switch-ul?,switch,switch,True
+q055,grupa,fără cod de model,"regula, altfel bge-m3",Ce porturi are?,interfoane,switch,False
+q056,grupa,fără cod de model,"regula, altfel bge-m3","Ce date generale (alimentare, mediu) are?",interfoane,nvr,False
+q065,fara_raspuns,fără cod de model,"regula, altfel bge-m3",Ce rază IR are camera Dahua?,camere,camere,True
+q066,fara_raspuns,fără cod de model,"regula, altfel bge-m3",Ce senzor are camera?,camere,camere,True
+q067,fara_raspuns,fără cod de model,"regula, altfel bge-m3",Câte canale are NVR-ul?,nvr,nvr,True
+q068,fara_raspuns,fără cod de model,"regula, altfel bge-m3",Câte porturi PoE are switch-ul?,switch,switch,True
+q069,fara_raspuns,fără cod de model,"regula, altfel bge-m3",Ce ecran are monitorul?,interfoane,interfoane,True
+q070,fara_raspuns,fără cod de model,"regula, altfel bge-m3",Ce distanță focală are camera?,camere,camere,True
+q071,fara_raspuns,fără cod de model,"regula, altfel bge-m3",Cât costă camera?,camere,camere,True
+q072,fara_raspuns,fără cod de model,"regula, altfel bge-m3",Ce garanție are NVR-ul?,nvr,nvr,True
+q073,fara_raspuns,fără cod de model,"regula, altfel bge-m3",În ce țară este fabricat switch-ul?,switch,switch,True
+q074,fara_raspuns,fără cod de model,"regula, altfel bge-m3",Când a fost lansată camera?,camere,camere,True
+q075,fara_raspuns,fără cod de model,"regula, altfel bge-m3",Care este cea mai nouă versiune de firmware pentru?,nvr,nvr,True
+q076,fara_raspuns,fără cod de model,"regula, altfel bge-m3",Cât costă kitul de interfon?,interfoane,interfoane,True
+q077,fara_raspuns,fără cod de model,"regula, altfel bge-m3",Ce rezoluție are camera Hikvision?,camere,camere,True
+q078,fara_raspuns,fără cod de model,"regula, altfel bge-m3",Câte canale are NVR-ul Uniview?,nvr,nvr,True
+q079,fara_raspuns,fără cod de model,"regula, altfel bge-m3",Ce rază IR are camera Axis?,camere,camere,True
+q083,procedura,fără cod de model,"regula, altfel bge-m3",Cum mă conectez prima dată la interfața switch-ului?,switch,switch,True
+q084,procedura,fără cod de model,"regula, altfel bge-m3",Am uitat parola la switch-ul Cum o pot reseta?,switch,switch,True
+q085,procedura,fără cod de model,"regula, altfel bge-m3",Cum pot vedea pe telefon camerele conectate la NVR-ul?,nvr,nvr,True
+q086,procedura,fără cod de model,"regula, altfel bge-m3",Cum pot adăuga în NVR-ul camere de la alți producători?,nvr,nvr,True
+q087,procedura,fără cod de model,"regula, altfel bge-m3",Cum se poate monta camera?,camere,camere,True
+q088,procedura,fără cod de model,"regula, altfel bge-m3",Cum resetez camera?,camere,camere,True
+q089,procedura,fără cod de model,"regula, altfel bge-m3",Cum se deschide ușa cu kitul de interfon?,interfoane,interfoane,True
+q090,fara_raspuns,fără cod de model,"regula, altfel bge-m3",Am uitat parola la NVR / XVR / HCVR. Ce pot face?,nvr,nvr,True
+q091,fara_raspuns,fără cod de model,"regula, altfel bge-m3",Cum resetez parola de administrator la NVR-ul?,nvr,nvr,True
+q092,fara_raspuns,fără cod de model,"regula, altfel bge-m3",Ce fac dacă NVR-ul nu mai pornește?,nvr,nvr,True
+q093,fara_raspuns,fără cod de model,"regula, altfel bge-m3",De ce camera nu mai apare în rețea?,camere,camere,True
+q094,fara_raspuns,fără cod de model,"regula, altfel bge-m3",Cum schimb parola camerei?,camere,camere,True
+q001,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce port de rețea are?,camere,camere,True
+q002,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce opțiuni de stocare are?,camere,camere,True
+q003,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce tip de obiectiv are?,camere,camere,True
+q004,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce rază de iluminare IR are?,camere,camere,True
+q005,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Din ce material e carcasa?,camere,camere,True
+q006,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,În ce interval de temperatură funcționează?,camere,camere,True
+q007,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce WDR are?,camere,camere,True
+q008,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce distanță focală are obiectivul?,camere,camere,True
+q009,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce grad de protecție are?,camere,camere,True
+q010,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Cât cântărește?,camere,camere,True
+q011,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,La ce iluminare minimă poate filma?,camere,camere,True
+q012,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce senzor de imagine folosește?,camere,camere,True
+q013,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce unghi de vizualizare are?,camere,camere,True
+q014,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,are microfon încorporat?,camere,camere,True
+q015,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Care este rezoluția maximă a?,camere,camere,True
+q016,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Cât consumă?,camere,camere,True
+q017,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Cum se alimentează?,nvr,camere,False
+q018,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce capacitate de decodare are?,nvr,camere,False
+q019,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce lățime de bandă are?,nvr,camere,False
+q020,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Câte pot fi conectate la?,nvr,camere,False
+q021,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce rezoluții de acceptă?,nvr,camere,False
+q022,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce dimensiuni are?,nvr,camere,False
+q023,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce ieșiri video are?,nvr,camere,False
+q024,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Câte hard diskuri suportă?,nvr,camere,False
+q025,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Cât consumă?,nvr,camere,False
+q026,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Câte porturi USB are?,nvr,camere,False
+q027,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Câte intrări de alarmă are?,nvr,camere,False
+q028,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce putere PoE oferă?,switch,camere,False
+q029,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce standarde PoE suportă?,switch,camere,False
+q030,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,este de nivel 2 sau de nivel 3?,switch,camere,False
+q031,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce rată de transfer a pachetelor are?,switch,camere,False
+q032,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Cât consumă?,switch,camere,False
+q033,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Câte adrese MAC poate memora?,switch,camere,False
+q034,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,La ce temperaturi funcționează?,switch,camere,False
+q035,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce capacitate de comutare are?,switch,camere,False
+q036,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce alimentare folosește?,switch,camere,False
+q037,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,are Wi-Fi?,interfoane,camere,False
+q038,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce card de memorie acceptă?,interfoane,camere,False
+q039,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce port de rețea are?,interfoane,camere,False
+q040,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Cât consumă?,interfoane,camere,False
+q041,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,La ce temperaturi funcționează?,interfoane,camere,False
+q042,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce ecran are?,interfoane,camere,False
+q043,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce grad de protecție are?,interfoane,camere,False
+q044,rand,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce are?,interfoane,camere,False
+q045,grupa,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce porturi are?,camere,camere,True
+q046,grupa,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce funcții inteligente are?,camere,camere,True
+q047,grupa,fără cod și fără tipul produsului,cea mai frecventă clasă,În ce condiții de mediu poate fi folosită?,camere,camere,True
+q048,grupa,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce caracteristici are obiectivul?,camere,camere,True
+q049,grupa,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce porturi are?,nvr,camere,False
+q050,grupa,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce funcții AI are?,nvr,camere,False
+q051,grupa,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce tipuri de alarme are?,nvr,camere,False
+q052,grupa,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce porturi și ce alimentare are?,switch,camere,False
+q053,grupa,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce performanțe de comutare are?,switch,camere,False
+q054,grupa,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce dimensiuni și ce greutate are?,switch,camere,False
+q055,grupa,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce porturi are?,interfoane,camere,False
+q056,grupa,fără cod și fără tipul produsului,cea mai frecventă clasă,"Ce date generale (alimentare, mediu) are?",interfoane,camere,False
+q065,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce rază IR are?,camere,camere,True
+q066,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce senzor are?,camere,camere,True
+q067,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,Câte canale are?,nvr,camere,False
+q068,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,Câte porturi PoE are?,switch,camere,False
+q069,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce ecran are?,interfoane,camere,False
+q070,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce distanță focală are?,camere,camere,True
+q071,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,Cât costă?,camere,camere,True
+q072,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce garanție are?,nvr,camere,False
+q073,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,În ce țară este fabricat?,switch,camere,False
+q074,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,Când a fost lansată?,camere,camere,True
+q075,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,Care este cea mai nouă versiune de firmware pentru?,nvr,camere,False
+q076,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,Cât costă de?,interfoane,camere,False
+q077,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce rezoluție are Hikvision?,camere,camere,True
+q078,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,Câte canale are Uniview?,nvr,camere,False
+q079,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce rază IR are Axis?,camere,camere,True
+q083,procedura,fără cod și fără tipul produsului,cea mai frecventă clasă,Cum mă conectez prima dată la interfața?,switch,camere,False
+q084,procedura,fără cod și fără tipul produsului,cea mai frecventă clasă,Am uitat parola la Cum o pot reseta?,switch,camere,False
+q085,procedura,fără cod și fără tipul produsului,cea mai frecventă clasă,Cum pot vedea pe telefon conectate la?,nvr,camere,False
+q086,procedura,fără cod și fără tipul produsului,cea mai frecventă clasă,Cum pot adăuga în de la alți producători?,nvr,camere,False
+q087,procedura,fără cod și fără tipul produsului,cea mai frecventă clasă,Cum se poate monta?,camere,camere,True
+q088,procedura,fără cod și fără tipul produsului,cea mai frecventă clasă,Cum resetez?,camere,camere,True
+q089,procedura,fără cod și fără tipul produsului,cea mai frecventă clasă,Cum se deschide ușa cu de?,interfoane,camere,False
+q090,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,Am uitat parola la / XVR / HCVR. Ce pot face?,nvr,camere,False
+q091,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,Cum resetez parola de administrator la?,nvr,camere,False
+q092,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,Ce fac dacă nu mai pornește?,nvr,camere,False
+q093,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,De ce nu mai apare în rețea?,camere,camere,True
+q094,fara_raspuns,fără cod și fără tipul produsului,cea mai frecventă clasă,Cum schimb parola?,camere,camere,True
+q001,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce port de rețea are?,camere,nvr,False
+q002,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce opțiuni de stocare are?,camere,nvr,False
+q003,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce tip de obiectiv are?,camere,nvr,False
+q004,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce rază de iluminare IR are?,camere,camere,True
+q005,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Din ce material e carcasa?,camere,switch,False
+q006,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,În ce interval de temperatură funcționează?,camere,nvr,False
+q007,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce WDR are?,camere,camere,True
+q008,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce distanță focală are obiectivul?,camere,camere,True
+q009,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce grad de protecție are?,camere,nvr,False
+q010,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Cât cântărește?,camere,camere,True
+q011,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,La ce iluminare minimă poate filma?,camere,nvr,False
+q012,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce senzor de imagine folosește?,camere,nvr,False
+q013,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce unghi de vizualizare are?,camere,nvr,False
+q014,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,are microfon încorporat?,camere,camere,True
+q015,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Care este rezoluția maximă a?,camere,camere,True
+q016,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Cât consumă?,camere,camere,True
+q017,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Cum se alimentează?,nvr,camere,False
+q018,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce capacitate de decodare are?,nvr,nvr,True
+q019,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce lățime de bandă are?,nvr,nvr,True
+q020,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Câte pot fi conectate la?,nvr,nvr,True
+q021,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce rezoluții de acceptă?,nvr,nvr,True
+q022,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce dimensiuni are?,nvr,camere,False
+q023,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce ieșiri video are?,nvr,camere,False
+q024,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Câte hard diskuri suportă?,nvr,camere,False
+q025,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Cât consumă?,nvr,camere,False
+q026,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Câte porturi USB are?,nvr,nvr,True
+q027,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Câte intrări de alarmă are?,nvr,nvr,True
+q028,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce putere PoE oferă?,switch,camere,False
+q029,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce standarde PoE suportă?,switch,camere,False
+q030,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,este de nivel 2 sau de nivel 3?,switch,nvr,False
+q031,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce rată de transfer a pachetelor are?,switch,nvr,False
+q032,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Cât consumă?,switch,camere,False
+q033,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Câte adrese MAC poate memora?,switch,switch,True
+q034,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,La ce temperaturi funcționează?,switch,nvr,False
+q035,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce capacitate de comutare are?,switch,nvr,False
+q036,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce alimentare folosește?,switch,nvr,False
+q037,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,are Wi-Fi?,interfoane,interfoane,True
+q038,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce card de memorie acceptă?,interfoane,camere,False
+q039,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce port de rețea are?,interfoane,nvr,False
+q040,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Cât consumă?,interfoane,camere,False
+q041,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,La ce temperaturi funcționează?,interfoane,nvr,False
+q042,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce ecran are?,interfoane,camere,False
+q043,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce grad de protecție are?,interfoane,nvr,False
+q044,rand,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce are?,interfoane,camere,False
+q045,grupa,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce porturi are?,camere,nvr,False
+q046,grupa,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce funcții inteligente are?,camere,camere,True
+q047,grupa,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,În ce condiții de mediu poate fi folosită?,camere,nvr,False
+q048,grupa,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce caracteristici are obiectivul?,camere,camere,True
+q049,grupa,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce porturi are?,nvr,nvr,True
+q050,grupa,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce funcții AI are?,nvr,camere,False
+q051,grupa,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce tipuri de alarme are?,nvr,nvr,True
+q052,grupa,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce porturi și ce alimentare are?,switch,nvr,False
+q053,grupa,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce performanțe de comutare are?,switch,nvr,False
+q054,grupa,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce dimensiuni și ce greutate are?,switch,nvr,False
+q055,grupa,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce porturi are?,interfoane,nvr,False
+q056,grupa,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,"Ce date generale (alimentare, mediu) are?",interfoane,nvr,False
+q065,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce rază IR are?,camere,camere,True
+q066,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce senzor are?,camere,camere,True
+q067,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Câte canale are?,nvr,nvr,True
+q068,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Câte porturi PoE are?,switch,switch,True
+q069,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce ecran are?,interfoane,camere,False
+q070,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce distanță focală are?,camere,camere,True
+q071,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Cât costă?,camere,camere,True
+q072,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce garanție are?,nvr,camere,False
+q073,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,În ce țară este fabricat?,switch,camere,False
+q074,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Când a fost lansată?,camere,camere,True
+q075,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Care este cea mai nouă versiune de firmware pentru?,nvr,camere,False
+q076,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Cât costă de?,interfoane,nvr,False
+q077,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce rezoluție are Hikvision?,camere,camere,True
+q078,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Câte canale are Uniview?,nvr,nvr,True
+q079,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce rază IR are Axis?,camere,camere,True
+q083,procedura,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Cum mă conectez prima dată la interfața?,switch,camere,False
+q084,procedura,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Am uitat parola la Cum o pot reseta?,switch,nvr,False
+q085,procedura,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Cum pot vedea pe telefon conectate la?,nvr,nvr,True
+q086,procedura,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Cum pot adăuga în de la alți producători?,nvr,nvr,True
+q087,procedura,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Cum se poate monta?,camere,camere,True
+q088,procedura,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Cum resetez?,camere,camere,True
+q089,procedura,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Cum se deschide ușa cu de?,interfoane,nvr,False
+q090,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Am uitat parola la / XVR / HCVR. Ce pot face?,nvr,nvr,True
+q091,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Cum resetez parola de administrator la?,nvr,nvr,True
+q092,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Ce fac dacă nu mai pornește?,nvr,camere,False
+q093,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,De ce nu mai apare în rețea?,camere,nvr,False
+q094,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + Naive Bayes,Cum schimb parola?,camere,camere,True
+q001,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce port de rețea are?,camere,nvr,False
+q002,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce opțiuni de stocare are?,camere,camere,True
+q003,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce tip de obiectiv are?,camere,camere,True
+q004,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce rază de iluminare IR are?,camere,camere,True
+q005,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Din ce material e carcasa?,camere,camere,True
+q006,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,În ce interval de temperatură funcționează?,camere,camere,True
+q007,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce WDR are?,camere,camere,True
+q008,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce distanță focală are obiectivul?,camere,camere,True
+q009,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce grad de protecție are?,camere,camere,True
+q010,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Cât cântărește?,camere,camere,True
+q011,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,La ce iluminare minimă poate filma?,camere,camere,True
+q012,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce senzor de imagine folosește?,camere,camere,True
+q013,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce unghi de vizualizare are?,camere,camere,True
+q014,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,are microfon încorporat?,camere,camere,True
+q015,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Care este rezoluția maximă a?,camere,camere,True
+q016,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Cât consumă?,camere,camere,True
+q017,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Cum se alimentează?,nvr,camere,False
+q018,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce capacitate de decodare are?,nvr,camere,False
+q019,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce lățime de bandă are?,nvr,camere,False
+q020,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Câte pot fi conectate la?,nvr,camere,False
+q021,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce rezoluții de acceptă?,nvr,camere,False
+q022,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce dimensiuni are?,nvr,camere,False
+q023,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce ieșiri video are?,nvr,camere,False
+q024,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Câte hard diskuri suportă?,nvr,camere,False
+q025,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Cât consumă?,nvr,camere,False
+q026,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Câte porturi USB are?,nvr,nvr,True
+q027,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Câte intrări de alarmă are?,nvr,nvr,True
+q028,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce putere PoE oferă?,switch,switch,True
+q029,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce standarde PoE suportă?,switch,switch,True
+q030,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,este de nivel 2 sau de nivel 3?,switch,nvr,False
+q031,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce rată de transfer a pachetelor are?,switch,camere,False
+q032,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Cât consumă?,switch,camere,False
+q033,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Câte adrese MAC poate memora?,switch,camere,False
+q034,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,La ce temperaturi funcționează?,switch,camere,False
+q035,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce capacitate de comutare are?,switch,camere,False
+q036,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce alimentare folosește?,switch,camere,False
+q037,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,are Wi-Fi?,interfoane,interfoane,True
+q038,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce card de memorie acceptă?,interfoane,camere,False
+q039,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce port de rețea are?,interfoane,nvr,False
+q040,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Cât consumă?,interfoane,camere,False
+q041,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,La ce temperaturi funcționează?,interfoane,camere,False
+q042,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce ecran are?,interfoane,camere,False
+q043,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce grad de protecție are?,interfoane,camere,False
+q044,rand,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce are?,interfoane,camere,False
+q045,grupa,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce porturi are?,camere,camere,True
+q046,grupa,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce funcții inteligente are?,camere,camere,True
+q047,grupa,fără cod și fără tipul produsului,TF-IDF + LogReg,În ce condiții de mediu poate fi folosită?,camere,camere,True
+q048,grupa,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce caracteristici are obiectivul?,camere,camere,True
+q049,grupa,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce porturi are?,nvr,camere,False
+q050,grupa,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce funcții AI are?,nvr,nvr,True
+q051,grupa,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce tipuri de alarme are?,nvr,camere,False
+q052,grupa,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce porturi și ce alimentare are?,switch,camere,False
+q053,grupa,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce performanțe de comutare are?,switch,camere,False
+q054,grupa,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce dimensiuni și ce greutate are?,switch,camere,False
+q055,grupa,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce porturi are?,interfoane,camere,False
+q056,grupa,fără cod și fără tipul produsului,TF-IDF + LogReg,"Ce date generale (alimentare, mediu) are?",interfoane,camere,False
+q065,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce rază IR are?,camere,camere,True
+q066,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce senzor are?,camere,camere,True
+q067,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,Câte canale are?,nvr,nvr,True
+q068,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,Câte porturi PoE are?,switch,switch,True
+q069,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce ecran are?,interfoane,camere,False
+q070,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce distanță focală are?,camere,camere,True
+q071,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,Cât costă?,camere,camere,True
+q072,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce garanție are?,nvr,camere,False
+q073,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,În ce țară este fabricat?,switch,camere,False
+q074,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,Când a fost lansată?,camere,camere,True
+q075,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,Care este cea mai nouă versiune de firmware pentru?,nvr,camere,False
+q076,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,Cât costă de?,interfoane,nvr,False
+q077,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce rezoluție are Hikvision?,camere,camere,True
+q078,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,Câte canale are Uniview?,nvr,nvr,True
+q079,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce rază IR are Axis?,camere,camere,True
+q083,procedura,fără cod și fără tipul produsului,TF-IDF + LogReg,Cum mă conectez prima dată la interfața?,switch,camere,False
+q084,procedura,fără cod și fără tipul produsului,TF-IDF + LogReg,Am uitat parola la Cum o pot reseta?,switch,camere,False
+q085,procedura,fără cod și fără tipul produsului,TF-IDF + LogReg,Cum pot vedea pe telefon conectate la?,nvr,camere,False
+q086,procedura,fără cod și fără tipul produsului,TF-IDF + LogReg,Cum pot adăuga în de la alți producători?,nvr,camere,False
+q087,procedura,fără cod și fără tipul produsului,TF-IDF + LogReg,Cum se poate monta?,camere,camere,True
+q088,procedura,fără cod și fără tipul produsului,TF-IDF + LogReg,Cum resetez?,camere,camere,True
+q089,procedura,fără cod și fără tipul produsului,TF-IDF + LogReg,Cum se deschide ușa cu de?,interfoane,nvr,False
+q090,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,Am uitat parola la / XVR / HCVR. Ce pot face?,nvr,nvr,True
+q091,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,Cum resetez parola de administrator la?,nvr,nvr,True
+q092,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,Ce fac dacă nu mai pornește?,nvr,camere,False
+q093,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,De ce nu mai apare în rețea?,camere,camere,True
+q094,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + LogReg,Cum schimb parola?,camere,camere,True
+q001,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce port de rețea are?,camere,camere,True
+q002,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce opțiuni de stocare are?,camere,camere,True
+q003,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce tip de obiectiv are?,camere,camere,True
+q004,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce rază de iluminare IR are?,camere,camere,True
+q005,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Din ce material e carcasa?,camere,camere,True
+q006,rand,fără cod și fără tipul produsului,TF-IDF + SVM,În ce interval de temperatură funcționează?,camere,camere,True
+q007,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce WDR are?,camere,camere,True
+q008,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce distanță focală are obiectivul?,camere,camere,True
+q009,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce grad de protecție are?,camere,camere,True
+q010,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Cât cântărește?,camere,camere,True
+q011,rand,fără cod și fără tipul produsului,TF-IDF + SVM,La ce iluminare minimă poate filma?,camere,camere,True
+q012,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce senzor de imagine folosește?,camere,camere,True
+q013,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce unghi de vizualizare are?,camere,camere,True
+q014,rand,fără cod și fără tipul produsului,TF-IDF + SVM,are microfon încorporat?,camere,camere,True
+q015,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Care este rezoluția maximă a?,camere,camere,True
+q016,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Cât consumă?,camere,camere,True
+q017,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Cum se alimentează?,nvr,camere,False
+q018,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce capacitate de decodare are?,nvr,camere,False
+q019,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce lățime de bandă are?,nvr,camere,False
+q020,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Câte pot fi conectate la?,nvr,camere,False
+q021,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce rezoluții de acceptă?,nvr,camere,False
+q022,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce dimensiuni are?,nvr,camere,False
+q023,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce ieșiri video are?,nvr,camere,False
+q024,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Câte hard diskuri suportă?,nvr,camere,False
+q025,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Cât consumă?,nvr,camere,False
+q026,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Câte porturi USB are?,nvr,nvr,True
+q027,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Câte intrări de alarmă are?,nvr,camere,False
+q028,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce putere PoE oferă?,switch,switch,True
+q029,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce standarde PoE suportă?,switch,switch,True
+q030,rand,fără cod și fără tipul produsului,TF-IDF + SVM,este de nivel 2 sau de nivel 3?,switch,nvr,False
+q031,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce rată de transfer a pachetelor are?,switch,camere,False
+q032,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Cât consumă?,switch,camere,False
+q033,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Câte adrese MAC poate memora?,switch,camere,False
+q034,rand,fără cod și fără tipul produsului,TF-IDF + SVM,La ce temperaturi funcționează?,switch,camere,False
+q035,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce capacitate de comutare are?,switch,camere,False
+q036,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce alimentare folosește?,switch,camere,False
+q037,rand,fără cod și fără tipul produsului,TF-IDF + SVM,are Wi-Fi?,interfoane,interfoane,True
+q038,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce card de memorie acceptă?,interfoane,camere,False
+q039,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce port de rețea are?,interfoane,camere,False
+q040,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Cât consumă?,interfoane,camere,False
+q041,rand,fără cod și fără tipul produsului,TF-IDF + SVM,La ce temperaturi funcționează?,interfoane,camere,False
+q042,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce ecran are?,interfoane,camere,False
+q043,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce grad de protecție are?,interfoane,camere,False
+q044,rand,fără cod și fără tipul produsului,TF-IDF + SVM,Ce are?,interfoane,camere,False
+q045,grupa,fără cod și fără tipul produsului,TF-IDF + SVM,Ce porturi are?,camere,camere,True
+q046,grupa,fără cod și fără tipul produsului,TF-IDF + SVM,Ce funcții inteligente are?,camere,camere,True
+q047,grupa,fără cod și fără tipul produsului,TF-IDF + SVM,În ce condiții de mediu poate fi folosită?,camere,camere,True
+q048,grupa,fără cod și fără tipul produsului,TF-IDF + SVM,Ce caracteristici are obiectivul?,camere,camere,True
+q049,grupa,fără cod și fără tipul produsului,TF-IDF + SVM,Ce porturi are?,nvr,camere,False
+q050,grupa,fără cod și fără tipul produsului,TF-IDF + SVM,Ce funcții AI are?,nvr,camere,False
+q051,grupa,fără cod și fără tipul produsului,TF-IDF + SVM,Ce tipuri de alarme are?,nvr,camere,False
+q052,grupa,fără cod și fără tipul produsului,TF-IDF + SVM,Ce porturi și ce alimentare are?,switch,camere,False
+q053,grupa,fără cod și fără tipul produsului,TF-IDF + SVM,Ce performanțe de comutare are?,switch,camere,False
+q054,grupa,fără cod și fără tipul produsului,TF-IDF + SVM,Ce dimensiuni și ce greutate are?,switch,camere,False
+q055,grupa,fără cod și fără tipul produsului,TF-IDF + SVM,Ce porturi are?,interfoane,camere,False
+q056,grupa,fără cod și fără tipul produsului,TF-IDF + SVM,"Ce date generale (alimentare, mediu) are?",interfoane,camere,False
+q065,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,Ce rază IR are?,camere,camere,True
+q066,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,Ce senzor are?,camere,camere,True
+q067,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,Câte canale are?,nvr,camere,False
+q068,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,Câte porturi PoE are?,switch,camere,False
+q069,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,Ce ecran are?,interfoane,camere,False
+q070,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,Ce distanță focală are?,camere,camere,True
+q071,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,Cât costă?,camere,camere,True
+q072,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,Ce garanție are?,nvr,camere,False
+q073,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,În ce țară este fabricat?,switch,camere,False
+q074,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,Când a fost lansată?,camere,camere,True
+q075,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,Care este cea mai nouă versiune de firmware pentru?,nvr,camere,False
+q076,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,Cât costă de?,interfoane,camere,False
+q077,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,Ce rezoluție are Hikvision?,camere,camere,True
+q078,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,Câte canale are Uniview?,nvr,camere,False
+q079,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,Ce rază IR are Axis?,camere,camere,True
+q083,procedura,fără cod și fără tipul produsului,TF-IDF + SVM,Cum mă conectez prima dată la interfața?,switch,camere,False
+q084,procedura,fără cod și fără tipul produsului,TF-IDF + SVM,Am uitat parola la Cum o pot reseta?,switch,camere,False
+q085,procedura,fără cod și fără tipul produsului,TF-IDF + SVM,Cum pot vedea pe telefon conectate la?,nvr,camere,False
+q086,procedura,fără cod și fără tipul produsului,TF-IDF + SVM,Cum pot adăuga în de la alți producători?,nvr,camere,False
+q087,procedura,fără cod și fără tipul produsului,TF-IDF + SVM,Cum se poate monta?,camere,camere,True
+q088,procedura,fără cod și fără tipul produsului,TF-IDF + SVM,Cum resetez?,camere,camere,True
+q089,procedura,fără cod și fără tipul produsului,TF-IDF + SVM,Cum se deschide ușa cu de?,interfoane,nvr,False
+q090,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,Am uitat parola la / XVR / HCVR. Ce pot face?,nvr,camere,False
+q091,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,Cum resetez parola de administrator la?,nvr,nvr,True
+q092,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,Ce fac dacă nu mai pornește?,nvr,camere,False
+q093,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,De ce nu mai apare în rețea?,camere,camere,True
+q094,fara_raspuns,fără cod și fără tipul produsului,TF-IDF + SVM,Cum schimb parola?,camere,camere,True
+q001,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce port de rețea are?,camere,switch,False
+q002,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce opțiuni de stocare are?,camere,camere,True
+q003,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce tip de obiectiv are?,camere,camere,True
+q004,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce rază de iluminare IR are?,camere,camere,True
+q005,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Din ce material e carcasa?,camere,camere,True
+q006,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,În ce interval de temperatură funcționează?,camere,switch,False
+q007,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce WDR are?,camere,camere,True
+q008,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce distanță focală are obiectivul?,camere,camere,True
+q009,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce grad de protecție are?,camere,camere,True
+q010,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Cât cântărește?,camere,camere,True
+q011,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,La ce iluminare minimă poate filma?,camere,camere,True
+q012,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce senzor de imagine folosește?,camere,camere,True
+q013,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce unghi de vizualizare are?,camere,camere,True
+q014,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,are microfon încorporat?,camere,camere,True
+q015,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Care este rezoluția maximă a?,camere,camere,True
+q016,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Cât consumă?,camere,camere,True
+q017,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Cum se alimentează?,nvr,camere,False
+q018,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce capacitate de decodare are?,nvr,camere,False
+q019,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce lățime de bandă are?,nvr,switch,False
+q020,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Câte pot fi conectate la?,nvr,switch,False
+q021,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce rezoluții de acceptă?,nvr,camere,False
+q022,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce dimensiuni are?,nvr,switch,False
+q023,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce ieșiri video are?,nvr,nvr,True
+q024,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Câte hard diskuri suportă?,nvr,nvr,True
+q025,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Cât consumă?,nvr,camere,False
+q026,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Câte porturi USB are?,nvr,nvr,True
+q027,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Câte intrări de alarmă are?,nvr,interfoane,False
+q028,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce putere PoE oferă?,switch,switch,True
+q029,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce standarde PoE suportă?,switch,switch,True
+q030,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,este de nivel 2 sau de nivel 3?,switch,camere,False
+q031,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce rată de transfer a pachetelor are?,switch,switch,True
+q032,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Cât consumă?,switch,camere,False
+q033,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Câte adrese MAC poate memora?,switch,nvr,False
+q034,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,La ce temperaturi funcționează?,switch,interfoane,False
+q035,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce capacitate de comutare are?,switch,switch,True
+q036,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce alimentare folosește?,switch,camere,False
+q037,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,are Wi-Fi?,interfoane,camere,False
+q038,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce card de memorie acceptă?,interfoane,camere,False
+q039,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce port de rețea are?,interfoane,switch,False
+q040,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Cât consumă?,interfoane,camere,False
+q041,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,La ce temperaturi funcționează?,interfoane,interfoane,True
+q042,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce ecran are?,interfoane,nvr,False
+q043,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce grad de protecție are?,interfoane,camere,False
+q044,rand,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce are?,interfoane,camere,False
+q045,grupa,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce porturi are?,camere,switch,False
+q046,grupa,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce funcții inteligente are?,camere,camere,True
+q047,grupa,fără cod și fără tipul produsului,bge-m3 + LogReg,În ce condiții de mediu poate fi folosită?,camere,camere,True
+q048,grupa,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce caracteristici are obiectivul?,camere,camere,True
+q049,grupa,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce porturi are?,nvr,switch,False
+q050,grupa,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce funcții AI are?,nvr,nvr,True
+q051,grupa,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce tipuri de alarme are?,nvr,interfoane,False
+q052,grupa,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce porturi și ce alimentare are?,switch,camere,False
+q053,grupa,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce performanțe de comutare are?,switch,switch,True
+q054,grupa,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce dimensiuni și ce greutate are?,switch,switch,True
+q055,grupa,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce porturi are?,interfoane,switch,False
+q056,grupa,fără cod și fără tipul produsului,bge-m3 + LogReg,"Ce date generale (alimentare, mediu) are?",interfoane,nvr,False
+q065,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce rază IR are?,camere,camere,True
+q066,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce senzor are?,camere,camere,True
+q067,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,Câte canale are?,nvr,nvr,True
+q068,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,Câte porturi PoE are?,switch,switch,True
+q069,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce ecran are?,interfoane,nvr,False
+q070,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce distanță focală are?,camere,camere,True
+q071,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,Cât costă?,camere,camere,True
+q072,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce garanție are?,nvr,camere,False
+q073,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,În ce țară este fabricat?,switch,camere,False
+q074,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,Când a fost lansată?,camere,camere,True
+q075,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,Care este cea mai nouă versiune de firmware pentru?,nvr,nvr,True
+q076,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,Cât costă de?,interfoane,camere,False
+q077,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce rezoluție are Hikvision?,camere,nvr,False
+q078,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,Câte canale are Uniview?,nvr,nvr,True
+q079,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce rază IR are Axis?,camere,camere,True
+q083,procedura,fără cod și fără tipul produsului,bge-m3 + LogReg,Cum mă conectez prima dată la interfața?,switch,camere,False
+q084,procedura,fără cod și fără tipul produsului,bge-m3 + LogReg,Am uitat parola la Cum o pot reseta?,switch,camere,False
+q085,procedura,fără cod și fără tipul produsului,bge-m3 + LogReg,Cum pot vedea pe telefon conectate la?,nvr,switch,False
+q086,procedura,fără cod și fără tipul produsului,bge-m3 + LogReg,Cum pot adăuga în de la alți producători?,nvr,nvr,True
+q087,procedura,fără cod și fără tipul produsului,bge-m3 + LogReg,Cum se poate monta?,camere,camere,True
+q088,procedura,fără cod și fără tipul produsului,bge-m3 + LogReg,Cum resetez?,camere,camere,True
+q089,procedura,fără cod și fără tipul produsului,bge-m3 + LogReg,Cum se deschide ușa cu de?,interfoane,interfoane,True
+q090,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,Am uitat parola la / XVR / HCVR. Ce pot face?,nvr,nvr,True
+q091,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,Cum resetez parola de administrator la?,nvr,camere,False
+q092,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,Ce fac dacă nu mai pornește?,nvr,nvr,True
+q093,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,De ce nu mai apare în rețea?,camere,switch,False
+q094,fara_raspuns,fără cod și fără tipul produsului,bge-m3 + LogReg,Cum schimb parola?,camere,camere,True
+q001,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce port de rețea are?,camere,nu știe,False
+q002,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce opțiuni de stocare are?,camere,nu știe,False
+q003,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce tip de obiectiv are?,camere,nu știe,False
+q004,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce rază de iluminare IR are?,camere,nu știe,False
+q005,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Din ce material e carcasa?,camere,nu știe,False
+q006,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),În ce interval de temperatură funcționează?,camere,nu știe,False
+q007,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce WDR are?,camere,nu știe,False
+q008,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce distanță focală are obiectivul?,camere,nu știe,False
+q009,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce grad de protecție are?,camere,nu știe,False
+q010,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Cât cântărește?,camere,nu știe,False
+q011,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),La ce iluminare minimă poate filma?,camere,nu știe,False
+q012,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce senzor de imagine folosește?,camere,nu știe,False
+q013,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce unghi de vizualizare are?,camere,nu știe,False
+q014,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),are microfon încorporat?,camere,nu știe,False
+q015,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Care este rezoluția maximă a?,camere,nu știe,False
+q016,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Cât consumă?,camere,nu știe,False
+q017,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Cum se alimentează?,nvr,nu știe,False
+q018,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce capacitate de decodare are?,nvr,nu știe,False
+q019,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce lățime de bandă are?,nvr,nu știe,False
+q020,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Câte pot fi conectate la?,nvr,nu știe,False
+q021,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce rezoluții de acceptă?,nvr,nu știe,False
+q022,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce dimensiuni are?,nvr,nu știe,False
+q023,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce ieșiri video are?,nvr,nu știe,False
+q024,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Câte hard diskuri suportă?,nvr,nu știe,False
+q025,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Cât consumă?,nvr,nu știe,False
+q026,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Câte porturi USB are?,nvr,nu știe,False
+q027,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Câte intrări de alarmă are?,nvr,nu știe,False
+q028,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce putere PoE oferă?,switch,nu știe,False
+q029,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce standarde PoE suportă?,switch,nu știe,False
+q030,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),este de nivel 2 sau de nivel 3?,switch,nu știe,False
+q031,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce rată de transfer a pachetelor are?,switch,nu știe,False
+q032,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Cât consumă?,switch,nu știe,False
+q033,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Câte adrese MAC poate memora?,switch,nu știe,False
+q034,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),La ce temperaturi funcționează?,switch,nu știe,False
+q035,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce capacitate de comutare are?,switch,nu știe,False
+q036,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce alimentare folosește?,switch,nu știe,False
+q037,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),are Wi-Fi?,interfoane,nu știe,False
+q038,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce card de memorie acceptă?,interfoane,nu știe,False
+q039,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce port de rețea are?,interfoane,nu știe,False
+q040,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Cât consumă?,interfoane,nu știe,False
+q041,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),La ce temperaturi funcționează?,interfoane,nu știe,False
+q042,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce ecran are?,interfoane,nu știe,False
+q043,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce grad de protecție are?,interfoane,nu știe,False
+q044,rand,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce are?,interfoane,nu știe,False
+q045,grupa,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce porturi are?,camere,nu știe,False
+q046,grupa,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce funcții inteligente are?,camere,nu știe,False
+q047,grupa,fără cod și fără tipul produsului,regula pe cod (fără ML),În ce condiții de mediu poate fi folosită?,camere,nu știe,False
+q048,grupa,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce caracteristici are obiectivul?,camere,nu știe,False
+q049,grupa,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce porturi are?,nvr,nu știe,False
+q050,grupa,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce funcții AI are?,nvr,nu știe,False
+q051,grupa,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce tipuri de alarme are?,nvr,nu știe,False
+q052,grupa,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce porturi și ce alimentare are?,switch,nu știe,False
+q053,grupa,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce performanțe de comutare are?,switch,nu știe,False
+q054,grupa,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce dimensiuni și ce greutate are?,switch,nu știe,False
+q055,grupa,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce porturi are?,interfoane,nu știe,False
+q056,grupa,fără cod și fără tipul produsului,regula pe cod (fără ML),"Ce date generale (alimentare, mediu) are?",interfoane,nu știe,False
+q065,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce rază IR are?,camere,nu știe,False
+q066,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce senzor are?,camere,nu știe,False
+q067,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),Câte canale are?,nvr,nu știe,False
+q068,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),Câte porturi PoE are?,switch,nu știe,False
+q069,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce ecran are?,interfoane,nu știe,False
+q070,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce distanță focală are?,camere,nu știe,False
+q071,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),Cât costă?,camere,nu știe,False
+q072,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce garanție are?,nvr,nu știe,False
+q073,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),În ce țară este fabricat?,switch,nu știe,False
+q074,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),Când a fost lansată?,camere,nu știe,False
+q075,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),Care este cea mai nouă versiune de firmware pentru?,nvr,nu știe,False
+q076,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),Cât costă de?,interfoane,nu știe,False
+q077,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce rezoluție are Hikvision?,camere,nu știe,False
+q078,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),Câte canale are Uniview?,nvr,nu știe,False
+q079,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce rază IR are Axis?,camere,nu știe,False
+q083,procedura,fără cod și fără tipul produsului,regula pe cod (fără ML),Cum mă conectez prima dată la interfața?,switch,nu știe,False
+q084,procedura,fără cod și fără tipul produsului,regula pe cod (fără ML),Am uitat parola la Cum o pot reseta?,switch,nu știe,False
+q085,procedura,fără cod și fără tipul produsului,regula pe cod (fără ML),Cum pot vedea pe telefon conectate la?,nvr,nu știe,False
+q086,procedura,fără cod și fără tipul produsului,regula pe cod (fără ML),Cum pot adăuga în de la alți producători?,nvr,nu știe,False
+q087,procedura,fără cod și fără tipul produsului,regula pe cod (fără ML),Cum se poate monta?,camere,nu știe,False
+q088,procedura,fără cod și fără tipul produsului,regula pe cod (fără ML),Cum resetez?,camere,nu știe,False
+q089,procedura,fără cod și fără tipul produsului,regula pe cod (fără ML),Cum se deschide ușa cu de?,interfoane,nu știe,False
+q090,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),Am uitat parola la / XVR / HCVR. Ce pot face?,nvr,nu știe,False
+q091,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),Cum resetez parola de administrator la?,nvr,nu știe,False
+q092,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),Ce fac dacă nu mai pornește?,nvr,nu știe,False
+q093,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),De ce nu mai apare în rețea?,camere,nu știe,False
+q094,fara_raspuns,fără cod și fără tipul produsului,regula pe cod (fără ML),Cum schimb parola?,camere,nu știe,False
+q001,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce port de rețea are?,camere,switch,False
+q002,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce opțiuni de stocare are?,camere,camere,True
+q003,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce tip de obiectiv are?,camere,camere,True
+q004,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce rază de iluminare IR are?,camere,camere,True
+q005,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Din ce material e carcasa?,camere,camere,True
+q006,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",În ce interval de temperatură funcționează?,camere,switch,False
+q007,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce WDR are?,camere,camere,True
+q008,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce distanță focală are obiectivul?,camere,camere,True
+q009,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce grad de protecție are?,camere,camere,True
+q010,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Cât cântărește?,camere,camere,True
+q011,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",La ce iluminare minimă poate filma?,camere,camere,True
+q012,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce senzor de imagine folosește?,camere,camere,True
+q013,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce unghi de vizualizare are?,camere,camere,True
+q014,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",are microfon încorporat?,camere,camere,True
+q015,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Care este rezoluția maximă a?,camere,camere,True
+q016,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Cât consumă?,camere,camere,True
+q017,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Cum se alimentează?,nvr,camere,False
+q018,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce capacitate de decodare are?,nvr,camere,False
+q019,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce lățime de bandă are?,nvr,switch,False
+q020,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Câte pot fi conectate la?,nvr,switch,False
+q021,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce rezoluții de acceptă?,nvr,camere,False
+q022,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce dimensiuni are?,nvr,switch,False
+q023,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce ieșiri video are?,nvr,nvr,True
+q024,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Câte hard diskuri suportă?,nvr,nvr,True
+q025,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Cât consumă?,nvr,camere,False
+q026,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Câte porturi USB are?,nvr,nvr,True
+q027,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Câte intrări de alarmă are?,nvr,interfoane,False
+q028,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce putere PoE oferă?,switch,switch,True
+q029,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce standarde PoE suportă?,switch,switch,True
+q030,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",este de nivel 2 sau de nivel 3?,switch,camere,False
+q031,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce rată de transfer a pachetelor are?,switch,switch,True
+q032,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Cât consumă?,switch,camere,False
+q033,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Câte adrese MAC poate memora?,switch,nvr,False
+q034,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",La ce temperaturi funcționează?,switch,interfoane,False
+q035,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce capacitate de comutare are?,switch,switch,True
+q036,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce alimentare folosește?,switch,camere,False
+q037,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",are Wi-Fi?,interfoane,camere,False
+q038,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce card de memorie acceptă?,interfoane,camere,False
+q039,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce port de rețea are?,interfoane,switch,False
+q040,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Cât consumă?,interfoane,camere,False
+q041,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",La ce temperaturi funcționează?,interfoane,interfoane,True
+q042,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce ecran are?,interfoane,nvr,False
+q043,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce grad de protecție are?,interfoane,camere,False
+q044,rand,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce are?,interfoane,camere,False
+q045,grupa,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce porturi are?,camere,switch,False
+q046,grupa,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce funcții inteligente are?,camere,camere,True
+q047,grupa,fără cod și fără tipul produsului,"regula, altfel bge-m3",În ce condiții de mediu poate fi folosită?,camere,camere,True
+q048,grupa,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce caracteristici are obiectivul?,camere,camere,True
+q049,grupa,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce porturi are?,nvr,switch,False
+q050,grupa,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce funcții AI are?,nvr,nvr,True
+q051,grupa,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce tipuri de alarme are?,nvr,interfoane,False
+q052,grupa,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce porturi și ce alimentare are?,switch,camere,False
+q053,grupa,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce performanțe de comutare are?,switch,switch,True
+q054,grupa,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce dimensiuni și ce greutate are?,switch,switch,True
+q055,grupa,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce porturi are?,interfoane,switch,False
+q056,grupa,fără cod și fără tipul produsului,"regula, altfel bge-m3","Ce date generale (alimentare, mediu) are?",interfoane,nvr,False
+q065,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce rază IR are?,camere,camere,True
+q066,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce senzor are?,camere,camere,True
+q067,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",Câte canale are?,nvr,nvr,True
+q068,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",Câte porturi PoE are?,switch,switch,True
+q069,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce ecran are?,interfoane,nvr,False
+q070,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce distanță focală are?,camere,camere,True
+q071,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",Cât costă?,camere,camere,True
+q072,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce garanție are?,nvr,camere,False
+q073,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",În ce țară este fabricat?,switch,camere,False
+q074,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",Când a fost lansată?,camere,camere,True
+q075,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",Care este cea mai nouă versiune de firmware pentru?,nvr,nvr,True
+q076,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",Cât costă de?,interfoane,camere,False
+q077,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce rezoluție are Hikvision?,camere,nvr,False
+q078,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",Câte canale are Uniview?,nvr,nvr,True
+q079,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce rază IR are Axis?,camere,camere,True
+q083,procedura,fără cod și fără tipul produsului,"regula, altfel bge-m3",Cum mă conectez prima dată la interfața?,switch,camere,False
+q084,procedura,fără cod și fără tipul produsului,"regula, altfel bge-m3",Am uitat parola la Cum o pot reseta?,switch,camere,False
+q085,procedura,fără cod și fără tipul produsului,"regula, altfel bge-m3",Cum pot vedea pe telefon conectate la?,nvr,switch,False
+q086,procedura,fără cod și fără tipul produsului,"regula, altfel bge-m3",Cum pot adăuga în de la alți producători?,nvr,nvr,True
+q087,procedura,fără cod și fără tipul produsului,"regula, altfel bge-m3",Cum se poate monta?,camere,camere,True
+q088,procedura,fără cod și fără tipul produsului,"regula, altfel bge-m3",Cum resetez?,camere,camere,True
+q089,procedura,fără cod și fără tipul produsului,"regula, altfel bge-m3",Cum se deschide ușa cu de?,interfoane,interfoane,True
+q090,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",Am uitat parola la / XVR / HCVR. Ce pot face?,nvr,nvr,True
+q091,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",Cum resetez parola de administrator la?,nvr,camere,False
+q092,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",Ce fac dacă nu mai pornește?,nvr,nvr,True
+q093,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",De ce nu mai apare în rețea?,camere,switch,False
+q094,fara_raspuns,fără cod și fără tipul produsului,"regula, altfel bge-m3",Cum schimb parola?,camere,camere,True

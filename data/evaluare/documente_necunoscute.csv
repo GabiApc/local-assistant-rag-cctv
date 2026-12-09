@@ -1,0 +1,30 @@
+﻿id;grup;asteptat;categorie;titlu;detaliu;url
+n01;fișă, categorie cunoscută;recunoscut;camere;HAC-HFW1500TLM-IL-A;camere-hdcvi-ahd-tvi-camere-bullet;https://www.kmw.ro/cs-content/cs-docs/HAC-HFW1500TLM-IL-A - fisa tehnica-11529-.pdf
+n02;fișă, categorie cunoscută;recunoscut;camere;HAC-B2A21;camere-hdcvi-ahd-tvi-camere-bullet;https://www.kmw.ro/cs-content/cs-docs/HAC-B2A21 - fisa tehnica-9813-.pdf
+n03;fișă, categorie cunoscută;recunoscut;camere;HAC-HFW1809TLM-A-LED;camere-hdcvi-ahd-tvi-camere-bullet;https://www.kmw.ro/cs-content/cs-docs/HAC-HFW1809TLM-A-LED - fisa tehnica-10852-.pdf
+n04;fișă, categorie cunoscută;recunoscut;camere;HAC-HDW1500TRQ-A;camere-hdcvi-ahd-tvi-camere-dome;https://www.kmw.ro/cs-content/cs-docs/HAC-HDW1500TRQ-A - fisa tehnica-12115-.pdf
+n05;fișă, categorie cunoscută;recunoscut;camere;HAC-HDW1239T-A-LED;camere-hdcvi-ahd-tvi-camere-dome;https://www.kmw.ro/cs-content/cs-docs/HAC-HDW1239T-A-LED - fisa tehnica-10568-.pdf
+n06;fișă, categorie cunoscută;recunoscut;camere;SD3A400-GN-A-PV;camere-speed-dome-pt-ptz/speed-dome-ip;https://www.kmw.ro/cs-content/cs-docs/SD3A400-GN-A-PV - fisa tehnica-11325-.pdf
+n07;fișă, categorie cunoscută;recunoscut;camere;SD5A825GB-HNR;camere-speed-dome-pt-ptz/speed-dome-ip;https://www.kmw.ro/cs-content/cs-docs/SD5A825GB-HNR - fisa tehnica-12108-.pdf
+n08;fișă, categorie cunoscută;recunoscut;camere;SD22404DB-GNY;camere-speed-dome-pt-ptz/speed-dome-ip;https://www.kmw.ro/cs-content/cs-docs/SD22404DB-GNY - fisa tehnica-11898-.pdf
+n09;fișă Dahua, altă categorie;necunoscut;;ARD2231-W2;alarme-dahua;https://www.kmw.ro/cs-content/cs-docs/ARD2231-W2 - fisa tehnica-12176-.pdf
+n10;fișă Dahua, altă categorie;necunoscut;;ARD333-W2(868S);alarme-dahua;https://www.kmw.ro/cs-content/cs-docs/ARD333-W2(868S) - fisa tehnica-12178-.pdf
+n11;fișă Dahua, altă categorie;necunoscut;;ARK30T-W2(868);alarme-dahua;https://www.kmw.ro/cs-content/cs-docs/ARK30T-W2(868) - fisa tehnica-12175-.pdf
+n12;fișă Dahua, altă categorie;necunoscut;;ART-ARC3800H-03-FW2;alarme-dahua;https://www.kmw.ro/cs-content/cs-docs/ART-ARC3800H-03-FW2 - fisa tehnica-12174-.pdf
+n13;fișă Dahua, altă categorie;necunoscut;;ASR2101A-ME;control-acces/cititoare;https://www.kmw.ro/cs-content/cs-docs/ASR2101A-ME - fisa tehnica-11791-.pdf
+n14;fișă Dahua, altă categorie;necunoscut;;ASI1201E-V1;control-acces-controlere;https://www.kmw.ro/cs-content/cs-docs/ASI1201E-V1 - fisa tehnica-11886-.pdf
+n15;fișă Dahua, altă categorie;necunoscut;;ASC3202B;control-acces-controlere;https://www.kmw.ro/cs-content/cs-docs/ASC3202B - fisa tehnica-11653-.pdf
+n16;fișă Dahua, altă categorie;necunoscut;;ASI6214S-PW;control-acces-controlere;https://www.kmw.ro/cs-content/cs-docs/ASI6214S-PW - fisa tehnica-11754-.pdf
+n17;fișă Dahua, altă categorie;necunoscut;;LM27-B221B;accesorii/monitoare;https://www.kmw.ro/cs-content/cs-docs/LM27-B221B - fisa tehnica-12347-.pdf
+n18;fișă Dahua, altă categorie;necunoscut;;LM43-F200;accesorii/monitoare;https://www.kmw.ro/cs-content/cs-docs/LM43-F200 - fisa tehnica-10437-.pdf
+n19;fișă Dahua, altă categorie;necunoscut;;LM24-B200S;accesorii/monitoare;https://www.kmw.ro/cs-content/cs-docs/LM24-B200S - fisa tehnica-11643-.pdf
+n20;fișă Dahua, altă categorie;necunoscut;;PFM3350-600;accesorii/surse-de-alimentare/ups-cu-linie-interactiva-600va;https://www.kmw.ro/cs-content/cs-docs/PFM3350-600 - fisa tehnica-11935-.pdf
+n21;fișă Dahua, altă categorie;necunoscut;;PFA130-E;accesorii/suporti-doze-si-adaptoare;https://www.kmw.ro/cs-content/cs-docs/PFA130-E - fisa tehnica.pdf-9807-.pdf
+n22;fișă Dahua, altă categorie;necunoscut;;PFB2204W;accesorii/suporti-doze-si-adaptoare;https://www.kmw.ro/cs-content/cs-docs/PFB2204W - fisa tehnica-12395-.pdf
+n23;pagină fără legătură;necunoscut;;example.com;pagină de test;https://example.com/
+n24;pagină fără legătură;necunoscut;;Fotosinteză (dexonline);definiții de dicționar, în română;https://dexonline.ro/definitie/fotosintez%C4%83
+n25;pagină fără legătură;necunoscut;;Istoria BNR;pagină instituțională, în română;https://www.bnr.ro/Istoria-BNR-1124.aspx
+n26;pagină fără legătură;necunoscut;;Tutorial Python (docs.python.org);documentație de programare, în engleză;https://docs.python.org/3/tutorial/introduction.html
+n27;pagină fără legătură;necunoscut;;Attention Is All You Need (arXiv, PDF);articol științific ML, cu tabele;https://arxiv.org/pdf/1706.03762
+n28;pagină fără legătură;necunoscut;;Alice's Adventures in Wonderland (Gutenberg);literatură, în engleză;https://www.gutenberg.org/cache/epub/11/pg11-images.html
+n29;înrudit, alt tip de document;-;;Dicționar de termeni CCTV (KMW);glosar în română;https://www.kmw.ro/tehnic/dictionar-termeni

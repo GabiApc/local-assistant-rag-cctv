@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Kemi · Asistent CCTV & Securitate</title>
+    <style>
+      /* fundalul corect încă dinainte să pornească React (fără flash alb) */
+      html { background: #EEF0F3; }
+      html.dark { background: #0B0D10; }
+    </style>
+    <script>
+      // aplică tema aleasă anterior (MUI o ține în localStorage sub „mui-mode”)
+      try {
+        var m = localStorage.getItem('mui-mode') || 'light'
+        if (m === 'system') m = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+        document.documentElement.classList.add(m === 'dark' ? 'dark' : 'light')
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

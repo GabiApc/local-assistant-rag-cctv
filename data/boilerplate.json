@@ -1,0 +1,461 @@
+{
+ "min_words": 20,
+ "min_docs": 3,
+ "paragraphs": {
+  "launched by dahua technology, wizsense is a series of ai products and solutions that adopt independent ai chip and deep learning algorithm. it focuses on human and vehicle with high accuracy, enabling users to fast act on defined targets. based on dahua's advanced technologies, wizsense provides intelligent, simple and inclusive products and solutions.": {
+   "title": null,
+   "kept_in": "pdfs/camere/IPC-HDBW2449E-S-IL_S0_datasheet_20240401.pdf",
+   "docs": 69,
+   "words": 54,
+   "example": "Launched by Dahua Technology, WizSense is a series of AI products\nand solutions that adopt independent AI chip and deep "
+  },
+  "with advanced deep learning algorithm, dahua wizsense 2 series network camera supports intelligent functions, such as perimeter protection and smart motion detection. with starlight technology, this series camera provides a better image effect in the condition of low illuminance.": {
+   "title": null,
+   "kept_in": "pdfs/camere/IPC-HDBW2449E-S-IL_S0_datasheet_20240401.pdf",
+   "docs": 34,
+   "words": 39,
+   "example": "With advanced deep learning algorithm, Dahua WizSense 2 Series\nnetwork camera supports intelligent functions, such as pe"
+  },
+  "smart dual light dahua smart dual light technology adopts smart algorithm to detect targets. usually, the ir illuminator is on at night; when the target appears in the monitoring area, the white light is on, and the camera records the full-color video and information of key events. that is, the camera links snapshot and video with full-color image. when the target is out of the monitoring area, the white light is off and the ir illuminator is on, which reduces light pollution efficiently.": {
+   "title": "**Smart Dual Light**",
+   "kept_in": "pdfs/camere/IPC-HDBW2449E-S-IL_S0_datasheet_20240401.pdf",
+   "docs": 47,
+   "words": 85,
+   "example": "**Smart Dual Light**\nDahua Smart Dual Light technology adopts smart algorithm to detect\ntargets. Usually, the IR illumin"
+  },
+  "perimeter protection with deep learning algorithm, dahua perimeter protection technology can recognize human and vehicle accurately. in restricted area (such as pedestrian area and vehicle area), the false alarms of intelligent detection based on target type (such as tripwire, intrusion, fast moving, parking detection, loitering detection and gathering detection) are largely reduced.": {
+   "title": "**Perimeter Protection**",
+   "kept_in": "pdfs/camere/IPC-HDBW2449E-S-IL_S0_datasheet_20240401.pdf",
+   "docs": 28,
+   "words": 52,
+   "example": "**Perimeter Protection**\nWith deep learning algorithm, Dahua Perimeter Protection technology\ncan recognize human and veh"
+  },
+  "full-color with high-performance sensor and large aperture lens, dahua fullcolor technology can display clear colorful image in the environment of ultra-low illuminance. with this photosensitivity technology, the camera can capture more available light, and display more colorful image details.": {
+   "title": "**Full-color**",
+   "kept_in": "pdfs/camere/IPC-HDBW2449E-S-IL_S0_datasheet_20240401.pdf",
+   "docs": 11,
+   "words": 42,
+   "example": "**Full-color**\nWith high-performance sensor and large aperture lens, Dahua Fullcolor technology can display clear colorf"
+  },
+  "cyber security dahua network cameras employ a series of security technologies, including security authentication and authorization, access control protocols, trusted protection, encrypted transmission and encrypted storage. these technologies improve the camera's defense against external cyber threats and prevent malicious programs from compromising the device.": {
+   "title": "**Cyber Security**",
+   "kept_in": "pdfs/camere/IPC-HDBW2449E-S-IL_S0_datasheet_20240401.pdf",
+   "docs": 37,
+   "words": 45,
+   "example": "**Cyber Security**\nDahua network cameras employ a series of security technologies,\nincluding security authentication and"
+  },
+  "protection (ip67, ik10, wide voltage) ip67: the camera passes a series of strict test on dust and soak. it has dust-proof function, and the enclosure can work normally after soaking in 1 m deep water for 30 minutes. ik10: the enclosure can stand the punch more than 5 times from a 5 kg hammer falling from a height of 40 cm (impact energy is 20j). wide voltage: the camera allows ±30% (for some power supplies) input voltage tolerance (wide voltage range), and it is widely applied to outdoor environment with instable voltage.": {
+   "title": "**Protection (IP67, IK10, Wide Voltage)**",
+   "kept_in": "pdfs/camere/IPC-HDBW2449E-S-IL_S0_datasheet_20240401.pdf",
+   "docs": 11,
+   "words": 93,
+   "example": "**Protection (IP67, IK10, Wide Voltage)**\nIP67: The camera passes a series of strict test on dust and soak. It has\ndust-"
+  },
+  "solutions that adopt independent ai chip and deep learning algorithm. it focuses on human and vehicle with high accuracy, enabling users to fast act on defined targets. based on dahua's advanced technologies, wizsense provides intelligent, simple and inclusive products and solutions.": {
+   "title": null,
+   "kept_in": "pdfs/camere/IPC-HDW2849TM-S-IL_S0_datasheet_20240316.pdf",
+   "docs": 5,
+   "words": 42,
+   "example": "solutions that adopt independent AI chip and deep learning algorithm.\nIt focuses on human and vehicle with high accuracy"
+  },
+  "perimeter protection with deep learning algorithm, dahua perimeter protection technology can recognize human and vehicle accurately. in restricted area (such as pedestrian area and vehicle area), the false alarms of intelligent detection based on target type (such as tripwire, intrusion) are largely reduced.": {
+   "title": "**Perimeter Protection**",
+   "kept_in": "pdfs/camere/IPC-HDW2849TM-S-IL_S0_datasheet_20240316.pdf",
+   "docs": 24,
+   "words": 43,
+   "example": "**Perimeter Protection**\nWith deep learning algorithm, Dahua Perimeter Protection technology\ncan recognize human and veh"
+  },
+  "full-color with high-performance sensor and large aperture lens, dahua full-color technology can display clear colorful image in the environment of ultralow illuminance. with this photosensitivity technology, the camera can capture more available light, and display more colorful image details.": {
+   "title": "**Full-color**",
+   "kept_in": "pdfs/camere/IPC-HDW2849TM-S-IL_S0_datasheet_20240316.pdf",
+   "docs": 3,
+   "words": 42,
+   "example": "**Full-color**\nWith high-performance sensor and large aperture lens, Dahua Full-color\ntechnology can display clear color"
+  },
+  "protection (ip67, wide voltage) ip67: the camera passes a series of strict test on dust and soak. it has dust-proof function, and the enclosure can work normally after soaking in 1 m deep water for 30 minutes. wide voltage: the camera allows ±30% (for some power supplies) input voltage tolerance (wide voltage range), and it is widely applied to outdoor environment with instable voltage.": {
+   "title": "**Protection (IP67, Wide Voltage)**",
+   "kept_in": "pdfs/camere/IPC-HDW2849TM-S-IL_S0_datasheet_20240316.pdf",
+   "docs": 45,
+   "words": 65,
+   "example": "**Protection (IP67, Wide Voltage)**\nIP67: The camera passes a series of strict test on dust and soak. It has\ndust-proof "
+  },
+  "smd 4.0 dahua smart motion detection technology works with intelligent algorithms to classify targets that trigger motion detection alarms. it filters out objects that are not targets, such as small and large animals, to avoid triggering false alarms. with an ai nvr, quick pick technology becomes available, allowing you to easily search for and pick out human and vehicle targets from smd event videos, prioritizing the highest matches.": {
+   "title": "**SMD 4.0**",
+   "kept_in": "pdfs/camere/DH-IPC-HDBW4366-FI-1.pdf",
+   "docs": 19,
+   "words": 69,
+   "example": "**SMD 4.0**\nDahua Smart Motion Detection technology works with intelligent\nalgorithms to classify targets that trigger m"
+  },
+  "protection (ip67, ik10, wide voltage) ip67: the camera passes a series of strict test on dust and soak. it has dust-proof function, and the enclosure can works normal after soaking in 1 m deep water for 30 minutes. ik10: the enclosure can stand the punch more than 5 times from a 5 kg hammer falling from a height of 40 cm (impact energy is 20j). wide voltage: the camera allows ±30% (for some power supplies) input voltage tolerance (wide voltage range), and it is widely applied to outdoor environment with instable voltage.": {
+   "title": "**Protection (IP67, IK10, Wide Voltage)**",
+   "kept_in": "pdfs/camere/DH-IPC-HDBW4366-FI-1.pdf",
+   "docs": 3,
+   "words": 93,
+   "example": "**Protection (IP67, IK10, Wide Voltage)**\nIP67: The camera passes a series of strict test on dust and soak. It has\ndust-"
+  },
+  "cyber security dahua network cameras employ a series of security technologies, including security authentication and authorization, access control protocols, trusted protection, encrypted transmission and encrypted storage. these technologies improve the camera's defense against external cyber threats and prevent malicious programs from comprising the device.": {
+   "title": "**Cyber Security**",
+   "kept_in": "pdfs/camere/DH-IPC-HDBW4366-FI-1.pdf",
+   "docs": 11,
+   "words": 45,
+   "example": "**Cyber Security**\nDahua network cameras employ a series of security technologies,\nincluding security authentication and"
+  },
+  "people counting by camera with deep learning algorithm, dahua people counting technology can track and process moving human body targets to realize the accurate statistics of enter no., leave no., and in area no. working with management platform, it outputs yearly/monthly/weekly/daily reports to meet your requirements.": {
+   "title": "**People Counting by Camera**",
+   "kept_in": "pdfs/nvr/DHI-NVR4108-4116HS-8P-4KS2_datasheet_20210303.pdf",
+   "docs": 3,
+   "words": 49,
+   "example": "**People Counting by Camera**\nWith deep learning algorithm, Dahua People Counting technology\ncan track and process movin"
+  },
+  "dmss the dmss app is available on the ios app store and google play. it makes surveillance easy and simple, allowing you to remotely access back-end devices, view live video, receive event push notifications, and search for recorded videos from an iphone, ipad, or android phone at anytime from virtually anywhere.": {
+   "title": "**DMSS**",
+   "kept_in": "pdfs/nvr/DHI-NVR4108-4116HS-8P-4KS2_datasheet_20210303.pdf",
+   "docs": 3,
+   "words": 52,
+   "example": "**DMSS**\nThe DMSS app is available on the iOS App Store and Google Play. It makes\nsurveillance easy and simple, allowing"
+  },
+  "launched by dahua technology, dahua wizmind is a full portfolio of solutions composed of project-oriented products including ipc, ivss,nvr, ptz, xvr, thermal and software platform which adopts industry-leading deep learning algorithms. focusing on customer's requirements, wizmind provides precise, reliable and comprehensive ai solutions for verticals.": {
+   "title": null,
+   "kept_in": "pdfs/nvr/Dahua_NVR5208-XI_en_datasheet.pdf",
+   "docs": 8,
+   "words": 49,
+   "example": "Launched by Dahua Technology, Dahua WizMind is a full portfolio of\nsolutions composed of project-oriented products inclu"
+  },
+  "heat map by camera dahua heat map technology is used to display the crowd density and people appearance probability. export and display the crowd status by different colors. generally, the crowd status is the statistics of people quantity in space and time dimensions.": {
+   "title": "**Heat Map by Camera**",
+   "kept_in": "pdfs/nvr/Dahua_NVR5208-XI_en_datasheet.pdf",
+   "docs": 22,
+   "words": 43,
+   "example": "**Heat Map by Camera**\nDahua heat map technology is used to display the crowd density and\npeople appearance probability."
+  },
+  "anpr by camera with deep learning algorithm, dahua anpr technology can recognize the number plate information of vehicles in the image with anpr cameras. support blocklist/allowlist mode, searching target vehicles from recorded video.": {
+   "title": "**ANPR by Camera**",
+   "kept_in": "pdfs/nvr/Dahua_NVR5208-XI_en_datasheet.pdf",
+   "docs": 18,
+   "words": 34,
+   "example": "**ANPR by Camera**\nWith deep learning algorithm, Dahua ANPR technology can recognize\nthe number plate information of veh"
+  },
+  "dahua lite series nvr is easy to install, cost effective and compatible with a wide variety of third-party devices, providing a great solution for small and medium surveillance systems. it is ideal for home safety, supermarkets, warehouses, educational institutions, and financial institutions.": {
+   "title": null,
+   "kept_in": "pdfs/nvr/Dahua_NVR2104-S3_en_datasheet.pdf",
+   "docs": 7,
+   "words": 43,
+   "example": "Dahua Lite series NVR is easy to install, cost effective and compatible\nwith a wide variety of third-party devices, prov"
+  },
+  "perimeter protection by camera automatically filters out false alarms caused by animals, rustling leaves, bright lights, etc. enables system to act secondary recognition for the targets. improves alarm accuracy.": {
+   "title": "**Perimeter Protection by Camera**",
+   "kept_in": "pdfs/nvr/Dahua_NVR2104-S3_en_datasheet.pdf",
+   "docs": 3,
+   "words": 29,
+   "example": "**Perimeter Protection by Camera**\nAutomatically filters out false alarms caused by animals, rustling leaves,\nbright lig"
+  },
+  "eight-pin poe supports 8-pin simultaneous power supply (1/2/4/5 positive, 3/6/7/8 negative). signal lines and idle lines supply power at the same time. compatibility with ipc is enhanced. cable loss is reduced. loading capacity is increased.": {
+   "title": "**Eight-pin PoE**",
+   "kept_in": "pdfs/switch/PFS3010-8GT-65_datasheet_20220722.pdf",
+   "docs": 3,
+   "words": 43,
+   "example": "**Eight-pin PoE**\nSupports 8-pin simultaneous power supply (1/2/4/5 positive, 3/6/7/8\nnegative). Signal lines and idle l"
+  },
+  "bt 90w (red port) the red ports support ieee802.3af, ieee802.3at, ieee802.3bt and hipoe standards, with a maximum output power consumption of 90w per port. suitable for powering high-power devices.": {
+   "title": "**BT 90W (Red Port)**",
+   "kept_in": "pdfs/switch/HS4412-8ET-120_fisa_tehnica.pdf",
+   "docs": 3,
+   "words": 33,
+   "example": "**BT 90W (Red Port)**\nThe red ports support IEEE802.3af, IEEE802.3at, IEEE802.3bt and HiPoE standards, with a maximum ou"
+  },
+  "the nvr2000-4ks3 model of the lite series nvr is favored for its outstanding performance. it supports 4k resolution for scenes that require highly detailed images, and can serve as the edge, central, or backup storage with an intuitive shortcut menu for remote management and control. this nvr also features smart motion detection (smd) by recorder, which can distinguish target vehicles and humans from ordinary ones in real-time. this nvr is both costeffective and easy-to-install, making it ideal for a wide range of applications such as villas, shops and other small and medium-sized scenes.": {
+   "title": null,
+   "kept_in": "pdfs/nvr/NVR2108-8P-4KS3_fisa_tehnica.pdf",
+   "docs": 4,
+   "words": 98,
+   "example": "The NVR2000-4KS3 model of the Lite Series NVR is favored for\nits outstanding performance. It supports 4K resolution for "
+  },
+  "perimeter protection by camera automatically ilters out false alarms caused by animals, rustling leaves, bright lights, etc. enables system to act secondary recognition for the targets. improves alarm accuracy.": {
+   "title": "Perimeter Protection by Camera",
+   "kept_in": "pdfs/nvr/NVR2108-8P-4KS3_fisa_tehnica.pdf",
+   "docs": 4,
+   "words": 29,
+   "example": "Perimeter Protection by Camera\nAutomatically ilters out false alarms caused by animals, rustling\nleaves, bright lights, "
+  },
+  "perimeter protect i on automatically filters out false alarms caused by animals, rustling leaves, bright lights, etc. enables system to act secondary recognition for the targets. improves alarm accuracy.": {
+   "title": "Perimeter Protect i on",
+   "kept_in": "pdfs/nvr/NVR4108HS-EI_fisa_tehnica.pdf",
+   "docs": 16,
+   "words": 29,
+   "example": "Perimeter Protect i on\nAutomatically filters out false alarms caused by animals, rustling\nleaves, bright lights, etc. En"
+  },
+  "the nvr5000-ei series offers outstanding performance and high-grade recording technology that make it ideal for ip video surveillance applications. it has a powerful processor, that offers high access and forwarding bandwidth and strong decoding capabilities that together produce unimpeded streams. thanks to its built-in ai chip and dahua's advanced deep learning algorithms, the nvr supports a variety of ai functions, such as high-precision face recognition and perimeter protection. they shorten the response time to events and make videos more interactive. this nvr is compatible with numerous third-party devices, making it a great solution for surveillance systems that work with video management software (vms).": {
+   "title": null,
+   "kept_in": "pdfs/nvr/NVR5208-8P-EI_fisa_tehnica.pdf",
+   "docs": 8,
+   "words": 109,
+   "example": "The NVR5000-EI series offers outstanding performance and high-grade\nrecording technology that make it ideal for IP video"
+  },
+  "face detecton i face detection is to detect if there is any human face appearing in the video. this technology adopts a deep learning algorithm to support face detection, tracking, optimization and capturing, and then output the best face snapshot.": {
+   "title": "Face Detecton i",
+   "kept_in": "pdfs/nvr/NVR5208-8P-EI_fisa_tehnica.pdf",
+   "docs": 8,
+   "words": 40,
+   "example": "Face Detecton i\nFace detection is to detect if there is any human face appearing in the\nvideo. This technology adopts a "
+  },
+  "wizcolor technology dahua wizcolor technology seamlessly combines with the powerful ai-isp, large pixel size sensor and large aperture in cameras. this unique integration enables cameras to effortlessly capture high-quality images with vibrant colors during nighttime scenarios, ensuring fine details are preserved and minimizing motion blur. unlike traditional self-illuminating cameras, dahua wizcolor technology maximizes the utilization of weak light sources, such as moonlight and city lights reflected in the sky, delivering captivating full-color images of the entire scene. it also ensures that monitoring distances are not compromised at night due to limited illumination ranges, facilitating full-color image capture even over long distances.": {
+   "title": "WizColor Technology",
+   "kept_in": "pdfs/camere/IPC-HDW2649T-S-LED-PRO_fisa_tehnica.pdf",
+   "docs": 10,
+   "words": 106,
+   "example": "WizColor Technology\nDahua WizColor Technology seamlessly combines with the powerful\nAI-ISP, large pixel size sensor and "
+  },
+  "wdr with advanced wide dynamic range (wdr) technology, dahua network camera provides clear details in the environment of strong brightness contrast. the bright and dark area can get clear video even in high brightness environment or with backlight shadow.": {
+   "title": "**WDR**",
+   "kept_in": "pdfs/camere/IPC-HFW1439TL1-A-IL_fisa_tehnica.pdf",
+   "docs": 13,
+   "words": 39,
+   "example": "**WDR**\nWith advanced Wide Dynamic Range (WDR) technology, Dahua network\ncamera provides clear details in the environmen"
+  },
+  "bt 90w (red port) the red ports support ieee802.3af, ieee802.3at, ieee802.3bt and hi-poe standards, with a maximum output power consumption of 90w per port. suitable for powering high-power devices.": {
+   "title": "**BT 90W (Red Port)**",
+   "kept_in": "pdfs/switch/S3226-24ET-240_fisa_tehnica.pdf",
+   "docs": 14,
+   "words": 34,
+   "example": "**BT 90W (Red Port)**\nThe red ports support IEEE802.3af, IEEE802.3at, IEEE802.3bt and Hi-PoE\nstandards, with a maximum o"
+  },
+  "poe watchdog adopts the innovative poe watchdog. it enables the switch to automatically detect port status and restart the failed ports to recover connection in case of ipc connection exception. this enables intelligent operation and maintenance management in its true sense and effectively reduces manual maintenance costs.": {
+   "title": "**PoE Watchdog**",
+   "kept_in": "pdfs/switch/S3226-24ET-240_fisa_tehnica.pdf",
+   "docs": 18,
+   "words": 47,
+   "example": "**PoE Watchdog**\nAdopts the innovative PoE Watchdog. It enables the switch to\nautomatically detect port status and resta"
+  },
+  "nvr4000-ei series is a new generation of network recorders that offers powerful decoding capabilities, and strong bandwidth. it features high-precision face recognition, perimeter protection, and smd (smart motion detection), which can distinguish target vehicles and humans from other types in real time. when connected with select ipc cameras, quick pick technology becomes available, allowing human and vehicle targets to be easily searched for and picked out. this network recorder is not only cost-effective, but also compatible with a wide variety of third-party devices, making it a great choice for small and medium-sized businesses.": {
+   "title": null,
+   "kept_in": "pdfs/nvr/NVR4108HS-8P-EI_fisa_tehnica.pdf",
+   "docs": 3,
+   "words": 98,
+   "example": "NVR4000-EI series is a new generation of network recorders that\noffers powerful decoding capabilities, and strong bandwi"
+  },
+  "the dahua eco series camera is designed with simplicity for practicality. plug and play, it immediately outputs images when connected to the dahua nvr. it supports remote monitoring through the dahua mobile app, and triggers alarms for motion detection, video tampering, and security exception, providing you with a convenient and secure ip service.": {
+   "title": null,
+   "kept_in": "pdfs/camere/IPC-B1E40-A_fisa_tehnica.pdf",
+   "docs": 4,
+   "words": 53,
+   "example": "The Dahua ECO Series camera is designed with simplicity for practicality.\nPlug and play, it immediately outputs images w"
+  },
+  "smart illumination dahua smart illumination technology can display image in the environment of low illuminance or completely dark environment. according to the distance of the targets, the camera adjusts illuminations intensity automatically to display the details of the moving target.": {
+   "title": "**Smart Illumination**",
+   "kept_in": "pdfs/camere/IPC-B1E40-A_fisa_tehnica.pdf",
+   "docs": 6,
+   "words": 40,
+   "example": "**Smart Illumination**\nDahua Smart Illumination technology can display image in the\nenvironment of low illuminance or co"
+  },
+  "face detection face detection is to detect if there is any human face appearing in the video. this technology adopts a deep learning algorithm to support face detection, tracking, optimization and capturing, and then output the best face snapshot.": {
+   "title": "**Face Detection**",
+   "kept_in": "pdfs/nvr/NVR2216-16P-I_fisa_tehnica.pdf",
+   "docs": 3,
+   "words": 39,
+   "example": "**Face Detection**\nFace detection is to detect if there is any human face appearing in the\nvideo. This technology adopts"
+  },
+  "with advanced deep learning algorithm, dahua wizsense 3 series network camera supports intelligent functions, such as perimeter protection and smart motion detection. with starlight technology, this series camera provides a better image effect in the condition of low illuminance.": {
+   "title": null,
+   "kept_in": "pdfs/camere/IPC-HFW3649E-AS-IL_fisa_tehnica.pdf",
+   "docs": 8,
+   "words": 39,
+   "example": "With advanced deep learning algorithm, Dahua WizSense 3 Series\nnetwork camera supports intelligent functions, such as pe"
+  },
+  "xinghan large-scale ai models-vision xinghan large-scale ai models-vision seamlessly expands the storage and operational capacity of algorithmic models through the powerful integration of edge ai model algorithms and npu computing power. engineered with a lightweight transformer architecture and enhanced by model distillation and quantization techniques, it optimizes the computing power consumption of vit operators. this enables the system to collaborate on multiple tasks simultaneously through joint inference between small and large models optimized for edge devices.": {
+   "title": "Xinghan Large-Scale AI Models-Vision",
+   "kept_in": "pdfs/camere/IPC-HFW3649E-AS-IL_fisa_tehnica.pdf",
+   "docs": 10,
+   "words": 80,
+   "example": "Xinghan Large-Scale AI Models-Vision\nXinghan Large-Scale AI Models-Vision seamlessly expands the storage\nand operational"
+  },
+  "dahua mobile security surveillance (dmss) is a professional remote surveillance management platform that offers remote monitoring, device migration, and sharing. when connected to the internet, the platform provides real-time alerts to improve surveillance efficiency and grant flexibility in security management.": {
+   "title": null,
+   "kept_in": "pdfs/camere/F2C-PV_fisa_tehnica.pdf",
+   "docs": 3,
+   "words": 41,
+   "example": "Dahua Mobile Security Surveillance (DMSS) is a professional remote surveillance\nmanagement platform that offers remote m"
+  },
+  "they have strong wireless connection capabilities and do not require network cables, eliminating the need for a professional construction team. this series of cost-effective cameras supports local storage and is dustproof and waterproof. it is ideal for small and medium-sized scenes such as retail stores, homes, and other small and medium-sized enterprises.": {
+   "title": null,
+   "kept_in": "pdfs/camere/IPC-HFW1539DTK1-SAW-IL_fisa_tehnica.pdf",
+   "docs": 3,
+   "words": 55,
+   "example": "They have strong wireless connection capabilities and do not require network cables, eliminating the need for a professi"
+  },
+  "eptz with advanced target detection and tracking algorithms, dahua eptz technology can simultaneously zoom in and track multiple humans and vehicles that trigger alarms. it provides rich details and a panoramic view at the same time.": {
+   "title": "**EPTZ**",
+   "kept_in": "pdfs/camere/IPC-HFW3441T-AS-P_fisa_tehnica.pdf",
+   "docs": 7,
+   "words": 36,
+   "example": "**EPTZ**\nWith advanced target detection and tracking algorithms, Dahua EPTZ\ntechnology can simultaneously zoom in and tr"
+  },
+  "protection (ip67, wide voltage) ip67: the camera passes a series of strict test on dust and soak. it has dust-proof function, and the enclosure can works normal after soaking in 1 m deep water for 30 minutes. wide voltage: the camera allows ±30% (for some power supplies) input voltage tolerance (wide voltage range), and it is widely applied to outdoor environment with instable voltage.": {
+   "title": "**Protection (IP67, Wide Voltage)**",
+   "kept_in": "pdfs/camere/IPC-HFW3441T-AS-P_fisa_tehnica.pdf",
+   "docs": 9,
+   "words": 65,
+   "example": "**Protection (IP67, Wide Voltage)**\nIP67: The camera passes a series of strict test on dust and soak. It has\ndust-proof "
+  },
+  "highly intuitive, the cloud managed switch can be managed in local networks. with the dolynk cloud-management platform, it additionally enables seamless cloud management capabilities. with just one click, you can start both the cctv and it system through easyconfig. the switch performs operation and maintenance using topology visualization on front-end, transmission and back-end storage devices. the device supports link aggregation and stp to ensure high network stability. it can effortlessly turn on and off its managed mode with the simple flip of a switch. additionally, the switch supports abundant poe 2.0 features. with full metal design, it has great heat dissipation and can operate in temperatures ranging –10 °c to 55 °c (+14°f to +131°f). it also features surge protection against up to 6 kv, resisting interference from static electricity, lightning and pulses. the switch can be used in small and medium-sized businesses such as supermarkets, offices, restaurants, cafés and hotels.": {
+   "title": null,
+   "kept_in": "pdfs/switch/CS4220-16GT-240_fisa_tehnica.pdf",
+   "docs": 3,
+   "words": 158,
+   "example": "Highly intuitive, the Cloud Managed Switch can be managed in local\nnetworks. With the DoLynk Cloud-Management platform, "
+  },
+  "managed mode on/off easily switches between managed and unmanaged mode with just the flip of a switch. when in managed mode, you can perform management through the webpage locally or the cloud platform. this allows the device to seamlessly adapt to a variety of scenes.": {
+   "title": "**Managed Mode ON/OFF**",
+   "kept_in": "pdfs/switch/CS4220-16GT-240_fisa_tehnica.pdf",
+   "docs": 16,
+   "words": 46,
+   "example": "**Managed Mode ON/OFF**\nEasily switches between managed and unmanaged mode with just the\nflip of a switch. When in manag"
+  },
+  "cloud management devices can be managed through the dolynk care app and performs real-time monitoring of the network. the app also displays the status of devices, triggers alarms for errors in real time and sends notifications.": {
+   "title": "**Cloud Management**",
+   "kept_in": "pdfs/switch/CS4220-16GT-240_fisa_tehnica.pdf",
+   "docs": 13,
+   "words": 37,
+   "example": "**Cloud Management**\nDevices can be managed through the DoLynk Care app and performs\nreal-time monitoring of the network"
+  },
+  "highly intuitive, the cloud managed switch can be managed in local networks. with the dolynk cloud-management platform, it additionally enables seamless cloud management capabilities. with just one click, you can start both the cctv and it system through easyconfig. the switch performs operation and maintenance using topology visualization on front-end, transmission and back-end storage devices. it can effortlessly turn on and off its managed mode with the simple flip of a switch. additionally, the switch supports abundant poe 2.0 features. with full metal design, it has great heat dissipation and can operate in temperatures ranging –10 °c to 55 °c (+14°f to +131°f). it also features surge protection against up to 6 kv, resisting interference from static electricity, lightning and pulses. the switch can be used in small and medium-sized businesses such as supermarkets, offices, restaurants, cafés and hotels.": {
+   "title": null,
+   "kept_in": "pdfs/switch/CS4226-24ET-375_fisa_tehnica.pdf",
+   "docs": 3,
+   "words": 146,
+   "example": "Highly intuitive, the Cloud Managed Switch can be managed in local\nnetworks. With the DoLynk Cloud-Management platform, "
+  },
+  "ip67: the camera passes a series of strict test on dust and soak. it has dust-proof function, and the enclosure can work normally after soaking in 1 m deep water for 30 minutes. wide voltage: the camera allows ±30% (for some power supplies) input voltage tolerance (wide voltage range), and it is widely applied to outdoor environment with instable voltage.": {
+   "title": null,
+   "kept_in": "pdfs/camere/IPC-HFW1639TC-A-IL_fisa_tehnica.pdf",
+   "docs": 8,
+   "words": 61,
+   "example": "IP67: The camera passes a series of strict test on dust and soak. It\nhas dust-proof function, and the enclosure can work"
+  },
+  "dahua wizsense 3 series network camera greatly saves on bandwidth and storage space through its ai coding technology. driven by its advanced deep learning algorithms, the camera supports intelligent functions such as perimeter protection, smart motion detection (smd), acupick, and ai ssa (ai scene self-adaptation), making it easy and convenient to use. starlight technology and its large aperture lens also allow the camera to produce clear, vivid images even in poor lighting conditions.": {
+   "title": null,
+   "kept_in": "pdfs/camere/IPC-HFW3849T1-ZAS-PV-S5_fisa_tehnica.pdf",
+   "docs": 3,
+   "words": 74,
+   "example": "Dahua WizSense 3 Series Network Camera greatly saves on bandwidth\nand storage space through its AI Coding technology. Dr"
+  },
+  "siren and light active deterrence dahua siren and light active deterrence network camera supports the light alarm and voice alarm when perimeter event occurs, to realize the deterrence and effective intervention. the camera is built in multiple voices for selection, and supports customized voice importing.": {
+   "title": "**Siren and Light Active Deterrence**",
+   "kept_in": "pdfs/camere/IPC-HFW3849T1-ZAS-PV-S5_fisa_tehnica.pdf",
+   "docs": 9,
+   "words": 45,
+   "example": "**Siren and Light Active Deterrence**\nDahua siren and light active deterrence network camera supports the\nlight alarm an"
+  },
+  "one-tap disarming dahua one-tap disarming function, which is convenient and easy for operation, is the switch for event linkage. customers can close and recover event linkage through mobile app, which meets multi-scenarios needs.": {
+   "title": "**One-tap Disarming**",
+   "kept_in": "pdfs/camere/IPC-HFW3849T1-ZAS-PV-S5_fisa_tehnica.pdf",
+   "docs": 8,
+   "words": 36,
+   "example": "**One-tap Disarming**\nDahua One-tap Disarming function, which is convenient and easy for\noperation, is the switch for ev"
+  },
+  "driven by deep learning algorithms, dahua wizmind s series network camera offers a variety of intelligent functions that greatly improve the accuracy of audio and video analysis. it supports video metadata, smart sound detection, face detection, perimeter protection, people counting and more. the camera also adopts advanced image processing ai isp technology and has the deeplight night vision effect. the camera is dustproof, waterproof and vandal-proof, and is certified as ip67 and ik10 (the type of protection varies depending on the model).": {
+   "title": null,
+   "kept_in": "pdfs/camere/IPC-HDBW5442R-ASE_fisa_tehnica.pdf",
+   "docs": 5,
+   "words": 83,
+   "example": "Driven by deep learning algorithms, Dahua WizMind S Series network\ncamera offers a variety of intelligent functions that"
+  },
+  "people counting with deep learning algorithm, dahua people counting technology can track and process moving human body targets to realize the accurate statistics of enter no., leave no., and in area no. working with management platform, it outputs reports to meet your requirements.": {
+   "title": "**People Counting**",
+   "kept_in": "pdfs/camere/IPC-HDBW5442R-ASE_fisa_tehnica.pdf",
+   "docs": 3,
+   "words": 43,
+   "example": "**People Counting**\nWith deep learning algorithm, Dahua People Counting technology\ncan track and process moving human bo"
+  },
+  "the nvr5000-ei2 delivers superior performance and advanced recording technology for ip surveillance systems. featuring a powerful processor with high-speed data processing and robust decoding capabilities, it ensures smooth video streaming. the device incorporates an intuitive modular gui nvr next that simplifies workflows and enhances operational efficiency. equipped with an integrated ai chip and dahua's deep learning algorithms, it enables precise detection, efficient analytics, and reduced false alarms. its acupick technology provides industry-leading one-click accuracy search. supporting seamless integration with third-party devices and video management software (vms), the nvr5000-ei2 offers a versatile and scalable surveillance solution.": {
+   "title": null,
+   "kept_in": "pdfs/nvr/NVR5216-EI2_fisa_tehnica.pdf",
+   "docs": 5,
+   "words": 102,
+   "example": "The NVR5000-EI2 delivers superior performance and advanced\nrecording technology for IP surveillance systems. Featuring a"
+  },
+  "dahua wizsense 3 series network camera greatly saves on bandwidth and storage space through its ai coding technology. driven by its advanced deep learning algorithms, the camera supports intelligent functions such as perimeter protection, smart motion detection (smd), quick pick, making it easy and convenient to use. starlight technology and its large aperture lens also allow the camera to produce clear, vivid images even in poor lighting conditions.": {
+   "title": null,
+   "kept_in": "pdfs/camere/IPC-PDW3849-A180-E2-AS-PV-BLACK_fisa_tehnica.pdf",
+   "docs": 3,
+   "words": 68,
+   "example": "Dahua WizSense 3 Series Network Camera greatly saves on bandwidth\nand storage space through its AI Coding technology. Dr"
+  },
+  "full-color with high-performance sensor and large aperture lens, dahua full-color technology can display clear colorful image in the environment of ultra-low illuminance. with this photosensitivity technology, the camera can capture more available light, and display more colorful image details.": {
+   "title": "**Full-color**",
+   "kept_in": "pdfs/camere/IPC-HFW2449S-S-IL-BLACK_fisa_tehnica.pdf",
+   "docs": 6,
+   "words": 43,
+   "example": "**Full-color**\nWith high-performance sensor and large aperture lens, Dahua Full-color\ntechnology can display clear color"
+  },
+  "perimeter protecton i with deep learning algorithm, dahua perimeter protection technology can recognize human and vehicle accurately. in restricted area (such as pedestrian area and vehicle area), the false alarms of intelligent detection based on target type (such as tripwire, intrusion, fast moving, parking detection, loitering detection and gathering detection) are largely reduced.": {
+   "title": "Perimeter Protecton i",
+   "kept_in": "pdfs/camere/IPC-HDW2849TM-S-IL-BLACK_fisa_tehnica.pdf",
+   "docs": 3,
+   "words": 53,
+   "example": "Perimeter Protecton i\nWith deep learning algorithm, Dahua Perimeter Protection technology\ncan recognize human and vehicl"
+  },
+  "local and cloud management professional cloud network management with operation and maintenance services greatly reduces the investment cost of enterprise user network management. at the same time, it improves the network operation and maintenance management experience.": {
+   "title": "Local and Cloud Management",
+   "kept_in": "pdfs/switch/CHS4412-8GT-125_fisa_tehnica.pdf",
+   "docs": 4,
+   "words": 36,
+   "example": "Local and Cloud Management\nProfessional cloud network management with operation and\nmaintenance services greatly reduces"
+  },
+  "the hardened cloud managed poe switch series is a state-of-the-art device that can effortlessly turn on and off its managed mode with the simple flip of a switch. when managed mode is enabled, local network management and cloud management are seamlessly integrated. for cloud management, you can perform operation and maintenance using topology visualization for front-end devices, transmission, and back-end storage devices within both security systems and it system. the switch features a high-performance switch engine and large cache, ensuring smooth transmission of video streams. additionally, it offers standard poe for high power consumption, long distance poe, and poe watchdog, simplifying installation and deployment. with its full metal and fanless design, it has great heat dissipation and can operate in harsh environments. it also offers emc and has protection against overvoltage, overcurrent, static electricity, lightning strikes, pulses and other types of interference. this makes it suitable for scenes such as homes, factories, and offices.": {
+   "title": null,
+   "kept_in": "pdfs/switch/CHS4106-4ET-60_fisa_tehnica.pdf",
+   "docs": 6,
+   "words": 160,
+   "example": "The Hardened Cloud Managed PoE Switch series is a state-of-the-art\ndevice that can effortlessly turn on and off its mana"
+  },
+  "dahua wizsense 3 series network camera greatly saves on bandwidth and storage space through its ai coding technology. driven by its advanced deep learning algorithms, the camera supports intelligent functions such as perimeter protection, smart motion detection (smd), acupick, and ai ssa (ai scene self-adaptation), making it easy and convenient to use. starlight technology and its large aperture lens also allow the camera to produce clear, vivid images even in poor lighting conditions. funct i ons": {
+   "title": null,
+   "kept_in": "pdfs/camere/IPC-HDW3649H-AS-PV-PRO_fisa_tehnica.pdf",
+   "docs": 5,
+   "words": 77,
+   "example": "Dahua WizSense 3 Series Network Camera greatly saves on bandwidth\nand storage space through its AI Coding technology. Dr"
+  },
+  "dahua smart motion detection technology works with intelligent algorithms to classify targets that trigger motion detection alarms. it filters out objects that are not targets, such as small and large animals, to avoid triggering false alarms. with an ai nvr, quick pick technology becomes available, allowing you to easily search for and pick out human and vehicle targets from smd event videos, prioritizing the highest matches.": {
+   "title": null,
+   "kept_in": "pdfs/camere/IPC-HDW3649H-AS-PV-PRO_fisa_tehnica.pdf",
+   "docs": 3,
+   "words": 66,
+   "example": "Dahua Smart Motion Detection technology works with intelligent\nalgorithms to classify targets that trigger motion detect"
+  },
+  "ppe detect i on by camera with the ppe detection function, the camera can detect attributes including face masks, helmets, glasses, safety vests, and the color of tops and bottoms, and determine whether ppe requirements are met. ppe compliance or non-compliance alarms can be triggered according to the alarm settings.": {
+   "title": "PPE Detect i on by Camera",
+   "kept_in": "pdfs/nvr/NVR5232-EI2_fisa_tehnica.pdf",
+   "docs": 4,
+   "words": 51,
+   "example": "PPE Detect i on by Camera\nWith the PPE Detection function, the camera can detect attributes\nincluding face masks, helmet"
+  },
+  "launched by dahua technology, dahua wizmind is a full portfolio of solutions composed of project-oriented products including ipc, nvr, ptz, xvr, thermal and software platform which adopts industry-leading deep learning algorithms. focusing on customer's requirements, wizmind provides precise, reliable and comprehensive ai solutions for verticals.": {
+   "title": null,
+   "kept_in": "pdfs/camere/IPC-HUM8441-E1_fisa_tehnica.pdf",
+   "docs": 3,
+   "words": 48,
+   "example": "Launched by Dahua Technology, Dahua WizMind is a full portfolio of\nsolutions composed of project-oriented products inclu"
+  },
+  "face detection dahua face detection technology can detect the face in the image. with deep learning algorithm, the technology supports detecting, tracking, capturing and selecting the best face image, and then outputs face snapshot.": {
+   "title": "**Face Detection**",
+   "kept_in": "pdfs/camere/IPC-HUM8441-E1_fisa_tehnica.pdf",
+   "docs": 4,
+   "words": 34,
+   "example": "**Face Detection**\nDahua Face Detection technology can detect the face in the image. With\ndeep learning algorithm, the t"
+  },
+  "dahua wizsense 3 series network camera greatly saves on bandwidth and storage space through its ai coding technology. driven by its advanced deep learning algorithms, the camera supports intelligent functions such as perimeter protection, smart motion detection (smd), quick pick, and ai ssa (ai scene self-adaptation), making it easy and convenient to use. starlight technology and its large aperture lens also allow the camera to produce clear, vivid images even in poor lighting conditions.": {
+   "title": null,
+   "kept_in": "pdfs/camere/IPC-HFW3841E-AS_fisa_tehnica.pdf",
+   "docs": 4,
+   "words": 75,
+   "example": "Dahua WizSense 3 Series Network Camera greatly saves on bandwidth\nand storage space through its AI Coding technology. Dr"
+  },
+  "the nvr4000-4ks3 model of the lite series nvr is favored for its outstanding performance. it supports 4k resolution for scenes that require highly detailed images, and can serve as the edge, central, or backup storage with an intuitive shortcut menu for remote management and control. this nvr also features smart motion detection (smd) by recorder, which can distinguish target vehicles and humans from ordinary ones in real-time. when an ipc is connected to the nvr, a variety of ai functions become available such as face detection, perimeter protection, and people counting. this nvr is both cost-effective and easy-to-install, making it ideal for a wide range of applications such as for cities, transportation, education and finance.": {
+   "title": null,
+   "kept_in": "pdfs/nvr/NVR4108HS-4KS3_fisa_tehnica.pdf",
+   "docs": 3,
+   "words": 120,
+   "example": "The NVR4000-4KS3 model of the Lite Series NVR is favored for\nits outstanding performance. It supports 4K resolution for "
+  }
+ }
+}

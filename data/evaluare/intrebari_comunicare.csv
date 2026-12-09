@@ -1,0 +1,17 @@
+﻿id;tip;categorie;istoric;intrebare;fise;raspuns;motiv;verificat;observatii
+s01;politete;nvr;Câte camere pot conecta la NVR4208-EI?;mulțumesc;;;mulțumire;da;
+s02;politete;nvr;Câte camere pot conecta la NVR4208-EI?;foarte tare;;;confirmare;da;
+s03;politete;camere;Ce port de rețea are camera IPC-HF5541E-E?;ok;;;confirmare;da;
+s04;politete;;;Bună ziua!;;;salut;da;
+s05;politete;camere;Ce port de rețea are camera IPC-HF5541E-E?;mersi, pa;;;rămas-bun;da;
+s06;politete;nvr;Ce consum are NVR4208-EI?;Super, exact ce îmi trebuia;;;prin LLM;da;
+s07;politete;camere;Cât cântărește camera IPC-HFW3849T1-AS-PV-PRO?;Mulțumesc mult, m-ai ajutat enorm;;;prin LLM;da;
+s08;politete;nvr;Ce consum are NVR4208-EI?;momentan nimic. La revedere;;;rămas-bun (găsit în aplicație);da;
+e01;politete;;;you can speak in english?;;;limbă (engleză, găsit în aplicație);da;
+e02;politete;camere;;hi i am insterested about a camera;;;cerere vagă (engleză, găsit în aplicație);da;
+d01;da_nu;nvr;;Pot conecta 4 camere la NVR4208-EI?;pdfs/nvr/NVR4208-EI_fisa_tehnica.pdf;|Access Channel|8 channels|;da;da;
+d02;da_nu;nvr;;Pot conecta 10 camere la NVR4208-EI?;pdfs/nvr/NVR4208-EI_fisa_tehnica.pdf;|Access Channel|8 channels|;nu;da;
+d03;da_nu;nvr;Câte porturi USB are NVR-ul NVR1104HS-W-S2-CE?;Pot să conectez 6 camere la el?;pdfs/nvr/NVR1104HS-W-S2-CE_fisa_tehnica.pdf;|Access Channel|4 channels|;nu;da;
+m01;fara_raspuns;camere;;Ai fișe tehnice pentru camerele Axis?;;;altă marcă;da;
+m02;fara_raspuns;nvr;;Câte canale are un NVR Hikvision cu 8 porturi PoE?;;;altă marcă;da;
+m03;fara_raspuns;switch;;Ce switch-uri Ubiquiti recomanzi pentru camere?;;;altă marcă;da;
